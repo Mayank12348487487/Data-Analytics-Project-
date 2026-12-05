@@ -1,0 +1,5 @@
+# Blinkit Quick-Commerce — BI Data Dictionary, Star Schema, DAX & Tableau Specs
+- **Star Schema:** `orders` (`order_id`) `1:1` `delivery` (`order_id`), `1:1` `feedback` (`order_id`), `1:*` `order_items` (`order_id`), `*:1` `customers` (`customer_id`); `order_items[product_id]` `*:1` `products[product_id]`; `inventory[product_id]` `*:1` `products[product_id]`; `marketing` standalone by `date`.
+- **Power BI DAX:** `Total Order Revenue = SUM(orders_clean[order_total])`, `Item Revenue = SUMX(order_items_clean, order_items_clean[quantity]*order_items_clean[unit_price])`, `On-Time % = DIVIDE(CALCULATE(COUNTROWS(delivery_clean), delivery_clean[delivery_status]="On Time"), COUNTROWS(delivery_clean), 0)`, `Blended ROAS = DIVIDE(SUM(marketing_clean[revenue_generated]), SUM(marketing_clean[spend]), 0)`.
+- **Tableau Fields:** `Item Revenue = [quantity] * [unit_price]`, `Channel ROAS = SUM([revenue_generated]) / SUM([spend])`, `Inventory Damage % = SUM([damaged_stock]) / SUM([stock_received])`.
+- **Watermark:** `MY DATA ANALYTICS PORTFOLIO`.

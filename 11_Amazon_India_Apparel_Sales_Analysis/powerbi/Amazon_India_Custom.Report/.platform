@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Amazon_India_Custom"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "33762521-9475-4b67-aa3e-98e286d93e63"
+  }
+}

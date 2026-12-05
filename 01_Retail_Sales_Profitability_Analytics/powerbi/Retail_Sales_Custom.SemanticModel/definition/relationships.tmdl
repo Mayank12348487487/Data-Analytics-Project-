@@ -1,0 +1,16 @@
+relationship bcfbc37e-d1c1-4ea5-9650-fab3d916f7ca
+	fromColumn: fact_sales.customer_id
+	toColumn: dim_customer.customer_id
+
+relationship 139924da-39df-40f3-b822-49855d19c427
+	fromColumn: fact_sales.product_id
+	toColumn: dim_product.product_id
+
+relationship 7dd0a7af-e909-4945-8596-3a808a492089
+	fromColumn: fact_sales.order_date
+	toColumn: dim_date.date_key
+
+relationship 3da643c9-6852-40a2-b6d9-6a296bc6d2ef
+	fromColumn: customer_rfm_clv.customer_id
+	toColumn: dim_customer.customer_id
+

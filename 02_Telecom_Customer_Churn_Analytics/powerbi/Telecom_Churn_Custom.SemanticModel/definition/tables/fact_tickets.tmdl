@@ -1,0 +1,76 @@
+table fact_tickets
+	lineageTag: 0ffc4dca-d345-4a9a-bd21-05f6bcb470bc
+
+	column ticket_id
+		dataType: string
+		lineageTag: afe971ee-e2d3-4b3b-90f2-642bf10d2a0f
+		summarizeBy: none
+		sourceColumn: ticket_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column customer_id
+		dataType: string
+		lineageTag: 75ab8829-aef9-432c-9e81-ada2a44a2a63
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column created_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: d2b2212a-9283-4feb-8d52-59faef614a5c
+		summarizeBy: none
+		sourceColumn: created_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column category
+		dataType: string
+		lineageTag: bdf8dd5a-c1d2-435f-9766-cafd7327b693
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column resolution_hours
+		dataType: double
+		lineageTag: c69e9c81-094b-43a7-89f4-fd0cf820a671
+		summarizeBy: sum
+		sourceColumn: resolution_hours
+
+		annotation SummarizationSetBy = Automatic
+
+	column sla_breach_48h
+		dataType: int64
+		formatString: 0
+		lineageTag: 9201379a-db66-45d2-a5a2-6f59a4c9263a
+		summarizeBy: sum
+		sourceColumn: sla_breach_48h
+
+		annotation SummarizationSetBy = Automatic
+
+	column satisfaction_score
+		dataType: int64
+		formatString: 0
+		lineageTag: 7edccb59-6798-4b21-88e2-ea650204cdb9
+		summarizeBy: sum
+		sourceColumn: satisfaction_score
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_tickets = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_tickets_clean.csv"),[Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"ticket_id", type text}, {"customer_id", type text}, {"created_date", type date}, {"category", type text}, {"resolution_hours", type number}, {"sla_breach_48h", Int64.Type}, {"satisfaction_score", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

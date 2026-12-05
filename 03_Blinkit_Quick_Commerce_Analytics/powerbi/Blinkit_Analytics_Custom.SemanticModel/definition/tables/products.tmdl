@@ -1,0 +1,98 @@
+table products
+	lineageTag: 61316e98-18a6-4f96-bc72-ad52f4234882
+
+	column product_id
+		dataType: int64
+		formatString: 0
+		lineageTag: fb75fe5e-e096-449e-886d-0179ed4850a7
+		summarizeBy: none
+		sourceColumn: product_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column product_name
+		dataType: string
+		lineageTag: 9992d435-e17a-423d-be8c-20ca1a9896df
+		summarizeBy: none
+		sourceColumn: product_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		lineageTag: 5e453908-353b-4de0-bdfb-76edd8fd07c0
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column brand
+		dataType: string
+		lineageTag: f76a916b-2ce2-4b42-b609-6d427339e4c5
+		summarizeBy: none
+		sourceColumn: brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column price
+		dataType: double
+		lineageTag: 6be228d6-47a0-4d47-bd33-cbb926e6f52c
+		summarizeBy: sum
+		sourceColumn: price
+
+		annotation SummarizationSetBy = Automatic
+
+	column mrp
+		dataType: double
+		lineageTag: 7d5cd491-3a04-419c-a175-7799bff3dc02
+		summarizeBy: sum
+		sourceColumn: mrp
+
+		annotation SummarizationSetBy = Automatic
+
+	column margin_percentage
+		dataType: double
+		lineageTag: bf3c22e6-72d4-43bb-ada7-61c5c40364e6
+		summarizeBy: sum
+		sourceColumn: margin_percentage
+
+		annotation SummarizationSetBy = Automatic
+
+	column shelf_life_days
+		dataType: int64
+		formatString: 0
+		lineageTag: e5e4ca82-d897-4584-8dcb-5f3dfb41ccae
+		summarizeBy: sum
+		sourceColumn: shelf_life_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column min_stock_level
+		dataType: int64
+		formatString: 0
+		lineageTag: 1e7334b4-15af-44f6-9324-4f8652051d16
+		summarizeBy: sum
+		sourceColumn: min_stock_level
+
+		annotation SummarizationSetBy = Automatic
+
+	column max_stock_level
+		dataType: int64
+		formatString: 0
+		lineageTag: 95e03b60-c14e-4cc8-a0e9-d1e1f844269d
+		summarizeBy: sum
+		sourceColumn: max_stock_level
+
+		annotation SummarizationSetBy = Automatic
+
+	partition products = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "products_clean.csv"),[Delimiter=",", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"product_id", Int64.Type}, {"product_name", type text}, {"category", type text}, {"brand", type text}, {"price", type number}, {"mrp", type number}, {"margin_percentage", type number}, {"shelf_life_days", Int64.Type}, {"min_stock_level", Int64.Type}, {"max_stock_level", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

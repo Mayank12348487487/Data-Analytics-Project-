@@ -1,0 +1,5 @@
+check_name,row_count,notes
+orders_rows,1000,Total FNP orders
+customers_rows,100,Unique FNP customers
+products_rows,70,Unique FNP SKUs
+negative_delivery_days,0,Delivery date earlier than order date anomaly

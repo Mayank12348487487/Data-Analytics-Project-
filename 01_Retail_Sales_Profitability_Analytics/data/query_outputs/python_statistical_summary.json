@@ -1,0 +1,29 @@
+{
+  "gross_revenue_inr": 327984837.0,
+  "discount_leakage_inr": 30081951.3,
+  "net_revenue_inr": 297902885.7,
+  "net_profit_inr": 24656143.7,
+  "net_margin_pct": 8.28,
+  "spearman_discount_margin_r": -0.6716,
+  "spearman_p_value": 0.0,
+  "kruskal_wallis_h": 8020.75,
+  "kruskal_wallis_p": 0.0,
+  "mann_whitney_rank_biserial_r": 0.8431,
+  "chi2_loss_vs_over10pct": 9048.58,
+  "scenario_a_cap10_profit_inr": 39114458.2,
+  "scenario_a_uplift_pct": 58.64,
+  "scenario_b_cap10_elastic_profit_inr": 38553990.37,
+  "scenario_b_uplift_pct": 56.37,
+  "scenario_c_cap15_profit_inr": 34947422.85,
+  "scenario_c_uplift_pct": 41.74,
+  "holdout_6m_mape_pct": 13.47,
+  "holdout_6m_rmse_inr": 1530200.56,
+  "q1_2025_forecast_inr": {
+    "2025-01": 8881714.0,
+    "2025-02": 9040119.0,
+    "2025-03": 11288978.0
+  },
+  "laptop_orders_total": 1325,
+  "laptop_with_accessory_orders": 152,
+  "laptop_attach_rate_pct": 11.47
+}

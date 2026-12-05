@@ -1,0 +1,6 @@
+check_name,row_count,notes
+cleaned_transactions_rows,805549,Line items in cleaned_transactions.csv
+null_customer_id_in_tx,0,Guest/unidentified checkouts vs customer_segments
+distinct_customers_in_tx,5878,Unique non-null CustomerIDs in transactions
+customer_segments_rows,5878,Rows in customer_segments.csv
+negative_qty_or_price,0,Returns/adjustments check

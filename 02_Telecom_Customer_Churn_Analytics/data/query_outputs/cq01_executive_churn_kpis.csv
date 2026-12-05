@@ -1,0 +1,2 @@
+total_customers,churned_customers,active_customers,churn_rate_pct,monthly_revenue_lost_usd,annualized_revenue_lost_usd,active_monthly_revenue_usd,avg_arpu_usd,avg_tenure_months,total_tickets,sla_breach_48h_pct
+6000,1449,4551,24.15,116499.52,1397994.24,286046.52,67.09,29.3,7178,2.97

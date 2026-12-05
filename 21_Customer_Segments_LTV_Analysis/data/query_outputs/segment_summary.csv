@@ -1,0 +1,4 @@
+segment,customers,total_spent_usd,avg_ltv_usd,avg_orders
+Corporate,169,1345704.12,7962.75,23.5
+Home Office,180,1333422.24,7407.9,24.5
+Consumer,151,1132216.46,7498.12,24.2

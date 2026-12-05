@@ -1,0 +1,4 @@
+expression DataFolder = "c:/Users/HP/Desktop/Data Analytics Project/MY_DATA_ANALYTICS_PORTFOLIO/10_PhonePe_Digital_Payments_Analytics/data/clean/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 0300f17d-a5fc-47b9-ba3d-4d2490dbba1d
+
+	annotation PBI_ResultType = Text

@@ -1,0 +1,5 @@
+status,orders,total_amount_usd
+Delivered,965,951415.39
+Processing,366,376491.1
+Cancelled,337,334895.42
+Shipped,332,314553.83

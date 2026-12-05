@@ -1,0 +1,5 @@
+payment_method,billing_mode,customers,churn_rate_pct,churn_index_vs_avg,monthly_rev_lost_usd
+Electronic check,Manual Payment,2050,28.78,119.17,47155.0
+Credit card,Auto-Pay,1471,22.57,93.46,26737.0
+Bank transfer,Auto-Pay,1358,21.87,90.56,23674.0
+Mailed check,Manual Payment,1121,20.52,84.96,18933.0

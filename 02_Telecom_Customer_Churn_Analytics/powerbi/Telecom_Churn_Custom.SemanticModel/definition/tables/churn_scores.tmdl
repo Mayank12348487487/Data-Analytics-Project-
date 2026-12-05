@@ -1,0 +1,81 @@
+table churn_scores
+	lineageTag: 5a78da6e-4cd3-4044-8e07-ab1aeb2dd10f
+
+	column customer_id
+		dataType: string
+		lineageTag: 5679df7c-2121-4b25-856e-a77630d28145
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column contract
+		dataType: string
+		lineageTag: 48e9ad77-61b2-4ca2-bd5e-033662079d82
+		summarizeBy: none
+		sourceColumn: contract
+
+		annotation SummarizationSetBy = Automatic
+
+	column internet_service
+		dataType: string
+		lineageTag: fcdfba3a-227c-4d38-b87c-6efd1459781c
+		summarizeBy: none
+		sourceColumn: internet_service
+
+		annotation SummarizationSetBy = Automatic
+
+	column tenure_months
+		dataType: int64
+		formatString: 0
+		lineageTag: a6ea5daa-e17c-4855-a50f-e360ef7ba603
+		summarizeBy: sum
+		sourceColumn: tenure_months
+
+		annotation SummarizationSetBy = Automatic
+
+	column monthly_charges
+		dataType: double
+		lineageTag: 92a57fda-da7c-43ac-ad5a-27fff6f7c7bf
+		summarizeBy: sum
+		sourceColumn: monthly_charges
+
+		annotation SummarizationSetBy = Automatic
+
+	column churned
+		dataType: int64
+		formatString: 0
+		lineageTag: 83755f4b-28eb-4d19-9ce5-e4309dcbd605
+		summarizeBy: none
+		sourceColumn: churned
+
+		annotation SummarizationSetBy = Automatic
+
+	column churn_probability
+		dataType: double
+		lineageTag: b35fcd5e-307f-4e01-a56d-11c87f8b412f
+		summarizeBy: sum
+		sourceColumn: churn_probability
+
+		annotation SummarizationSetBy = Automatic
+
+	column risk_tier
+		dataType: string
+		lineageTag: c155ad5c-f806-4d2d-93a0-e604fcc0bf8e
+		summarizeBy: none
+		sourceColumn: risk_tier
+
+		annotation SummarizationSetBy = Automatic
+
+	partition churn_scores = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "churn_scores_custom.csv"),[Delimiter=",", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"customer_id", type text}, {"contract", type text}, {"internet_service", type text}, {"tenure_months", Int64.Type}, {"monthly_charges", type number}, {"churned", Int64.Type}, {"churn_probability", type number}, {"risk_tier", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

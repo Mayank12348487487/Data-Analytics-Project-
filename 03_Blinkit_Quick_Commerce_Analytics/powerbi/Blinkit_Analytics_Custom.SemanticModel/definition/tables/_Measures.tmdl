@@ -1,0 +1,41 @@
+table _Measures
+	lineageTag: 9a7adf5d-8c30-4396-8830-422ef39ce559
+
+	measure 'Total Orders' = DISTINCTCOUNT(orders[order_id])
+		formatString: #,0
+		lineageTag: d6b97462-0cfb-4a75-9f7a-b09f2df2df87
+
+	measure 'Order Revenue INR' = SUM(orders[order_total])
+		formatString: #,0
+		lineageTag: 54f0b37e-e75e-4bbd-8044-6b8175874c2f
+
+	measure 'Item Revenue INR' = SUMX(order_items, order_items[quantity] * order_items[unit_price])
+		formatString: #,0
+		lineageTag: c08dcd36-e8aa-4816-a938-2b7b07452980
+
+	measure 'On-Time Delivery %' = DIVIDE(CALCULATE(COUNTROWS(delivery), delivery[delivery_status] = "On Time"), COUNTROWS(delivery), 0)
+		formatString: 0.0%
+		lineageTag: c12a2ab1-bded-4255-af82-5385cc9709c2
+
+	measure 'Avg CSAT' = AVERAGE(feedback[rating])
+		formatString: 0.00
+		lineageTag: 7c78bdd8-aebc-4378-b05f-67f92734e607
+
+	measure 'Blended ROAS' = DIVIDE(SUM(marketing[revenue_generated]), SUM(marketing[spend]), 0)
+		formatString: 0.00"x"
+		lineageTag: cfb15b8a-afd7-492e-9164-99bd471c29aa
+
+	column Column
+		formatString: 0
+		lineageTag: d87a6522-23f0-4e48-ab37-d1f444939cc5
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = 6e285b8305794a4aad3c654150624f37

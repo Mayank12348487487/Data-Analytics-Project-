@@ -1,0 +1,501 @@
+customer_id,customer_name,email,country,city,segment,registration_date,total_orders,total_spent,loyalty_points
+1,Customer 1,customer1@email.com,Australia,Toronto,Home Office,2019-02-25 16:20:33,43,11246.29,4033
+2,Customer 2,customer2@email.com,USA,Manchester,Home Office,2019-09-29 18:24:35,45,12195.37,989
+3,Customer 3,customer3@email.com,Australia,Manchester,Corporate,2021-09-03 00:29:01,21,9881.53,3744
+4,Customer 4,customer4@email.com,Japan,Vancouver,Consumer,2019-11-26 20:49:16,23,2008.63,2686
+5,Customer 5,customer5@email.com,Germany,Tokyo,Consumer,2020-01-07 05:21:32,43,5140.19,419
+6,Customer 6,customer6@email.com,Australia,Chicago,Corporate,2020-03-07 21:35:07,16,13928.45,593
+7,Customer 7,customer7@email.com,UK,Manchester,Home Office,2019-11-14 10:38:30,47,3446.77,1774
+8,Customer 8,customer8@email.com,Australia,Vancouver,Corporate,2019-10-08 00:16:01,15,5645.29,2459
+9,Customer 9,customer9@email.com,Germany,New York,Corporate,2024-01-16 04:13:19,25,6537.95,935
+10,Customer 10,customer10@email.com,USA,Chicago,Corporate,2021-12-09 15:41:00,36,6647.13,3808
+11,Customer 11,customer11@email.com,Canada,Manchester,Corporate,2020-11-23 15:24:10,11,9232.8,331
+12,Customer 12,customer12@email.com,USA,Berlin,Consumer,2024-12-11 15:38:24,15,14151.83,3449
+13,Customer 13,customer13@email.com,USA,Sydney,Consumer,2019-12-05 16:51:28,4,3686.32,2702
+14,Customer 14,customer14@email.com,UK,Manchester,Corporate,2020-05-02 08:07:58,21,1910.37,4006
+15,Customer 15,customer15@email.com,Germany,Chicago,Home Office,2019-03-26 06:38:25,13,3042.31,3868
+16,Customer 16,customer16@email.com,USA,Vancouver,Corporate,2020-03-23 16:13:47,22,13315.18,4200
+17,Customer 17,customer17@email.com,USA,London,Consumer,2020-03-26 23:48:15,19,9722.58,201
+18,Customer 18,customer18@email.com,Canada,New York,Consumer,2024-06-10 16:24:55,34,4360.01,2497
+19,Customer 19,customer19@email.com,France,Chicago,Home Office,2019-11-04 04:19:56,14,12257.61,1842
+20,Customer 20,customer20@email.com,Canada,Toronto,Corporate,2023-01-23 14:56:34,4,12934.41,1866
+21,Customer 21,customer21@email.com,Germany,Sydney,Consumer,2019-06-21 10:29:03,48,12713.06,1996
+22,Customer 22,customer22@email.com,Germany,Toronto,Consumer,2023-07-16 11:41:06,46,13792.01,909
+23,Customer 23,customer23@email.com,UK,Vancouver,Corporate,2020-07-02 04:48:29,27,3858.39,4305
+24,Customer 24,customer24@email.com,Australia,London,Corporate,2021-07-05 01:07:18,29,11350.12,4658
+25,Customer 25,customer25@email.com,Australia,New York,Home Office,2024-08-13 08:56:41,47,6962.04,3189
+26,Customer 26,customer26@email.com,Australia,Berlin,Home Office,2022-06-21 05:08:47,28,12645.78,770
+27,Customer 27,customer27@email.com,France,Chicago,Home Office,2022-10-05 01:44:01,35,10954.51,3155
+28,Customer 28,customer28@email.com,Germany,Chicago,Corporate,2022-12-31 02:21:50,8,11669.07,2501
+29,Customer 29,customer29@email.com,France,Vancouver,Corporate,2021-05-02 14:11:39,16,9876.81,2714
+30,Customer 30,customer30@email.com,Australia,Vancouver,Home Office,2020-01-14 21:16:43,42,2743.69,4724
+31,Customer 31,customer31@email.com,Australia,Manchester,Consumer,2019-07-03 20:52:52,36,8220.9,3585
+32,Customer 32,customer32@email.com,Canada,London,Consumer,2024-06-11 21:27:56,30,14771.58,1628
+33,Customer 33,customer33@email.com,Germany,Sydney,Corporate,2024-04-13 02:31:49,18,14067.08,386
+34,Customer 34,customer34@email.com,Australia,Sydney,Consumer,2019-01-20 04:11:11,2,743.29,3421
+35,Customer 35,customer35@email.com,USA,Paris,Corporate,2021-11-02 15:55:15,49,2555.74,4008
+36,Customer 36,customer36@email.com,Japan,Tokyo,Home Office,2019-09-23 07:21:21,13,2062.76,4093
+37,Customer 37,customer37@email.com,Germany,Tokyo,Corporate,2020-05-02 01:20:03,4,10917.1,4363
+38,Customer 38,customer38@email.com,France,Sydney,Corporate,2024-08-18 21:23:11,26,12285.0,2466
+39,Customer 39,customer39@email.com,Germany,Manchester,Corporate,2021-10-24 14:45:36,25,3281.32,2282
+40,Customer 40,customer40@email.com,UK,New York,Consumer,2021-11-09 03:14:19,30,7637.21,1856
+41,Customer 41,customer41@email.com,USA,Sydney,Corporate,2019-08-30 02:59:33,11,12626.48,1998
+42,Customer 42,customer42@email.com,Australia,Toronto,Consumer,2021-11-13 11:52:48,7,11018.74,1236
+43,Customer 43,customer43@email.com,UK,Sydney,Home Office,2021-09-04 19:46:17,31,8179.33,4669
+44,Customer 44,customer44@email.com,Canada,Toronto,Home Office,2023-11-29 05:49:41,44,8896.18,4144
+45,Customer 45,customer45@email.com,Germany,Vancouver,Consumer,2023-07-18 11:32:16,10,7674.57,1150
+46,Customer 46,customer46@email.com,Germany,Tokyo,Corporate,2020-08-29 04:30:47,39,4533.47,4318
+47,Customer 47,customer47@email.com,Canada,Paris,Home Office,2024-06-07 04:02:25,13,8518.83,1431
+48,Customer 48,customer48@email.com,Japan,Paris,Corporate,2023-11-25 00:30:55,31,10364.39,1819
+49,Customer 49,customer49@email.com,UK,Manchester,Consumer,2023-04-09 19:14:36,7,13112.51,2324
+50,Customer 50,customer50@email.com,USA,London,Corporate,2020-02-25 11:08:59,49,9580.74,1130
+51,Customer 51,customer51@email.com,Australia,Sydney,Home Office,2022-01-27 03:24:42,42,11440.71,2658
+52,Customer 52,customer52@email.com,UK,Toronto,Corporate,2019-09-10 20:06:58,42,2485.07,3500
+53,Customer 53,customer53@email.com,France,Manchester,Home Office,2023-05-05 13:14:27,36,6977.21,374
+54,Customer 54,customer54@email.com,Australia,London,Corporate,2020-02-15 18:22:52,20,239.04,2120
+55,Customer 55,customer55@email.com,UK,Sydney,Home Office,2020-03-04 02:49:47,4,3775.52,4020
+56,Customer 56,customer56@email.com,USA,Paris,Home Office,2022-05-07 05:20:06,7,10924.28,2021
+57,Customer 57,customer57@email.com,Germany,Tokyo,Home Office,2019-06-05 09:38:36,1,14877.97,3705
+58,Customer 58,customer58@email.com,UK,London,Consumer,2022-01-04 18:25:14,44,1577.75,3259
+59,Customer 59,customer59@email.com,Canada,Manchester,Consumer,2020-03-24 00:51:44,45,6082.27,3435
+60,Customer 60,customer60@email.com,USA,Toronto,Consumer,2020-07-06 07:00:21,42,12021.06,1889
+61,Customer 61,customer61@email.com,Japan,Paris,Corporate,2019-11-09 11:03:59,47,3140.13,1823
+62,Customer 62,customer62@email.com,Japan,Vancouver,Corporate,2021-10-11 11:00:02,13,8370.77,1474
+63,Customer 63,customer63@email.com,Germany,Tokyo,Corporate,2019-05-05 17:03:06,22,11022.76,2242
+64,Customer 64,customer64@email.com,USA,Sydney,Home Office,2019-02-21 04:13:10,21,9278.18,3243
+65,Customer 65,customer65@email.com,Australia,London,Corporate,2020-02-22 16:49:29,22,2901.57,3134
+66,Customer 66,customer66@email.com,Canada,Vancouver,Consumer,2023-08-15 01:56:49,28,5395.23,2070
+67,Customer 67,customer67@email.com,Australia,Toronto,Consumer,2022-03-20 11:42:37,9,11778.5,359
+68,Customer 68,customer68@email.com,Australia,Tokyo,Home Office,2023-03-23 23:27:29,26,8357.98,2041
+69,Customer 69,customer69@email.com,France,Vancouver,Home Office,2019-12-05 05:02:59,9,177.92,1141
+70,Customer 70,customer70@email.com,USA,Sydney,Corporate,2024-05-27 04:19:46,15,11438.76,1635
+71,Customer 71,customer71@email.com,USA,New York,Home Office,2020-11-21 07:51:40,10,626.14,4000
+72,Customer 72,customer72@email.com,Japan,Sydney,Consumer,2024-09-04 09:42:00,24,11211.43,1943
+73,Customer 73,customer73@email.com,UK,Paris,Consumer,2024-04-04 00:00:38,42,3116.96,4774
+74,Customer 74,customer74@email.com,Canada,London,Consumer,2022-09-05 08:59:58,8,14375.29,3361
+75,Customer 75,customer75@email.com,Canada,Berlin,Consumer,2020-10-29 03:35:56,24,5582.32,2980
+76,Customer 76,customer76@email.com,Japan,Sydney,Home Office,2019-11-04 07:41:16,16,4971.28,6
+77,Customer 77,customer77@email.com,France,Chicago,Corporate,2023-07-12 20:11:31,49,2318.43,3267
+78,Customer 78,customer78@email.com,Canada,Berlin,Corporate,2022-09-26 09:45:03,26,4653.5,1591
+79,Customer 79,customer79@email.com,USA,Berlin,Home Office,2021-09-15 07:00:17,27,13162.1,4928
+80,Customer 80,customer80@email.com,Japan,London,Corporate,2022-02-08 12:38:06,37,14945.38,3264
+81,Customer 81,customer81@email.com,Japan,London,Consumer,2024-10-16 08:31:15,4,5587.81,2606
+82,Customer 82,customer82@email.com,France,Toronto,Home Office,2023-01-07 00:15:17,24,6784.3,3219
+83,Customer 83,customer83@email.com,Canada,Paris,Home Office,2019-11-11 22:06:02,19,10858.86,3273
+84,Customer 84,customer84@email.com,France,Toronto,Consumer,2022-03-02 05:41:46,36,13304.32,913
+85,Customer 85,customer85@email.com,Canada,Vancouver,Corporate,2020-10-26 07:20:48,39,8936.36,2011
+86,Customer 86,customer86@email.com,Japan,Vancouver,Home Office,2022-07-03 09:01:49,10,5933.73,1442
+87,Customer 87,customer87@email.com,Japan,Vancouver,Corporate,2022-07-19 08:16:43,25,6248.07,3054
+88,Customer 88,customer88@email.com,Canada,New York,Consumer,2023-04-06 01:07:03,18,10464.71,3546
+89,Customer 89,customer89@email.com,UK,Sydney,Corporate,2024-12-15 19:43:24,19,147.95,4221
+90,Customer 90,customer90@email.com,Japan,Manchester,Home Office,2019-11-01 00:34:28,36,9331.88,4912
+91,Customer 91,customer91@email.com,Canada,London,Home Office,2023-09-13 05:20:46,10,5396.85,2928
+92,Customer 92,customer92@email.com,Japan,Manchester,Corporate,2020-11-03 09:04:58,33,11933.54,1829
+93,Customer 93,customer93@email.com,France,Tokyo,Home Office,2022-09-05 04:40:51,5,1485.56,575
+94,Customer 94,customer94@email.com,USA,London,Corporate,2022-01-28 04:09:41,47,8864.21,929
+95,Customer 95,customer95@email.com,UK,London,Home Office,2020-05-16 18:42:26,49,7266.5,3759
+96,Customer 96,customer96@email.com,Japan,London,Home Office,2022-04-18 17:51:52,35,9670.65,3699
+97,Customer 97,customer97@email.com,Canada,Manchester,Home Office,2019-08-27 13:08:20,44,1066.32,1463
+98,Customer 98,customer98@email.com,Canada,London,Corporate,2023-09-03 18:03:44,34,8741.76,3275
+99,Customer 99,customer99@email.com,France,Chicago,Home Office,2020-02-14 17:58:17,33,8466.12,4928
+100,Customer 100,customer100@email.com,UK,New York,Home Office,2021-08-07 10:14:19,21,8453.84,1054
+101,Customer 101,customer101@email.com,Japan,Tokyo,Corporate,2024-01-10 10:27:49,17,9091.97,1900
+102,Customer 102,customer102@email.com,Canada,Sydney,Corporate,2024-10-11 10:18:54,22,10179.37,1457
+103,Customer 103,customer103@email.com,USA,Berlin,Consumer,2022-06-26 19:36:28,48,12094.34,1399
+104,Customer 104,customer104@email.com,Australia,Chicago,Corporate,2020-10-01 05:33:22,37,4120.33,3415
+105,Customer 105,customer105@email.com,Japan,Manchester,Corporate,2023-03-28 16:24:31,15,12393.24,442
+106,Customer 106,customer106@email.com,USA,Paris,Home Office,2022-08-18 14:45:44,35,7524.01,3650
+107,Customer 107,customer107@email.com,Canada,Chicago,Consumer,2022-09-25 06:09:27,28,1248.17,4652
+108,Customer 108,customer108@email.com,USA,Berlin,Corporate,2019-01-13 10:36:01,7,972.41,1178
+109,Customer 109,customer109@email.com,UK,Vancouver,Home Office,2023-08-19 18:18:19,32,5080.15,4458
+110,Customer 110,customer110@email.com,Japan,Berlin,Corporate,2023-11-11 03:34:39,11,11794.96,1257
+111,Customer 111,customer111@email.com,Japan,Paris,Home Office,2024-11-19 02:44:42,10,10644.45,3634
+112,Customer 112,customer112@email.com,Canada,Chicago,Home Office,2023-03-06 18:41:11,9,11850.36,1841
+113,Customer 113,customer113@email.com,France,Berlin,Home Office,2023-08-30 08:45:47,14,7807.31,2309
+114,Customer 114,customer114@email.com,UK,Sydney,Consumer,2021-03-16 08:50:32,13,6658.97,910
+115,Customer 115,customer115@email.com,USA,Manchester,Home Office,2022-11-25 22:04:12,25,2297.04,4340
+116,Customer 116,customer116@email.com,Canada,Chicago,Corporate,2022-08-15 03:17:08,2,4990.07,4637
+117,Customer 117,customer117@email.com,UK,Chicago,Corporate,2022-11-25 14:21:59,35,6566.89,4009
+118,Customer 118,customer118@email.com,USA,Paris,Home Office,2021-11-06 00:43:58,7,1420.15,2169
+119,Customer 119,customer119@email.com,Canada,Tokyo,Home Office,2021-03-15 23:45:30,21,3387.12,2172
+120,Customer 120,customer120@email.com,Australia,Vancouver,Home Office,2023-05-24 19:23:25,18,9013.56,123
+121,Customer 121,customer121@email.com,Germany,Vancouver,Consumer,2023-02-17 22:12:01,3,11061.38,3158
+122,Customer 122,customer122@email.com,France,Tokyo,Home Office,2020-07-02 00:08:19,42,14975.38,785
+123,Customer 123,customer123@email.com,USA,London,Consumer,2021-06-06 22:03:50,39,14003.39,2416
+124,Customer 124,customer124@email.com,Australia,Berlin,Home Office,2019-03-02 15:53:38,41,9674.22,796
+125,Customer 125,customer125@email.com,USA,Manchester,Corporate,2019-11-07 10:26:07,49,6376.6,4172
+126,Customer 126,customer126@email.com,Germany,London,Consumer,2023-06-05 21:14:28,11,9579.04,4154
+127,Customer 127,customer127@email.com,Germany,Paris,Home Office,2024-01-06 03:05:59,39,11806.21,1936
+128,Customer 128,customer128@email.com,Japan,New York,Home Office,2023-01-31 20:50:01,24,1863.21,2156
+129,Customer 129,customer129@email.com,UK,Chicago,Home Office,2022-05-07 17:42:38,46,6207.58,3807
+130,Customer 130,customer130@email.com,France,Sydney,Home Office,2024-12-28 08:43:04,19,12613.05,1301
+131,Customer 131,customer131@email.com,France,Vancouver,Corporate,2019-03-03 05:38:37,4,5819.11,4163
+132,Customer 132,customer132@email.com,USA,Toronto,Consumer,2023-11-16 23:35:34,26,8620.9,3140
+133,Customer 133,customer133@email.com,Germany,Vancouver,Home Office,2019-01-10 05:39:28,38,8857.76,3236
+134,Customer 134,customer134@email.com,France,Toronto,Consumer,2020-10-09 11:06:13,42,2848.7,2352
+135,Customer 135,customer135@email.com,Canada,Paris,Consumer,2024-03-05 23:39:27,32,5497.31,1932
+136,Customer 136,customer136@email.com,France,Toronto,Home Office,2023-11-16 21:27:23,39,5084.22,2721
+137,Customer 137,customer137@email.com,USA,London,Home Office,2019-03-26 22:50:38,45,490.33,364
+138,Customer 138,customer138@email.com,Australia,Paris,Consumer,2022-08-11 06:57:25,46,460.46,4916
+139,Customer 139,customer139@email.com,Japan,Chicago,Consumer,2021-08-25 22:17:25,36,12492.29,2390
+140,Customer 140,customer140@email.com,Japan,Vancouver,Consumer,2020-10-29 09:12:20,40,4168.76,946
+141,Customer 141,customer141@email.com,Australia,London,Corporate,2021-08-02 04:00:52,37,7819.37,1377
+142,Customer 142,customer142@email.com,France,Tokyo,Corporate,2022-10-12 03:39:45,33,4551.01,1439
+143,Customer 143,customer143@email.com,UK,Toronto,Corporate,2021-05-30 20:57:48,36,14116.12,3180
+144,Customer 144,customer144@email.com,Germany,Berlin,Consumer,2022-05-06 21:51:12,3,3963.52,4857
+145,Customer 145,customer145@email.com,Australia,Chicago,Corporate,2020-07-31 15:50:31,9,6501.89,340
+146,Customer 146,customer146@email.com,USA,Sydney,Home Office,2022-09-09 01:53:24,8,13103.68,2989
+147,Customer 147,customer147@email.com,USA,New York,Consumer,2020-05-09 11:05:53,33,12644.81,382
+148,Customer 148,customer148@email.com,Germany,Tokyo,Corporate,2021-05-19 14:37:51,6,2872.91,1556
+149,Customer 149,customer149@email.com,Japan,New York,Home Office,2021-10-18 07:14:25,41,12059.39,299
+150,Customer 150,customer150@email.com,Germany,Tokyo,Home Office,2024-10-10 15:29:49,39,6926.98,138
+151,Customer 151,customer151@email.com,Germany,Vancouver,Corporate,2024-01-24 05:09:02,4,7296.24,358
+152,Customer 152,customer152@email.com,Australia,Sydney,Home Office,2024-02-09 03:45:34,13,2088.85,4931
+153,Customer 153,customer153@email.com,USA,Berlin,Home Office,2023-09-06 10:02:13,49,1300.96,1522
+154,Customer 154,customer154@email.com,Germany,Tokyo,Consumer,2024-09-02 01:23:43,2,10946.3,3456
+155,Customer 155,customer155@email.com,Australia,Toronto,Home Office,2023-05-09 22:13:30,5,7497.27,1627
+156,Customer 156,customer156@email.com,Germany,Sydney,Consumer,2020-01-07 22:14:04,44,6609.08,1303
+157,Customer 157,customer157@email.com,USA,Berlin,Home Office,2019-12-17 22:02:00,27,10969.67,1134
+158,Customer 158,customer158@email.com,USA,New York,Consumer,2021-01-23 01:01:47,32,11506.14,2186
+159,Customer 159,customer159@email.com,UK,Sydney,Home Office,2023-01-23 21:36:37,21,2467.73,3170
+160,Customer 160,customer160@email.com,France,Toronto,Corporate,2023-06-20 10:10:48,8,9192.35,3835
+161,Customer 161,customer161@email.com,Canada,Sydney,Home Office,2024-05-23 11:05:43,38,2116.78,2151
+162,Customer 162,customer162@email.com,USA,London,Corporate,2024-01-03 14:34:50,8,11295.49,1237
+163,Customer 163,customer163@email.com,Canada,London,Home Office,2024-11-07 21:17:09,3,9888.63,3735
+164,Customer 164,customer164@email.com,UK,New York,Corporate,2024-10-10 05:10:47,44,14353.56,2834
+165,Customer 165,customer165@email.com,France,Paris,Corporate,2021-11-06 01:00:24,3,1127.47,4260
+166,Customer 166,customer166@email.com,Australia,Chicago,Consumer,2024-06-25 22:42:19,22,950.12,998
+167,Customer 167,customer167@email.com,France,London,Corporate,2020-02-22 18:57:49,6,4304.59,2567
+168,Customer 168,customer168@email.com,France,Chicago,Home Office,2021-05-19 17:00:15,2,3999.41,1307
+169,Customer 169,customer169@email.com,Australia,Chicago,Corporate,2021-07-02 01:26:38,23,3779.98,656
+170,Customer 170,customer170@email.com,UK,Manchester,Home Office,2022-02-09 20:36:43,44,13603.19,2660
+171,Customer 171,customer171@email.com,Germany,New York,Corporate,2021-01-13 21:54:27,2,3818.24,2211
+172,Customer 172,customer172@email.com,France,Toronto,Home Office,2023-07-25 02:49:04,38,4152.05,1909
+173,Customer 173,customer173@email.com,France,New York,Home Office,2022-07-06 18:15:03,17,11415.03,3730
+174,Customer 174,customer174@email.com,UK,Paris,Home Office,2020-04-30 17:04:31,35,6801.12,2046
+175,Customer 175,customer175@email.com,Germany,Berlin,Home Office,2019-07-05 19:01:05,34,11672.99,3162
+176,Customer 176,customer176@email.com,France,London,Home Office,2020-11-25 00:29:47,23,1073.96,1140
+177,Customer 177,customer177@email.com,France,Vancouver,Corporate,2020-05-07 22:34:08,30,7364.81,266
+178,Customer 178,customer178@email.com,Germany,Manchester,Home Office,2021-05-30 10:48:33,8,600.84,1845
+179,Customer 179,customer179@email.com,USA,Vancouver,Corporate,2023-08-30 04:32:32,22,1033.53,1708
+180,Customer 180,customer180@email.com,Japan,Tokyo,Consumer,2022-06-14 23:24:16,44,13605.92,3630
+181,Customer 181,customer181@email.com,Australia,Toronto,Consumer,2020-01-10 11:47:52,36,2174.76,3211
+182,Customer 182,customer182@email.com,USA,Paris,Corporate,2024-03-10 07:12:12,5,8033.07,2293
+183,Customer 183,customer183@email.com,Japan,Berlin,Home Office,2021-09-21 15:07:09,13,6225.32,3732
+184,Customer 184,customer184@email.com,Australia,Paris,Corporate,2023-07-09 12:50:40,29,5275.42,3829
+185,Customer 185,customer185@email.com,Australia,Toronto,Consumer,2020-08-20 05:19:08,31,13507.52,1510
+186,Customer 186,customer186@email.com,Japan,New York,Corporate,2021-03-10 06:23:47,47,425.17,475
+187,Customer 187,customer187@email.com,France,Berlin,Corporate,2021-12-25 19:29:25,16,9990.47,976
+188,Customer 188,customer188@email.com,Australia,Tokyo,Home Office,2020-04-21 22:55:34,42,14454.58,1207
+189,Customer 189,customer189@email.com,Japan,Manchester,Consumer,2020-01-19 13:14:41,30,8446.51,1960
+190,Customer 190,customer190@email.com,Canada,Chicago,Home Office,2024-06-09 17:45:09,16,14058.65,557
+191,Customer 191,customer191@email.com,Germany,Toronto,Home Office,2019-09-08 13:57:58,12,878.64,882
+192,Customer 192,customer192@email.com,Germany,Toronto,Corporate,2020-10-26 02:00:57,17,6340.02,2194
+193,Customer 193,customer193@email.com,Canada,Chicago,Corporate,2019-04-08 16:17:49,16,3976.35,4761
+194,Customer 194,customer194@email.com,Germany,Manchester,Corporate,2019-10-11 01:08:09,12,10989.23,2667
+195,Customer 195,customer195@email.com,UK,Vancouver,Corporate,2020-03-20 10:42:22,8,14721.33,4959
+196,Customer 196,customer196@email.com,Japan,New York,Home Office,2020-09-20 20:19:45,20,3922.3,4677
+197,Customer 197,customer197@email.com,Germany,Vancouver,Home Office,2024-08-09 05:49:29,3,9847.2,4790
+198,Customer 198,customer198@email.com,Germany,Manchester,Corporate,2024-10-12 19:41:42,16,3051.65,1610
+199,Customer 199,customer199@email.com,Germany,Berlin,Corporate,2024-09-22 04:53:04,30,8523.42,3488
+200,Customer 200,customer200@email.com,Australia,London,Consumer,2020-11-29 10:16:07,45,7012.59,2454
+201,Customer 201,customer201@email.com,USA,Paris,Home Office,2020-07-22 04:49:14,23,14582.88,4494
+202,Customer 202,customer202@email.com,UK,Tokyo,Home Office,2021-08-01 06:54:58,28,9167.06,1946
+203,Customer 203,customer203@email.com,Germany,New York,Home Office,2021-11-20 22:00:26,40,5307.64,4810
+204,Customer 204,customer204@email.com,UK,Manchester,Corporate,2023-04-20 03:44:05,5,1800.03,4799
+205,Customer 205,customer205@email.com,Australia,Sydney,Corporate,2023-05-24 11:31:20,20,2353.58,2808
+206,Customer 206,customer206@email.com,UK,Berlin,Corporate,2024-08-14 20:27:11,40,3457.22,3825
+207,Customer 207,customer207@email.com,UK,Manchester,Consumer,2021-12-07 18:41:53,44,3839.4,3536
+208,Customer 208,customer208@email.com,Canada,Tokyo,Corporate,2020-05-04 16:03:19,1,12774.18,3802
+209,Customer 209,customer209@email.com,Australia,London,Consumer,2022-08-14 15:26:41,30,8462.22,4177
+210,Customer 210,customer210@email.com,Germany,Toronto,Corporate,2019-01-16 03:28:27,21,7898.52,4699
+211,Customer 211,customer211@email.com,USA,Vancouver,Home Office,2023-07-20 10:52:03,20,1810.06,1970
+212,Customer 212,customer212@email.com,USA,Sydney,Consumer,2022-09-01 16:50:05,6,12916.08,3822
+213,Customer 213,customer213@email.com,Japan,Toronto,Corporate,2019-04-26 13:58:18,22,10869.93,2819
+214,Customer 214,customer214@email.com,USA,Vancouver,Corporate,2021-05-25 15:19:34,18,1108.26,902
+215,Customer 215,customer215@email.com,USA,Vancouver,Home Office,2023-11-16 15:03:38,8,10646.74,364
+216,Customer 216,customer216@email.com,Germany,Vancouver,Corporate,2021-09-12 02:11:31,39,8198.72,4258
+217,Customer 217,customer217@email.com,USA,Vancouver,Home Office,2023-10-05 15:49:25,32,1317.71,3119
+218,Customer 218,customer218@email.com,Australia,Vancouver,Corporate,2019-08-27 11:57:45,33,6928.68,2558
+219,Customer 219,customer219@email.com,Australia,New York,Consumer,2023-08-09 19:48:37,16,7321.97,1863
+220,Customer 220,customer220@email.com,UK,Tokyo,Consumer,2021-01-06 14:54:17,12,2570.04,115
+221,Customer 221,customer221@email.com,Japan,Chicago,Home Office,2024-11-27 14:47:26,38,14190.9,2384
+222,Customer 222,customer222@email.com,Canada,New York,Corporate,2021-07-12 12:03:14,34,12764.63,4976
+223,Customer 223,customer223@email.com,France,Tokyo,Home Office,2024-07-18 21:32:46,14,10068.43,3935
+224,Customer 224,customer224@email.com,USA,Sydney,Home Office,2022-08-05 11:36:08,36,6988.2,4935
+225,Customer 225,customer225@email.com,France,Paris,Corporate,2024-04-22 16:11:39,33,6235.31,2490
+226,Customer 226,customer226@email.com,France,New York,Consumer,2019-02-25 00:57:49,23,9799.5,942
+227,Customer 227,customer227@email.com,France,Sydney,Consumer,2021-08-08 22:57:14,45,8226.93,1724
+228,Customer 228,customer228@email.com,UK,Toronto,Home Office,2024-01-30 12:19:29,2,1027.87,2334
+229,Customer 229,customer229@email.com,Australia,Sydney,Home Office,2023-03-11 00:21:31,41,7736.29,2767
+230,Customer 230,customer230@email.com,USA,Berlin,Home Office,2022-06-11 09:08:27,21,12115.41,1137
+231,Customer 231,customer231@email.com,Germany,Toronto,Consumer,2023-09-14 05:24:28,2,6942.67,2527
+232,Customer 232,customer232@email.com,UK,Manchester,Consumer,2024-09-07 20:12:08,27,874.15,4117
+233,Customer 233,customer233@email.com,Japan,Sydney,Consumer,2023-04-26 12:15:53,9,11815.55,3420
+234,Customer 234,customer234@email.com,Australia,London,Home Office,2021-04-01 02:04:02,1,3100.32,4778
+235,Customer 235,customer235@email.com,Japan,New York,Home Office,2024-03-22 03:32:06,11,3953.45,3906
+236,Customer 236,customer236@email.com,Germany,Sydney,Consumer,2023-06-13 15:51:09,3,2554.12,3637
+237,Customer 237,customer237@email.com,Japan,Vancouver,Home Office,2022-04-27 17:18:27,23,5020.2,2953
+238,Customer 238,customer238@email.com,Australia,Sydney,Consumer,2024-05-27 10:09:58,26,11375.6,2367
+239,Customer 239,customer239@email.com,USA,London,Consumer,2023-08-03 14:56:54,4,7838.85,4221
+240,Customer 240,customer240@email.com,UK,Chicago,Consumer,2024-12-10 10:23:27,18,3152.73,276
+241,Customer 241,customer241@email.com,France,Chicago,Corporate,2023-12-29 00:02:51,6,13179.67,1999
+242,Customer 242,customer242@email.com,UK,London,Corporate,2021-11-03 00:18:13,35,13205.77,1227
+243,Customer 243,customer243@email.com,UK,London,Home Office,2023-04-25 21:41:37,22,13071.62,3752
+244,Customer 244,customer244@email.com,USA,Toronto,Corporate,2022-11-05 23:05:54,43,3658.06,3735
+245,Customer 245,customer245@email.com,France,Chicago,Consumer,2024-07-28 20:54:45,15,6823.47,695
+246,Customer 246,customer246@email.com,France,New York,Home Office,2021-09-11 23:45:40,22,14776.35,1309
+247,Customer 247,customer247@email.com,Canada,Paris,Consumer,2024-10-12 14:59:03,37,11602.99,4152
+248,Customer 248,customer248@email.com,Canada,Berlin,Consumer,2024-01-28 20:28:24,42,504.79,3234
+249,Customer 249,customer249@email.com,Australia,New York,Home Office,2022-06-12 22:43:14,12,1071.55,4114
+250,Customer 250,customer250@email.com,Germany,Berlin,Consumer,2021-08-03 19:29:31,47,7012.58,2311
+251,Customer 251,customer251@email.com,Canada,New York,Corporate,2020-08-21 15:12:09,49,13647.38,2841
+252,Customer 252,customer252@email.com,Japan,Sydney,Home Office,2022-11-05 21:06:58,42,8126.66,4208
+253,Customer 253,customer253@email.com,USA,Paris,Corporate,2023-07-02 11:27:56,38,7517.41,3559
+254,Customer 254,customer254@email.com,UK,Vancouver,Corporate,2020-04-27 02:39:24,18,1671.56,3398
+255,Customer 255,customer255@email.com,Japan,Tokyo,Home Office,2024-11-27 09:58:13,45,9886.02,541
+256,Customer 256,customer256@email.com,France,Vancouver,Consumer,2023-03-04 17:51:58,35,12349.34,2694
+257,Customer 257,customer257@email.com,UK,Chicago,Corporate,2021-03-10 06:08:14,30,5768.26,4674
+258,Customer 258,customer258@email.com,USA,Paris,Corporate,2020-01-17 22:02:08,24,11656.62,1088
+259,Customer 259,customer259@email.com,Japan,New York,Corporate,2022-10-21 12:31:02,42,14470.7,3363
+260,Customer 260,customer260@email.com,UK,Berlin,Home Office,2022-06-02 20:51:23,30,3136.12,24
+261,Customer 261,customer261@email.com,France,Paris,Consumer,2022-03-03 06:46:44,14,7897.61,1572
+262,Customer 262,customer262@email.com,Canada,Sydney,Consumer,2024-05-25 23:02:54,6,4378.36,2958
+263,Customer 263,customer263@email.com,Japan,New York,Home Office,2024-07-26 12:23:21,3,11913.53,4236
+264,Customer 264,customer264@email.com,Germany,Sydney,Home Office,2023-08-05 11:42:15,16,8706.14,1767
+265,Customer 265,customer265@email.com,Japan,Paris,Consumer,2019-07-07 03:36:04,7,9555.28,4743
+266,Customer 266,customer266@email.com,France,Toronto,Home Office,2023-07-21 01:29:39,14,11988.92,2235
+267,Customer 267,customer267@email.com,Japan,Sydney,Home Office,2021-05-31 01:25:17,9,5999.96,200
+268,Customer 268,customer268@email.com,Japan,Tokyo,Home Office,2019-08-29 20:10:35,15,13734.84,3198
+269,Customer 269,customer269@email.com,France,Tokyo,Consumer,2024-06-16 20:07:51,21,8042.13,256
+270,Customer 270,customer270@email.com,France,Chicago,Consumer,2024-11-22 11:32:01,35,2453.53,3747
+271,Customer 271,customer271@email.com,Australia,Tokyo,Corporate,2020-11-26 17:43:14,2,10468.9,4642
+272,Customer 272,customer272@email.com,Australia,Sydney,Consumer,2021-03-15 02:01:03,27,11919.59,2241
+273,Customer 273,customer273@email.com,France,London,Consumer,2022-06-24 12:19:52,2,4819.75,3175
+274,Customer 274,customer274@email.com,USA,Chicago,Corporate,2019-02-25 10:44:51,35,12871.97,3606
+275,Customer 275,customer275@email.com,France,Chicago,Corporate,2023-01-01 04:56:25,18,13601.53,3336
+276,Customer 276,customer276@email.com,Australia,Sydney,Consumer,2024-02-20 22:38:44,14,4225.88,4897
+277,Customer 277,customer277@email.com,Japan,Vancouver,Home Office,2021-10-16 19:32:49,20,14754.47,413
+278,Customer 278,customer278@email.com,Australia,Paris,Corporate,2024-12-11 18:39:31,18,2196.6,2014
+279,Customer 279,customer279@email.com,UK,Toronto,Consumer,2023-10-17 23:20:46,10,3110.03,1381
+280,Customer 280,customer280@email.com,USA,Tokyo,Consumer,2022-07-01 15:30:41,25,2844.95,1098
+281,Customer 281,customer281@email.com,Canada,Toronto,Corporate,2024-11-05 08:36:51,2,13420.45,3426
+282,Customer 282,customer282@email.com,UK,Tokyo,Home Office,2023-01-31 18:32:06,25,9848.96,3655
+283,Customer 283,customer283@email.com,Australia,Manchester,Home Office,2022-08-26 14:48:09,33,2366.35,909
+284,Customer 284,customer284@email.com,Japan,London,Consumer,2023-01-23 20:49:54,36,6660.82,187
+285,Customer 285,customer285@email.com,UK,Vancouver,Corporate,2023-08-10 22:01:29,31,9267.94,4044
+286,Customer 286,customer286@email.com,UK,Paris,Corporate,2024-02-01 08:12:37,14,1343.61,3756
+287,Customer 287,customer287@email.com,UK,Sydney,Corporate,2022-02-25 09:34:03,1,13248.0,2015
+288,Customer 288,customer288@email.com,USA,Toronto,Home Office,2020-03-15 19:03:30,46,12073.69,2092
+289,Customer 289,customer289@email.com,Canada,Toronto,Home Office,2022-11-08 10:29:37,16,7627.58,3644
+290,Customer 290,customer290@email.com,Japan,Sydney,Home Office,2019-11-23 02:38:31,46,14510.19,2130
+291,Customer 291,customer291@email.com,Canada,Paris,Corporate,2022-03-14 02:16:52,3,6324.64,357
+292,Customer 292,customer292@email.com,France,Paris,Consumer,2019-11-23 11:32:50,35,14763.24,2422
+293,Customer 293,customer293@email.com,Australia,Chicago,Home Office,2022-07-16 11:27:21,41,10052.01,4257
+294,Customer 294,customer294@email.com,Germany,Manchester,Corporate,2022-11-09 00:59:51,6,9556.6,4545
+295,Customer 295,customer295@email.com,USA,Tokyo,Corporate,2023-02-15 17:26:59,25,2572.73,1497
+296,Customer 296,customer296@email.com,Canada,London,Consumer,2023-08-19 18:22:39,13,13240.72,2158
+297,Customer 297,customer297@email.com,Australia,Chicago,Consumer,2024-05-10 08:48:29,34,6469.6,2555
+298,Customer 298,customer298@email.com,Australia,Sydney,Corporate,2020-01-10 20:12:25,8,2517.28,2342
+299,Customer 299,customer299@email.com,USA,Chicago,Consumer,2023-08-12 22:25:17,21,287.85,2951
+300,Customer 300,customer300@email.com,USA,New York,Home Office,2020-09-19 02:31:29,34,8440.36,1238
+301,Customer 301,customer301@email.com,Australia,Sydney,Corporate,2024-03-05 12:57:08,4,7958.25,973
+302,Customer 302,customer302@email.com,France,Manchester,Home Office,2024-09-13 02:51:48,25,10818.37,4727
+303,Customer 303,customer303@email.com,Canada,Tokyo,Corporate,2019-11-26 17:13:09,15,13364.84,3965
+304,Customer 304,customer304@email.com,Germany,Paris,Home Office,2023-10-01 13:26:13,4,1283.16,1050
+305,Customer 305,customer305@email.com,Germany,New York,Consumer,2023-02-01 08:12:44,45,10999.3,3701
+306,Customer 306,customer306@email.com,Germany,Toronto,Consumer,2020-01-24 00:01:50,12,2892.44,2780
+307,Customer 307,customer307@email.com,UK,Tokyo,Home Office,2023-02-21 02:33:49,32,12886.84,1588
+308,Customer 308,customer308@email.com,Canada,Sydney,Corporate,2021-01-06 13:47:35,32,12304.05,3878
+309,Customer 309,customer309@email.com,UK,Vancouver,Corporate,2021-04-20 20:15:34,28,8157.83,2368
+310,Customer 310,customer310@email.com,UK,London,Home Office,2024-02-14 03:56:03,13,10682.62,436
+311,Customer 311,customer311@email.com,Australia,New York,Home Office,2023-02-22 17:16:49,31,4783.82,2828
+312,Customer 312,customer312@email.com,UK,London,Consumer,2023-06-17 14:00:06,14,7120.4,1556
+313,Customer 313,customer313@email.com,Japan,Manchester,Consumer,2024-03-30 00:45:57,20,12342.39,3858
+314,Customer 314,customer314@email.com,France,Chicago,Home Office,2022-09-10 07:17:36,18,6943.05,1304
+315,Customer 315,customer315@email.com,France,New York,Home Office,2021-03-10 10:01:30,29,5431.19,2384
+316,Customer 316,customer316@email.com,USA,London,Corporate,2023-05-06 08:53:12,6,7463.77,182
+317,Customer 317,customer317@email.com,USA,Toronto,Corporate,2022-04-10 07:56:11,32,12440.91,1589
+318,Customer 318,customer318@email.com,Canada,Berlin,Home Office,2020-02-09 07:33:21,29,5094.6,1587
+319,Customer 319,customer319@email.com,Canada,Sydney,Corporate,2023-04-27 15:19:00,43,2689.05,659
+320,Customer 320,customer320@email.com,Japan,Sydney,Consumer,2020-03-24 21:41:24,2,10709.01,159
+321,Customer 321,customer321@email.com,France,Tokyo,Corporate,2020-09-22 19:50:22,23,12407.08,3953
+322,Customer 322,customer322@email.com,USA,Manchester,Home Office,2022-07-12 02:58:08,19,1599.5,1011
+323,Customer 323,customer323@email.com,Australia,New York,Consumer,2022-03-12 20:31:35,31,3674.12,52
+324,Customer 324,customer324@email.com,USA,Manchester,Consumer,2023-12-06 04:57:47,5,2215.38,2307
+325,Customer 325,customer325@email.com,UK,London,Consumer,2019-10-19 23:33:11,19,5284.33,1228
+326,Customer 326,customer326@email.com,Germany,Chicago,Corporate,2021-12-12 17:06:43,34,6810.23,1035
+327,Customer 327,customer327@email.com,Australia,Sydney,Corporate,2023-05-26 16:30:36,10,11257.51,3702
+328,Customer 328,customer328@email.com,Germany,Sydney,Consumer,2021-03-20 18:10:54,25,9802.1,4045
+329,Customer 329,customer329@email.com,Germany,Chicago,Consumer,2020-03-08 23:02:33,2,9351.84,4945
+330,Customer 330,customer330@email.com,France,Toronto,Corporate,2020-06-30 15:37:38,11,5350.39,4449
+331,Customer 331,customer331@email.com,Germany,Manchester,Corporate,2019-08-13 21:47:33,31,12637.57,1264
+332,Customer 332,customer332@email.com,Germany,London,Consumer,2021-07-03 03:21:51,15,7122.18,1884
+333,Customer 333,customer333@email.com,UK,Vancouver,Corporate,2021-09-09 23:14:17,9,14688.66,1809
+334,Customer 334,customer334@email.com,Canada,Sydney,Corporate,2020-07-14 14:40:28,23,9548.72,3167
+335,Customer 335,customer335@email.com,Japan,Tokyo,Corporate,2022-05-03 01:25:29,19,1981.34,3797
+336,Customer 336,customer336@email.com,France,Sydney,Corporate,2021-03-25 10:07:25,9,10175.05,2341
+337,Customer 337,customer337@email.com,USA,Paris,Home Office,2021-10-28 19:32:56,35,4944.05,3414
+338,Customer 338,customer338@email.com,UK,Berlin,Home Office,2020-08-16 05:37:08,21,10326.28,817
+339,Customer 339,customer339@email.com,Germany,Toronto,Home Office,2022-06-15 20:43:51,9,1137.65,2437
+340,Customer 340,customer340@email.com,USA,New York,Consumer,2020-07-04 22:57:15,28,2705.73,888
+341,Customer 341,customer341@email.com,UK,London,Corporate,2021-08-16 06:36:48,46,12850.49,667
+342,Customer 342,customer342@email.com,Australia,Chicago,Home Office,2019-05-06 15:46:00,7,3484.98,4728
+343,Customer 343,customer343@email.com,Australia,Vancouver,Corporate,2024-09-20 21:57:19,16,12571.91,2624
+344,Customer 344,customer344@email.com,France,Tokyo,Home Office,2024-10-19 14:42:27,16,4261.21,4232
+345,Customer 345,customer345@email.com,Germany,Vancouver,Consumer,2019-08-05 16:00:27,33,9678.94,4523
+346,Customer 346,customer346@email.com,France,Toronto,Consumer,2023-12-28 22:43:04,4,10442.84,818
+347,Customer 347,customer347@email.com,Australia,Paris,Home Office,2024-11-09 10:31:06,4,7738.56,2188
+348,Customer 348,customer348@email.com,UK,Paris,Consumer,2024-04-12 23:36:04,39,4649.13,1106
+349,Customer 349,customer349@email.com,USA,Chicago,Corporate,2023-07-24 21:16:59,40,3268.4,2224
+350,Customer 350,customer350@email.com,Canada,Berlin,Corporate,2024-01-20 18:51:16,17,594.52,197
+351,Customer 351,customer351@email.com,Germany,Manchester,Consumer,2023-04-30 07:20:16,37,4628.8,2671
+352,Customer 352,customer352@email.com,France,Paris,Corporate,2023-04-24 08:18:56,39,9832.13,3492
+353,Customer 353,customer353@email.com,USA,Chicago,Home Office,2021-06-08 02:20:39,29,14080.74,2448
+354,Customer 354,customer354@email.com,USA,Berlin,Home Office,2020-03-16 20:42:31,36,13080.95,470
+355,Customer 355,customer355@email.com,Canada,Toronto,Home Office,2022-02-10 02:19:07,38,11514.37,1948
+356,Customer 356,customer356@email.com,UK,London,Corporate,2021-06-30 17:54:51,39,11847.87,3899
+357,Customer 357,customer357@email.com,Canada,Toronto,Home Office,2024-06-06 17:31:38,37,10008.28,2010
+358,Customer 358,customer358@email.com,Japan,Chicago,Consumer,2023-08-27 11:35:47,35,3978.27,3800
+359,Customer 359,customer359@email.com,Canada,London,Home Office,2021-09-08 18:12:01,7,13617.21,4118
+360,Customer 360,customer360@email.com,Japan,Chicago,Corporate,2023-03-30 10:42:06,27,10093.91,3796
+361,Customer 361,customer361@email.com,UK,Toronto,Corporate,2024-12-08 21:41:56,28,8450.57,3988
+362,Customer 362,customer362@email.com,UK,Sydney,Home Office,2024-05-09 18:40:28,22,1753.74,234
+363,Customer 363,customer363@email.com,UK,Sydney,Consumer,2021-01-15 19:14:08,14,6761.13,928
+364,Customer 364,customer364@email.com,USA,Toronto,Consumer,2024-01-24 06:43:46,7,6959.34,3607
+365,Customer 365,customer365@email.com,USA,Vancouver,Consumer,2020-12-31 16:37:25,37,12982.0,522
+366,Customer 366,customer366@email.com,Germany,Vancouver,Corporate,2022-07-19 05:31:38,22,8245.06,3523
+367,Customer 367,customer367@email.com,Australia,Paris,Consumer,2019-07-01 17:54:12,5,5767.97,4526
+368,Customer 368,customer368@email.com,Germany,Paris,Corporate,2024-07-21 14:58:40,2,14654.32,4888
+369,Customer 369,customer369@email.com,Canada,London,Home Office,2019-12-26 15:27:44,27,1749.74,1629
+370,Customer 370,customer370@email.com,Canada,London,Home Office,2022-01-07 02:40:50,21,6395.97,4628
+371,Customer 371,customer371@email.com,Germany,Sydney,Corporate,2024-08-28 14:21:01,38,726.17,1316
+372,Customer 372,customer372@email.com,France,Vancouver,Corporate,2019-02-05 04:31:07,15,11124.57,2857
+373,Customer 373,customer373@email.com,Australia,Berlin,Home Office,2022-03-06 09:31:21,21,13779.34,1124
+374,Customer 374,customer374@email.com,Canada,Toronto,Home Office,2022-01-17 11:10:11,10,4272.56,2587
+375,Customer 375,customer375@email.com,France,Berlin,Corporate,2024-10-08 13:41:05,23,12889.29,1023
+376,Customer 376,customer376@email.com,France,London,Home Office,2022-10-04 22:23:19,39,4454.05,1378
+377,Customer 377,customer377@email.com,Japan,Berlin,Home Office,2019-09-03 13:37:46,5,13670.48,3374
+378,Customer 378,customer378@email.com,Australia,Chicago,Consumer,2021-05-13 22:53:49,1,11334.03,1519
+379,Customer 379,customer379@email.com,Japan,New York,Consumer,2020-12-12 10:37:21,13,12093.11,226
+380,Customer 380,customer380@email.com,UK,Sydney,Home Office,2020-06-12 10:52:08,21,368.3,4968
+381,Customer 381,customer381@email.com,USA,Vancouver,Home Office,2020-12-02 21:44:17,26,14445.87,891
+382,Customer 382,customer382@email.com,Germany,Manchester,Consumer,2023-11-05 13:46:04,45,10927.4,4072
+383,Customer 383,customer383@email.com,Japan,Sydney,Home Office,2021-05-25 12:12:22,21,4640.79,2257
+384,Customer 384,customer384@email.com,Australia,Chicago,Corporate,2021-05-06 23:57:18,18,12457.98,2788
+385,Customer 385,customer385@email.com,USA,Vancouver,Home Office,2019-07-30 00:07:19,37,4294.67,396
+386,Customer 386,customer386@email.com,Germany,London,Home Office,2021-02-14 06:47:10,45,13104.03,2078
+387,Customer 387,customer387@email.com,USA,Manchester,Corporate,2021-12-16 04:57:14,32,1777.45,4744
+388,Customer 388,customer388@email.com,Germany,Toronto,Consumer,2023-02-07 22:30:46,36,10584.92,4424
+389,Customer 389,customer389@email.com,USA,Toronto,Home Office,2024-09-12 02:00:11,17,8156.41,3237
+390,Customer 390,customer390@email.com,Japan,Paris,Consumer,2023-05-22 21:46:13,35,1538.36,3893
+391,Customer 391,customer391@email.com,UK,Tokyo,Consumer,2020-12-29 07:37:55,49,3704.22,2005
+392,Customer 392,customer392@email.com,France,Chicago,Home Office,2019-02-06 20:39:50,11,284.82,2016
+393,Customer 393,customer393@email.com,Germany,Vancouver,Home Office,2023-01-29 23:53:35,21,7084.64,3171
+394,Customer 394,customer394@email.com,France,Tokyo,Consumer,2020-01-19 11:56:45,26,4588.85,2668
+395,Customer 395,customer395@email.com,Germany,Tokyo,Home Office,2021-07-10 17:53:55,4,9015.53,1878
+396,Customer 396,customer396@email.com,Australia,Manchester,Home Office,2021-05-04 01:26:39,34,4528.84,1196
+397,Customer 397,customer397@email.com,Australia,Toronto,Consumer,2019-04-26 07:37:21,48,4568.79,1772
+398,Customer 398,customer398@email.com,Germany,London,Consumer,2020-12-14 12:19:53,18,11173.58,161
+399,Customer 399,customer399@email.com,UK,Sydney,Corporate,2024-02-02 06:19:51,40,817.33,3976
+400,Customer 400,customer400@email.com,USA,Toronto,Home Office,2023-05-31 05:04:49,35,13553.14,1751
+401,Customer 401,customer401@email.com,Germany,Chicago,Corporate,2019-02-12 05:00:04,41,12798.73,775
+402,Customer 402,customer402@email.com,USA,Chicago,Consumer,2023-04-10 22:30:24,29,10050.29,939
+403,Customer 403,customer403@email.com,UK,Vancouver,Home Office,2024-11-23 22:04:38,29,8939.0,3220
+404,Customer 404,customer404@email.com,Canada,Sydney,Consumer,2023-03-30 03:55:08,38,13395.31,539
+405,Customer 405,customer405@email.com,Japan,London,Home Office,2019-11-07 16:48:31,42,2861.42,4917
+406,Customer 406,customer406@email.com,France,Vancouver,Home Office,2022-07-08 20:28:30,21,1276.64,1461
+407,Customer 407,customer407@email.com,Germany,Manchester,Corporate,2019-09-21 18:55:42,42,3668.7,355
+408,Customer 408,customer408@email.com,Japan,London,Consumer,2019-09-12 19:29:37,13,11939.22,3604
+409,Customer 409,customer409@email.com,Australia,London,Home Office,2023-12-27 00:05:20,49,616.59,3323
+410,Customer 410,customer410@email.com,UK,Tokyo,Corporate,2022-06-27 08:13:42,41,8783.82,234
+411,Customer 411,customer411@email.com,USA,Vancouver,Consumer,2024-08-06 15:32:06,17,14932.02,1548
+412,Customer 412,customer412@email.com,Germany,New York,Corporate,2019-12-20 15:35:53,9,12849.87,2096
+413,Customer 413,customer413@email.com,Japan,Toronto,Consumer,2021-05-20 17:23:41,41,7869.54,4213
+414,Customer 414,customer414@email.com,USA,Vancouver,Home Office,2021-07-02 12:50:33,1,1048.25,2101
+415,Customer 415,customer415@email.com,Canada,London,Corporate,2020-02-08 03:17:59,2,12487.47,1673
+416,Customer 416,customer416@email.com,Germany,Paris,Corporate,2021-07-09 14:28:00,48,9024.78,2100
+417,Customer 417,customer417@email.com,France,London,Home Office,2023-02-19 13:10:35,29,1812.5,3657
+418,Customer 418,customer418@email.com,Germany,London,Consumer,2019-04-11 18:00:13,33,1498.47,4653
+419,Customer 419,customer419@email.com,France,Sydney,Home Office,2024-12-11 05:38:11,10,13653.44,3596
+420,Customer 420,customer420@email.com,USA,Berlin,Corporate,2024-03-09 10:27:12,40,10071.08,3748
+421,Customer 421,customer421@email.com,Germany,Sydney,Home Office,2022-11-01 14:15:46,21,12456.37,3173
+422,Customer 422,customer422@email.com,Japan,Vancouver,Corporate,2019-06-17 18:57:34,28,13196.79,1815
+423,Customer 423,customer423@email.com,UK,Paris,Home Office,2023-08-12 10:56:15,11,8619.41,3841
+424,Customer 424,customer424@email.com,Australia,Toronto,Consumer,2020-12-13 18:57:17,34,7809.95,2005
+425,Customer 425,customer425@email.com,UK,Paris,Corporate,2021-07-26 18:06:44,8,6513.37,4493
+426,Customer 426,customer426@email.com,Canada,Berlin,Corporate,2024-09-17 09:58:07,22,4822.5,674
+427,Customer 427,customer427@email.com,UK,Vancouver,Consumer,2022-07-28 01:09:24,8,6575.48,386
+428,Customer 428,customer428@email.com,Japan,Paris,Home Office,2020-12-31 00:10:16,49,11630.81,2158
+429,Customer 429,customer429@email.com,Canada,London,Consumer,2023-11-29 05:33:49,15,9068.66,2661
+430,Customer 430,customer430@email.com,USA,Paris,Home Office,2023-06-21 17:58:51,17,13398.6,2064
+431,Customer 431,customer431@email.com,France,Manchester,Consumer,2023-09-01 10:30:25,23,6706.36,3851
+432,Customer 432,customer432@email.com,Australia,Vancouver,Consumer,2024-10-11 09:30:39,24,9145.63,3253
+433,Customer 433,customer433@email.com,USA,Toronto,Corporate,2019-10-06 22:50:38,45,9506.48,4979
+434,Customer 434,customer434@email.com,France,Vancouver,Corporate,2024-05-26 05:08:24,19,8916.29,4636
+435,Customer 435,customer435@email.com,France,London,Home Office,2023-05-06 03:40:24,5,10569.24,4266
+436,Customer 436,customer436@email.com,Canada,Manchester,Consumer,2019-05-01 16:25:48,32,3637.76,739
+437,Customer 437,customer437@email.com,Japan,Manchester,Home Office,2023-05-29 21:23:20,44,7734.22,1401
+438,Customer 438,customer438@email.com,UK,London,Consumer,2022-10-22 23:27:48,1,1652.95,3259
+439,Customer 439,customer439@email.com,UK,London,Consumer,2019-08-13 12:06:36,23,5829.22,2277
+440,Customer 440,customer440@email.com,Australia,Manchester,Corporate,2024-04-07 01:42:54,37,7366.24,3904
+441,Customer 441,customer441@email.com,Japan,Manchester,Consumer,2019-06-24 18:13:23,8,9818.14,3923
+442,Customer 442,customer442@email.com,Australia,Sydney,Corporate,2022-06-22 04:34:41,13,14262.91,4214
+443,Customer 443,customer443@email.com,Japan,Manchester,Corporate,2022-12-19 13:45:32,8,9049.7,3227
+444,Customer 444,customer444@email.com,Canada,New York,Consumer,2021-01-25 03:24:21,23,11179.55,2831
+445,Customer 445,customer445@email.com,Canada,New York,Consumer,2020-12-23 10:43:57,43,7643.36,3758
+446,Customer 446,customer446@email.com,USA,Toronto,Home Office,2024-10-18 07:53:09,1,9548.15,2512
+447,Customer 447,customer447@email.com,Canada,New York,Home Office,2019-02-03 10:08:18,45,1156.89,2151
+448,Customer 448,customer448@email.com,UK,Manchester,Home Office,2022-08-04 03:22:09,24,3890.43,3675
+449,Customer 449,customer449@email.com,Canada,Paris,Corporate,2020-09-02 16:44:01,35,5491.61,2745
+450,Customer 450,customer450@email.com,Canada,Berlin,Corporate,2019-05-24 17:17:00,24,7140.15,3866
+451,Customer 451,customer451@email.com,France,Manchester,Corporate,2019-08-22 10:12:38,17,780.17,3764
+452,Customer 452,customer452@email.com,Canada,Tokyo,Corporate,2019-09-23 03:58:02,5,2186.36,2222
+453,Customer 453,customer453@email.com,Japan,Manchester,Corporate,2019-02-03 10:01:36,20,4224.53,2792
+454,Customer 454,customer454@email.com,Japan,New York,Corporate,2022-04-11 18:11:18,21,14575.84,1697
+455,Customer 455,customer455@email.com,Australia,Chicago,Consumer,2019-10-14 06:21:12,40,5037.07,3462
+456,Customer 456,customer456@email.com,USA,Vancouver,Home Office,2021-02-28 11:02:44,31,7282.41,4063
+457,Customer 457,customer457@email.com,Canada,Paris,Home Office,2020-08-23 18:57:18,46,3021.86,1524
+458,Customer 458,customer458@email.com,Japan,Paris,Home Office,2019-09-16 22:16:32,36,9200.62,4760
+459,Customer 459,customer459@email.com,Australia,Chicago,Consumer,2021-11-18 12:00:06,11,4282.18,32
+460,Customer 460,customer460@email.com,Germany,Berlin,Home Office,2019-02-16 16:10:54,15,3184.19,4025
+461,Customer 461,customer461@email.com,Germany,Tokyo,Corporate,2020-02-01 01:15:00,19,7796.93,2566
+462,Customer 462,customer462@email.com,Japan,Paris,Consumer,2019-09-27 09:57:38,7,182.04,2803
+463,Customer 463,customer463@email.com,France,Chicago,Consumer,2020-11-04 23:26:51,28,214.19,3896
+464,Customer 464,customer464@email.com,Japan,Toronto,Home Office,2020-07-10 10:30:48,43,3364.13,3709
+465,Customer 465,customer465@email.com,France,New York,Corporate,2023-08-17 10:14:56,5,647.15,719
+466,Customer 466,customer466@email.com,Germany,London,Home Office,2019-12-10 23:13:38,5,1709.58,4579
+467,Customer 467,customer467@email.com,Australia,Chicago,Consumer,2024-05-30 23:00:59,30,5149.02,972
+468,Customer 468,customer468@email.com,France,Tokyo,Home Office,2020-12-30 02:28:53,32,12058.53,3718
+469,Customer 469,customer469@email.com,Australia,Chicago,Consumer,2020-06-15 16:44:09,8,8623.52,4402
+470,Customer 470,customer470@email.com,Australia,Chicago,Consumer,2022-05-05 23:15:22,10,7738.75,4552
+471,Customer 471,customer471@email.com,France,Berlin,Consumer,2024-07-28 13:34:26,38,4472.98,2207
+472,Customer 472,customer472@email.com,UK,Sydney,Corporate,2024-11-29 15:09:59,47,13983.13,4426
+473,Customer 473,customer473@email.com,Japan,Manchester,Corporate,2024-11-18 02:52:29,32,6015.52,4320
+474,Customer 474,customer474@email.com,Australia,London,Home Office,2021-05-23 16:56:45,48,1397.68,3030
+475,Customer 475,customer475@email.com,UK,Sydney,Home Office,2020-04-09 12:12:49,28,9294.29,3575
+476,Customer 476,customer476@email.com,Canada,Sydney,Home Office,2022-07-16 04:06:05,17,1796.19,3116
+477,Customer 477,customer477@email.com,Germany,Sydney,Corporate,2019-01-23 03:16:24,31,5243.82,3285
+478,Customer 478,customer478@email.com,USA,Tokyo,Home Office,2019-08-26 21:39:14,8,7660.44,643
+479,Customer 479,customer479@email.com,Germany,London,Corporate,2024-10-06 21:49:08,40,13125.92,4711
+480,Customer 480,customer480@email.com,Germany,Sydney,Consumer,2020-11-25 21:04:07,25,7453.84,194
+481,Customer 481,customer481@email.com,Australia,Vancouver,Consumer,2021-08-06 13:27:11,9,10563.66,3996
+482,Customer 482,customer482@email.com,UK,Vancouver,Corporate,2023-09-20 07:46:09,2,14892.97,488
+483,Customer 483,customer483@email.com,Japan,Toronto,Corporate,2024-09-03 00:24:37,15,2059.19,2204
+484,Customer 484,customer484@email.com,UK,Sydney,Consumer,2024-05-04 10:59:39,3,4193.5,2657
+485,Customer 485,customer485@email.com,France,Berlin,Corporate,2022-06-28 16:10:28,49,5979.18,3276
+486,Customer 486,customer486@email.com,USA,Chicago,Consumer,2019-03-04 22:44:44,36,6385.24,1102
+487,Customer 487,customer487@email.com,UK,Toronto,Home Office,2022-11-30 01:30:01,4,6224.21,1241
+488,Customer 488,customer488@email.com,France,Paris,Consumer,2019-09-16 06:36:59,14,13623.4,515
+489,Customer 489,customer489@email.com,USA,Chicago,Consumer,2022-04-07 15:23:48,41,10739.09,392
+490,Customer 490,customer490@email.com,UK,Berlin,Home Office,2022-03-30 05:40:49,41,9157.79,630
+491,Customer 491,customer491@email.com,Germany,London,Corporate,2022-08-16 11:25:35,25,4709.65,3716
+492,Customer 492,customer492@email.com,Germany,Toronto,Home Office,2021-05-28 11:57:24,10,12374.48,1847
+493,Customer 493,customer493@email.com,USA,New York,Consumer,2023-07-29 09:23:55,21,14330.4,2655
+494,Customer 494,customer494@email.com,USA,Paris,Consumer,2024-05-02 10:01:07,36,12335.85,979
+495,Customer 495,customer495@email.com,UK,Tokyo,Consumer,2021-08-20 15:43:38,12,123.32,4529
+496,Customer 496,customer496@email.com,Japan,Manchester,Consumer,2021-01-09 20:25:19,27,9582.38,3402
+497,Customer 497,customer497@email.com,UK,Tokyo,Consumer,2019-01-25 03:30:13,40,861.92,3871
+498,Customer 498,customer498@email.com,USA,Berlin,Home Office,2023-03-03 06:45:05,2,3938.35,277
+499,Customer 499,customer499@email.com,Australia,London,Consumer,2022-10-23 10:26:51,13,986.92,232
+500,Customer 500,customer500@email.com,Japan,Sydney,Corporate,2021-06-14 23:06:34,32,9096.55,1552

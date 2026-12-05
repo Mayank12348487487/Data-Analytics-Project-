@@ -1,0 +1,4 @@
+check_name,row_count,notes
+total_campaigns,100,Total campaign records
+clicks_gt_impressions,3,Synthetic funnel impossibility
+end_before_start_date,31,Synthetic date inversion anomaly

@@ -1,0 +1,6 @@
+check_name,row_count,notes
+orders_rows,5000,Verified order grain
+duplicate_orders,0,Primary key uniqueness check
+null_reasons_if_delayed,0,Delivery delay reason completeness
+orphan_order_items,0,OrderItems without matching Order
+damaged_stock_rows,40134,Inventory shrinkage events

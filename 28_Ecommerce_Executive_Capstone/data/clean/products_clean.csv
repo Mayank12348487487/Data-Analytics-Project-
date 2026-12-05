@@ -1,0 +1,1001 @@
+product_id,product_name,category,subcategory,brand,unit_price,cost,rating,review_count,stock_quantity,supplier_id,launch_date,is_active
+1,Product 1,Food,Subcat 18,Brand Delta,258.63,112.07,2.8,4078,456,23,2022-12-18 17:18:22,True
+2,Product 2,Electronics,Subcat 32,Brand Alpha,473.6,475.61,4.0,2325,967,1,2021-12-16 17:15:21,True
+3,Product 3,Electronics,Subcat 44,Brand Gamma,154.81,233.66,4.7,3204,805,48,2020-12-23 17:18:22,True
+4,Product 4,Food,Subcat 25,Brand Omega,115.54,406.91,2.9,1986,32,4,2024-01-30 23:55:51,True
+5,Product 5,Toys,Subcat 42,Brand Omega,759.16,289.86,4.7,1480,431,28,2022-01-01 06:27:38,True
+6,Product 6,Clothing,Subcat 36,Brand Alpha,33.06,412.66,2.8,4663,352,44,2020-11-07 19:58:05,True
+7,Product 7,Toys,Subcat 21,Brand Beta,391.62,368.63,4.4,275,300,45,2023-07-06 05:37:07,True
+8,Product 8,Electronics,Subcat 45,Brand Gamma,402.06,143.47,5.0,476,74,3,2022-05-23 23:05:05,True
+9,Product 9,Electronics,Subcat 38,Brand Gamma,894.1,495.65,2.7,2245,918,48,2022-01-13 01:42:00,True
+10,Product 10,Books,Subcat 30,Brand Beta,776.74,247.81,3.0,2531,874,2,2020-05-27 00:15:22,False
+11,Product 11,Sports,Subcat 25,Brand Omega,515.56,294.57,3.7,4174,242,41,2020-04-10 19:13:22,False
+12,Product 12,Beauty,Subcat 28,Brand Alpha,485.0,272.52,4.3,26,370,6,2023-03-24 21:09:50,True
+13,Product 13,Food,Subcat 20,Brand Delta,569.94,443.17,4.7,3750,298,42,2021-05-02 18:33:38,True
+14,Product 14,Books,Subcat 28,Brand Gamma,364.24,143.55,4.3,4842,280,17,2021-03-07 03:22:04,True
+15,Product 15,Books,Subcat 37,Brand Beta,703.76,35.55,4.4,2523,526,37,2020-05-22 23:43:22,True
+16,Product 16,Electronics,Subcat 11,Brand Omega,689.2,216.91,3.6,370,521,44,2020-11-10 11:46:50,False
+17,Product 17,Food,Subcat 28,Brand Delta,578.9,459.57,3.4,2416,403,23,2021-08-27 16:03:07,False
+18,Product 18,Beauty,Subcat 24,Brand Omega,67.11,222.46,3.8,4086,271,40,2023-11-28 05:52:45,True
+19,Product 19,Clothing,Subcat 39,Brand Gamma,135.56,142.39,4.1,4804,866,21,2024-02-14 13:32:33,True
+20,Product 20,Beauty,Subcat 44,Brand Gamma,48.87,311.16,3.8,2060,380,44,2022-06-14 03:10:28,False
+21,Product 21,Beauty,Subcat 41,Brand Delta,721.32,370.09,4.5,4705,97,31,2022-05-28 07:47:04,True
+22,Product 22,Beauty,Subcat 3,Brand Gamma,482.81,234.06,2.9,1841,212,12,2023-11-19 06:22:58,True
+23,Product 23,Sports,Subcat 12,Brand Alpha,955.42,193.11,3.5,1673,824,29,2023-12-26 09:57:25,True
+24,Product 24,Beauty,Subcat 36,Brand Alpha,952.8,185.43,2.7,3175,45,42,2021-02-07 16:29:54,True
+25,Product 25,Beauty,Subcat 11,Brand Gamma,800.18,213.55,4.2,2219,878,13,2022-06-11 15:55:31,True
+26,Product 26,Toys,Subcat 31,Brand Omega,448.61,422.12,4.4,3611,635,26,2021-07-30 03:39:54,True
+27,Product 27,Home & Garden,Subcat 30,Brand Delta,323.18,243.87,4.2,2039,503,33,2023-10-26 20:16:26,True
+28,Product 28,Toys,Subcat 45,Brand Delta,208.95,160.61,4.9,4023,231,34,2022-03-29 08:21:21,True
+29,Product 29,Toys,Subcat 20,Brand Omega,240.16,95.25,4.8,1627,128,20,2023-01-27 21:46:39,False
+30,Product 30,Home & Garden,Subcat 27,Brand Gamma,990.41,144.89,3.2,3276,792,47,2021-08-04 15:10:31,True
+31,Product 31,Toys,Subcat 40,Brand Omega,535.04,234.05,3.1,4643,311,10,2022-12-02 11:25:27,False
+32,Product 32,Sports,Subcat 49,Brand Beta,22.12,276.17,2.6,128,45,1,2023-02-08 06:57:03,True
+33,Product 33,Books,Subcat 18,Brand Delta,53.84,312.64,3.8,2952,954,29,2021-11-17 01:54:38,False
+34,Product 34,Clothing,Subcat 46,Brand Beta,464.17,40.33,4.7,4592,445,22,2024-01-02 06:19:53,True
+35,Product 35,Clothing,Subcat 35,Brand Gamma,449.04,308.52,2.9,4051,461,50,2020-05-28 20:54:12,False
+36,Product 36,Sports,Subcat 12,Brand Gamma,411.49,179.24,4.0,2410,444,1,2022-08-14 02:00:56,True
+37,Product 37,Sports,Subcat 22,Brand Gamma,825.36,132.2,4.3,194,978,44,2020-12-02 19:37:02,True
+38,Product 38,Sports,Subcat 46,Brand Beta,706.11,168.87,3.4,3954,775,8,2021-01-12 15:01:09,True
+39,Product 39,Beauty,Subcat 19,Brand Omega,116.33,393.31,4.3,4639,552,9,2022-10-28 22:12:45,True
+40,Product 40,Beauty,Subcat 21,Brand Beta,369.04,402.63,4.6,1654,142,23,2022-03-10 16:25:31,True
+41,Product 41,Clothing,Subcat 30,Brand Beta,600.7,56.36,2.5,4475,555,20,2020-10-28 04:19:29,True
+42,Product 42,Books,Subcat 25,Brand Gamma,388.65,249.86,4.3,994,849,34,2023-07-13 12:41:24,True
+43,Product 43,Books,Subcat 16,Brand Alpha,216.21,267.1,4.0,1605,254,16,2022-11-20 02:25:59,True
+44,Product 44,Home & Garden,Subcat 19,Brand Beta,631.76,19.96,4.6,1337,640,22,2023-05-25 16:47:55,False
+45,Product 45,Home & Garden,Subcat 19,Brand Beta,606.22,359.95,2.8,197,110,46,2023-05-19 21:03:09,False
+46,Product 46,Food,Subcat 29,Brand Alpha,974.85,186.56,4.5,1368,224,23,2023-12-16 14:09:49,True
+47,Product 47,Food,Subcat 43,Brand Omega,565.45,211.91,2.9,2331,192,1,2021-12-09 20:16:15,True
+48,Product 48,Food,Subcat 36,Brand Omega,875.54,306.91,4.0,4326,116,14,2020-05-03 10:07:38,True
+49,Product 49,Food,Subcat 11,Brand Alpha,949.69,237.13,3.2,679,417,49,2022-01-21 18:59:48,True
+50,Product 50,Clothing,Subcat 3,Brand Beta,440.43,375.24,3.1,2511,387,23,2021-05-27 07:41:48,True
+51,Product 51,Sports,Subcat 4,Brand Beta,62.35,299.95,3.7,915,848,38,2021-02-08 03:31:01,True
+52,Product 52,Books,Subcat 7,Brand Omega,152.05,116.89,4.4,3721,385,40,2022-12-07 15:17:39,True
+53,Product 53,Toys,Subcat 13,Brand Gamma,508.92,435.89,4.1,4171,422,50,2023-06-25 08:00:24,False
+54,Product 54,Clothing,Subcat 32,Brand Beta,894.02,111.82,5.0,1469,254,8,2021-10-28 08:22:09,True
+55,Product 55,Toys,Subcat 43,Brand Omega,657.58,358.2,2.8,1851,760,32,2022-06-13 04:13:56,False
+56,Product 56,Electronics,Subcat 25,Brand Delta,209.46,397.14,4.3,2124,949,40,2024-06-11 11:59:49,False
+57,Product 57,Electronics,Subcat 33,Brand Alpha,704.02,345.7,2.6,1373,649,2,2022-09-15 22:33:08,True
+58,Product 58,Clothing,Subcat 16,Brand Gamma,895.27,213.79,3.4,322,297,48,2020-10-20 22:35:53,True
+59,Product 59,Sports,Subcat 24,Brand Alpha,39.91,439.59,3.4,3251,556,13,2024-05-02 14:02:49,True
+60,Product 60,Clothing,Subcat 11,Brand Alpha,250.37,167.21,3.1,1442,612,27,2024-04-03 13:59:56,False
+61,Product 61,Clothing,Subcat 47,Brand Alpha,161.64,345.1,3.8,4463,409,46,2024-02-01 14:11:35,False
+62,Product 62,Sports,Subcat 48,Brand Beta,786.25,439.44,3.1,1725,794,7,2023-09-03 22:14:29,True
+63,Product 63,Food,Subcat 44,Brand Beta,892.55,81.94,3.4,753,678,3,2023-06-12 15:17:14,False
+64,Product 64,Food,Subcat 34,Brand Omega,559.0,328.05,4.6,540,920,21,2020-04-24 01:13:28,True
+65,Product 65,Clothing,Subcat 5,Brand Gamma,849.71,450.97,3.3,4404,796,8,2024-02-20 15:19:53,True
+66,Product 66,Food,Subcat 16,Brand Alpha,660.36,56.03,5.0,2266,365,1,2023-10-30 09:41:19,True
+67,Product 67,Food,Subcat 32,Brand Gamma,660.12,77.15,3.2,2837,465,17,2021-06-12 10:21:35,True
+68,Product 68,Home & Garden,Subcat 9,Brand Beta,583.9,192.24,4.8,4912,533,26,2022-07-10 00:30:58,False
+69,Product 69,Sports,Subcat 44,Brand Omega,59.51,497.18,3.6,390,370,29,2020-11-21 01:28:15,True
+70,Product 70,Electronics,Subcat 17,Brand Alpha,937.6,115.85,4.8,2093,857,8,2022-10-26 18:30:49,True
+71,Product 71,Electronics,Subcat 12,Brand Alpha,362.2,165.74,3.6,2063,443,38,2024-05-25 05:32:50,True
+72,Product 72,Food,Subcat 49,Brand Omega,804.54,418.37,4.4,1720,345,43,2024-02-23 22:48:43,False
+73,Product 73,Food,Subcat 3,Brand Gamma,811.87,69.72,3.5,547,691,8,2023-07-04 06:27:30,True
+74,Product 74,Home & Garden,Subcat 19,Brand Alpha,966.09,498.12,4.1,1074,596,8,2024-05-12 16:10:43,True
+75,Product 75,Books,Subcat 27,Brand Alpha,333.42,370.74,2.6,4245,404,25,2023-03-08 10:48:30,True
+76,Product 76,Beauty,Subcat 48,Brand Delta,997.42,479.79,4.0,1511,617,42,2024-05-27 18:20:46,True
+77,Product 77,Electronics,Subcat 24,Brand Delta,307.56,76.48,3.3,4516,135,42,2021-12-03 23:27:54,True
+78,Product 78,Electronics,Subcat 15,Brand Gamma,456.85,120.06,5.0,1282,372,45,2020-05-02 16:21:03,True
+79,Product 79,Electronics,Subcat 21,Brand Omega,709.18,188.53,4.5,624,321,27,2021-04-06 22:41:00,True
+80,Product 80,Toys,Subcat 11,Brand Alpha,163.43,30.25,2.7,3799,225,22,2022-06-24 11:28:38,True
+81,Product 81,Home & Garden,Subcat 5,Brand Omega,273.7,35.04,3.0,4981,715,3,2020-11-28 01:04:41,True
+82,Product 82,Books,Subcat 42,Brand Beta,730.82,452.39,4.0,161,112,49,2020-10-05 02:28:28,True
+83,Product 83,Electronics,Subcat 32,Brand Omega,974.63,26.16,3.3,522,17,47,2021-02-26 12:46:10,True
+84,Product 84,Beauty,Subcat 41,Brand Beta,735.46,376.23,3.0,1230,848,38,2021-07-31 22:07:23,True
+85,Product 85,Toys,Subcat 4,Brand Beta,863.67,360.23,3.4,2317,654,49,2021-12-27 14:45:08,True
+86,Product 86,Toys,Subcat 22,Brand Gamma,47.1,41.04,2.8,3052,770,24,2021-01-04 21:59:19,True
+87,Product 87,Toys,Subcat 31,Brand Omega,581.25,97.88,3.9,2384,852,33,2024-05-02 09:40:22,True
+88,Product 88,Electronics,Subcat 9,Brand Gamma,914.94,230.13,3.2,1435,594,35,2024-06-17 19:15:48,True
+89,Product 89,Books,Subcat 25,Brand Alpha,685.56,322.62,4.7,3173,314,40,2021-08-15 09:33:39,True
+90,Product 90,Electronics,Subcat 32,Brand Alpha,679.69,448.43,2.6,3068,694,29,2023-03-16 09:28:21,False
+91,Product 91,Toys,Subcat 30,Brand Alpha,211.0,265.78,3.4,2619,121,8,2021-06-06 15:50:25,True
+92,Product 92,Electronics,Subcat 37,Brand Omega,862.52,468.5,3.9,545,415,11,2022-04-23 07:59:43,True
+93,Product 93,Home & Garden,Subcat 36,Brand Delta,866.38,99.18,3.1,3286,10,16,2023-09-18 15:17:19,True
+94,Product 94,Books,Subcat 13,Brand Delta,617.86,313.28,2.6,4063,977,33,2021-11-02 03:50:51,True
+95,Product 95,Books,Subcat 3,Brand Alpha,432.34,423.1,2.7,2794,180,11,2022-06-13 06:32:29,False
+96,Product 96,Home & Garden,Subcat 4,Brand Beta,826.02,120.5,2.9,1335,412,29,2022-02-16 01:50:18,True
+97,Product 97,Food,Subcat 10,Brand Gamma,470.34,395.33,3.2,1033,834,49,2024-03-05 18:50:10,True
+98,Product 98,Sports,Subcat 47,Brand Omega,824.38,203.14,4.3,4311,497,45,2022-09-12 07:15:59,True
+99,Product 99,Food,Subcat 48,Brand Alpha,490.06,499.81,3.7,843,387,24,2020-09-01 06:30:19,True
+100,Product 100,Beauty,Subcat 4,Brand Alpha,583.99,50.32,2.6,1432,219,2,2020-11-10 09:31:14,True
+101,Product 101,Electronics,Subcat 13,Brand Delta,750.53,278.87,2.9,1240,136,5,2022-09-06 15:09:20,True
+102,Product 102,Food,Subcat 3,Brand Omega,272.33,392.6,3.4,1823,312,24,2020-04-11 23:29:47,True
+103,Product 103,Electronics,Subcat 18,Brand Omega,254.37,339.72,3.5,4201,165,44,2022-05-20 16:28:25,False
+104,Product 104,Beauty,Subcat 13,Brand Beta,671.15,255.26,2.7,3225,774,47,2021-05-12 12:00:22,True
+105,Product 105,Clothing,Subcat 13,Brand Gamma,954.36,258.99,2.8,3139,960,7,2024-06-23 09:24:53,True
+106,Product 106,Electronics,Subcat 4,Brand Delta,451.56,205.69,3.2,3528,418,31,2022-07-10 12:41:43,True
+107,Product 107,Home & Garden,Subcat 32,Brand Omega,899.21,174.44,4.6,1515,430,30,2021-05-28 07:20:29,False
+108,Product 108,Beauty,Subcat 30,Brand Delta,523.0,298.86,3.0,4697,33,6,2023-03-14 12:46:29,True
+109,Product 109,Clothing,Subcat 37,Brand Delta,974.18,375.44,3.1,1034,318,5,2022-03-12 23:30:11,True
+110,Product 110,Toys,Subcat 2,Brand Delta,794.12,143.24,3.7,2484,264,15,2021-01-12 02:13:03,True
+111,Product 111,Clothing,Subcat 47,Brand Beta,860.95,473.58,4.7,1637,857,27,2021-12-16 01:04:15,True
+112,Product 112,Food,Subcat 2,Brand Omega,682.8,185.59,3.8,2847,711,35,2024-05-05 13:57:16,True
+113,Product 113,Food,Subcat 41,Brand Delta,869.8,219.82,2.7,4509,274,9,2024-04-18 15:17:37,False
+114,Product 114,Home & Garden,Subcat 6,Brand Gamma,596.86,208.51,3.0,4326,409,23,2021-10-19 18:55:03,True
+115,Product 115,Sports,Subcat 9,Brand Delta,571.65,60.11,4.6,3926,173,17,2020-02-16 05:03:24,False
+116,Product 116,Food,Subcat 6,Brand Delta,874.96,62.38,4.7,2448,311,23,2020-06-25 19:05:56,True
+117,Product 117,Food,Subcat 24,Brand Omega,24.91,398.66,4.5,3935,265,46,2020-08-16 06:49:10,True
+118,Product 118,Sports,Subcat 13,Brand Beta,483.98,193.76,3.9,2826,631,39,2022-10-24 14:07:49,True
+119,Product 119,Electronics,Subcat 12,Brand Alpha,871.36,111.91,3.6,4664,682,47,2021-12-01 00:52:42,True
+120,Product 120,Electronics,Subcat 16,Brand Delta,204.18,355.31,3.2,981,413,29,2021-06-24 07:41:34,True
+121,Product 121,Books,Subcat 33,Brand Beta,958.42,480.07,3.9,2097,551,39,2023-05-14 10:13:23,True
+122,Product 122,Sports,Subcat 35,Brand Alpha,743.19,468.72,4.2,4575,483,45,2023-08-14 13:34:16,True
+123,Product 123,Sports,Subcat 20,Brand Delta,764.79,363.09,4.0,2632,182,46,2023-08-08 09:00:00,True
+124,Product 124,Electronics,Subcat 4,Brand Omega,668.81,99.85,3.1,2896,441,11,2023-11-28 09:29:32,False
+125,Product 125,Clothing,Subcat 37,Brand Beta,452.99,81.28,4.8,3124,798,50,2024-04-20 04:50:59,False
+126,Product 126,Home & Garden,Subcat 40,Brand Alpha,466.34,436.15,3.5,4696,455,13,2023-07-21 05:10:01,True
+127,Product 127,Books,Subcat 22,Brand Omega,840.71,481.59,4.7,1787,489,12,2021-04-20 09:18:38,True
+128,Product 128,Clothing,Subcat 24,Brand Beta,147.74,313.05,3.5,207,46,2,2023-06-14 12:54:24,True
+129,Product 129,Toys,Subcat 22,Brand Delta,526.84,451.12,2.6,2784,972,42,2021-09-03 14:50:11,True
+130,Product 130,Beauty,Subcat 1,Brand Omega,316.84,408.37,4.3,4266,292,11,2020-03-06 09:29:37,True
+131,Product 131,Food,Subcat 28,Brand Alpha,984.46,81.24,4.8,715,989,48,2020-06-02 08:21:42,False
+132,Product 132,Electronics,Subcat 11,Brand Alpha,13.65,115.37,3.1,3050,696,49,2021-02-26 00:03:51,False
+133,Product 133,Beauty,Subcat 32,Brand Delta,73.03,38.54,3.9,3736,78,14,2021-07-23 22:50:34,True
+134,Product 134,Books,Subcat 8,Brand Omega,967.7,239.66,4.5,589,184,22,2020-07-24 04:55:37,True
+135,Product 135,Books,Subcat 36,Brand Gamma,548.34,165.35,3.3,2952,610,21,2023-08-12 16:12:26,False
+136,Product 136,Electronics,Subcat 8,Brand Delta,147.14,215.89,3.2,1402,898,45,2023-10-23 14:38:00,True
+137,Product 137,Home & Garden,Subcat 4,Brand Gamma,454.14,9.29,3.5,1757,668,49,2022-05-30 05:20:59,True
+138,Product 138,Sports,Subcat 25,Brand Beta,329.42,362.02,3.9,2825,471,37,2020-10-09 07:23:08,True
+139,Product 139,Clothing,Subcat 13,Brand Omega,912.09,104.28,3.9,215,556,36,2023-11-11 01:21:24,True
+140,Product 140,Sports,Subcat 5,Brand Delta,690.69,187.29,3.7,3745,598,25,2022-08-09 20:45:20,True
+141,Product 141,Food,Subcat 39,Brand Beta,139.2,204.18,4.6,587,328,43,2023-07-15 21:51:26,False
+142,Product 142,Beauty,Subcat 35,Brand Gamma,541.07,37.79,2.9,2585,513,49,2020-08-25 11:05:26,True
+143,Product 143,Beauty,Subcat 24,Brand Gamma,143.11,185.93,2.7,2015,398,3,2022-10-09 05:32:11,True
+144,Product 144,Food,Subcat 19,Brand Delta,668.57,450.42,2.9,4642,991,2,2020-12-09 08:52:51,True
+145,Product 145,Clothing,Subcat 18,Brand Delta,729.95,447.14,4.3,2124,657,27,2024-01-27 02:33:49,True
+146,Product 146,Books,Subcat 48,Brand Beta,566.53,17.17,2.9,4818,758,33,2023-10-17 06:00:15,True
+147,Product 147,Toys,Subcat 35,Brand Gamma,966.29,19.75,3.3,4044,668,18,2021-12-04 04:20:24,True
+148,Product 148,Books,Subcat 4,Brand Omega,944.88,299.01,4.7,3029,295,48,2024-06-26 01:22:31,True
+149,Product 149,Electronics,Subcat 28,Brand Delta,213.85,106.39,2.9,3094,2,11,2020-09-17 20:51:11,True
+150,Product 150,Sports,Subcat 25,Brand Beta,10.32,449.76,3.8,2112,736,7,2022-01-14 05:27:25,True
+151,Product 151,Food,Subcat 29,Brand Alpha,666.11,244.01,3.8,4615,313,37,2022-01-25 09:22:32,True
+152,Product 152,Clothing,Subcat 47,Brand Alpha,480.88,166.27,2.6,2790,326,50,2023-06-05 22:45:26,True
+153,Product 153,Books,Subcat 25,Brand Alpha,341.3,476.87,2.8,3572,349,36,2023-12-29 09:35:41,True
+154,Product 154,Electronics,Subcat 18,Brand Beta,917.71,162.37,4.9,3809,218,27,2024-06-25 04:00:27,False
+155,Product 155,Electronics,Subcat 46,Brand Gamma,978.71,163.81,4.9,3819,677,22,2020-09-21 21:37:16,True
+156,Product 156,Food,Subcat 28,Brand Gamma,931.26,70.88,4.7,1673,668,31,2022-03-14 04:09:26,True
+157,Product 157,Beauty,Subcat 9,Brand Omega,505.18,115.01,3.6,3202,670,40,2023-07-03 17:14:33,True
+158,Product 158,Sports,Subcat 41,Brand Beta,706.31,381.44,4.0,539,637,6,2020-10-05 22:50:59,True
+159,Product 159,Home & Garden,Subcat 40,Brand Gamma,179.85,381.07,4.6,1364,704,33,2023-09-05 09:05:56,False
+160,Product 160,Toys,Subcat 44,Brand Omega,951.34,196.37,4.2,1035,872,7,2022-08-14 09:33:14,True
+161,Product 161,Home & Garden,Subcat 3,Brand Delta,290.83,177.94,4.7,2911,298,6,2023-06-02 07:34:57,True
+162,Product 162,Electronics,Subcat 43,Brand Delta,200.8,212.11,3.3,828,666,1,2022-01-02 05:29:53,True
+163,Product 163,Clothing,Subcat 50,Brand Gamma,69.55,153.91,4.1,3647,154,39,2020-12-23 20:37:29,True
+164,Product 164,Home & Garden,Subcat 46,Brand Gamma,554.86,305.86,3.9,2331,629,46,2022-01-06 03:27:53,True
+165,Product 165,Electronics,Subcat 27,Brand Delta,948.97,419.11,5.0,2457,988,38,2021-12-25 03:24:22,True
+166,Product 166,Home & Garden,Subcat 21,Brand Gamma,144.22,9.64,4.7,2908,324,42,2023-03-14 16:50:28,True
+167,Product 167,Clothing,Subcat 5,Brand Gamma,129.61,468.32,2.9,858,2,50,2023-06-12 02:37:03,True
+168,Product 168,Books,Subcat 26,Brand Beta,279.86,63.39,2.6,2739,668,48,2022-01-06 06:46:09,False
+169,Product 169,Home & Garden,Subcat 23,Brand Alpha,668.73,450.35,3.6,899,870,44,2023-06-26 20:10:21,False
+170,Product 170,Toys,Subcat 6,Brand Beta,552.33,120.61,3.9,2313,652,29,2020-08-19 12:55:03,True
+171,Product 171,Home & Garden,Subcat 9,Brand Beta,105.23,458.93,4.5,646,864,11,2023-03-13 13:48:07,True
+172,Product 172,Electronics,Subcat 26,Brand Omega,447.87,394.73,2.9,3670,59,28,2023-08-19 05:45:18,True
+173,Product 173,Food,Subcat 21,Brand Alpha,76.25,138.24,4.8,1218,595,40,2020-12-30 10:05:44,True
+174,Product 174,Toys,Subcat 17,Brand Gamma,853.37,19.0,3.9,87,834,15,2023-02-21 04:23:48,True
+175,Product 175,Food,Subcat 31,Brand Delta,116.03,359.34,4.6,3438,197,30,2022-03-19 11:44:57,True
+176,Product 176,Books,Subcat 13,Brand Alpha,476.58,411.77,4.6,1949,362,23,2020-06-28 18:37:41,True
+177,Product 177,Food,Subcat 31,Brand Beta,515.35,341.48,4.9,360,848,12,2021-07-08 22:00:41,False
+178,Product 178,Books,Subcat 3,Brand Delta,534.82,193.92,4.1,115,890,28,2021-08-31 05:25:39,False
+179,Product 179,Food,Subcat 18,Brand Omega,613.05,68.06,4.5,3503,814,31,2022-08-19 07:30:21,True
+180,Product 180,Clothing,Subcat 11,Brand Beta,704.56,176.79,4.6,2538,963,30,2022-03-27 21:03:14,True
+181,Product 181,Toys,Subcat 42,Brand Beta,14.3,137.95,3.7,4880,608,39,2023-09-25 14:16:24,True
+182,Product 182,Food,Subcat 5,Brand Beta,40.6,362.93,3.6,479,160,16,2020-10-06 01:02:07,False
+183,Product 183,Home & Garden,Subcat 20,Brand Beta,615.43,83.88,4.9,3495,517,30,2020-03-09 02:04:53,False
+184,Product 184,Books,Subcat 8,Brand Omega,190.31,410.67,2.7,995,885,4,2022-10-29 04:26:20,True
+185,Product 185,Electronics,Subcat 24,Brand Alpha,833.52,307.91,4.9,3807,447,33,2022-05-19 04:09:12,False
+186,Product 186,Electronics,Subcat 10,Brand Gamma,631.23,243.87,3.9,3770,488,33,2021-12-18 04:24:50,True
+187,Product 187,Toys,Subcat 16,Brand Delta,980.59,183.31,3.2,1145,845,28,2020-10-01 10:11:18,True
+188,Product 188,Food,Subcat 36,Brand Alpha,730.71,256.21,3.9,4008,454,21,2020-10-18 08:37:53,True
+189,Product 189,Sports,Subcat 29,Brand Omega,99.8,272.37,4.1,4803,837,15,2020-05-03 21:56:35,True
+190,Product 190,Toys,Subcat 29,Brand Gamma,179.26,122.31,2.8,2748,946,26,2020-10-14 21:15:58,True
+191,Product 191,Books,Subcat 49,Brand Delta,56.07,494.43,4.2,2308,322,14,2023-11-27 00:04:20,True
+192,Product 192,Food,Subcat 34,Brand Delta,743.75,455.23,4.8,6,868,15,2020-08-08 16:28:37,True
+193,Product 193,Beauty,Subcat 32,Brand Gamma,135.55,198.44,4.9,4966,405,2,2022-04-19 23:01:40,True
+194,Product 194,Home & Garden,Subcat 4,Brand Alpha,667.12,130.74,4.0,1925,997,16,2020-04-14 11:32:29,False
+195,Product 195,Sports,Subcat 50,Brand Delta,559.83,156.99,3.3,2075,455,37,2021-10-27 11:35:24,True
+196,Product 196,Clothing,Subcat 2,Brand Beta,636.95,490.18,3.9,4920,791,11,2021-06-28 02:31:25,False
+197,Product 197,Books,Subcat 1,Brand Gamma,513.57,206.5,2.5,1854,204,11,2020-02-02 01:05:42,True
+198,Product 198,Clothing,Subcat 37,Brand Omega,22.89,456.41,4.8,4517,972,33,2022-03-21 23:49:03,True
+199,Product 199,Clothing,Subcat 34,Brand Alpha,260.68,34.22,4.5,722,320,2,2020-01-15 21:28:56,True
+200,Product 200,Electronics,Subcat 22,Brand Alpha,886.12,389.51,2.9,4587,754,33,2023-09-26 18:26:34,True
+201,Product 201,Clothing,Subcat 18,Brand Omega,929.97,382.25,4.0,1803,180,3,2024-06-23 10:10:52,True
+202,Product 202,Food,Subcat 23,Brand Delta,106.23,327.24,2.6,3429,127,20,2021-07-24 09:22:04,True
+203,Product 203,Sports,Subcat 4,Brand Omega,953.09,64.95,3.0,2770,936,33,2023-12-10 07:12:55,True
+204,Product 204,Clothing,Subcat 27,Brand Omega,673.81,490.79,2.9,3552,99,26,2020-04-28 14:18:41,True
+205,Product 205,Sports,Subcat 41,Brand Omega,923.32,110.33,2.9,4396,799,49,2024-01-22 10:37:42,True
+206,Product 206,Books,Subcat 39,Brand Delta,407.14,356.31,3.9,3460,580,34,2020-12-27 15:09:13,True
+207,Product 207,Food,Subcat 14,Brand Alpha,110.72,376.98,4.9,4160,326,14,2022-09-07 19:04:07,True
+208,Product 208,Clothing,Subcat 22,Brand Delta,309.42,381.16,2.8,4258,241,29,2023-09-12 08:47:38,True
+209,Product 209,Electronics,Subcat 41,Brand Omega,692.77,413.87,4.7,3950,44,2,2022-05-13 09:17:31,False
+210,Product 210,Sports,Subcat 31,Brand Alpha,797.26,494.62,2.7,2718,31,50,2023-08-03 01:41:17,False
+211,Product 211,Toys,Subcat 26,Brand Omega,59.61,52.52,2.7,1269,539,8,2020-06-25 12:35:47,True
+212,Product 212,Toys,Subcat 16,Brand Gamma,492.07,238.73,4.1,423,352,27,2023-05-21 23:09:43,True
+213,Product 213,Clothing,Subcat 43,Brand Omega,73.71,487.55,3.9,2658,749,8,2020-11-23 17:43:52,True
+214,Product 214,Food,Subcat 14,Brand Alpha,864.97,441.63,3.4,2748,781,7,2024-05-09 22:56:12,True
+215,Product 215,Toys,Subcat 33,Brand Gamma,481.57,495.36,3.8,4817,652,11,2022-05-09 07:04:03,True
+216,Product 216,Books,Subcat 42,Brand Beta,915.66,293.31,4.4,2779,988,39,2022-06-15 15:00:27,True
+217,Product 217,Clothing,Subcat 8,Brand Delta,87.78,338.06,4.4,4509,433,30,2021-02-01 20:49:26,True
+218,Product 218,Sports,Subcat 12,Brand Delta,337.16,135.58,2.5,551,167,39,2020-10-30 06:45:37,True
+219,Product 219,Food,Subcat 13,Brand Alpha,679.76,231.87,2.7,912,896,49,2022-12-26 01:59:46,True
+220,Product 220,Toys,Subcat 21,Brand Alpha,300.64,15.37,2.5,4168,430,47,2020-03-04 08:02:42,True
+221,Product 221,Electronics,Subcat 20,Brand Gamma,843.13,361.26,2.5,1382,112,21,2021-04-05 02:17:17,True
+222,Product 222,Toys,Subcat 42,Brand Beta,986.96,463.31,4.6,405,624,21,2024-03-26 07:04:15,True
+223,Product 223,Clothing,Subcat 13,Brand Delta,288.4,60.51,2.7,568,474,7,2024-01-27 10:06:48,True
+224,Product 224,Food,Subcat 42,Brand Gamma,367.46,229.92,4.3,654,285,20,2021-12-27 22:05:21,True
+225,Product 225,Clothing,Subcat 14,Brand Alpha,967.66,313.47,5.0,1372,545,49,2020-05-25 15:34:24,True
+226,Product 226,Home & Garden,Subcat 28,Brand Delta,364.47,317.93,4.6,1399,557,14,2024-06-10 02:53:44,False
+227,Product 227,Books,Subcat 3,Brand Beta,560.42,156.73,2.7,1589,0,20,2020-09-21 09:07:57,True
+228,Product 228,Books,Subcat 26,Brand Delta,771.54,14.79,4.7,1747,417,5,2021-03-01 20:02:29,False
+229,Product 229,Electronics,Subcat 10,Brand Alpha,443.95,444.47,4.9,4056,186,31,2020-03-19 14:54:19,False
+230,Product 230,Food,Subcat 1,Brand Beta,378.87,50.43,4.3,1767,902,12,2023-01-24 15:12:10,True
+231,Product 231,Books,Subcat 14,Brand Beta,500.62,92.95,4.0,4503,448,12,2020-12-16 03:38:28,True
+232,Product 232,Beauty,Subcat 32,Brand Alpha,781.71,481.58,4.0,4687,681,2,2023-09-06 03:59:34,True
+233,Product 233,Sports,Subcat 27,Brand Gamma,319.03,252.68,4.6,2930,977,26,2023-11-11 07:01:53,False
+234,Product 234,Clothing,Subcat 4,Brand Alpha,357.29,437.65,3.9,2767,994,4,2020-06-22 01:28:18,True
+235,Product 235,Food,Subcat 9,Brand Delta,197.24,448.99,3.3,941,753,30,2023-12-12 07:32:05,True
+236,Product 236,Home & Garden,Subcat 41,Brand Beta,704.59,494.77,4.9,2742,274,34,2022-02-15 19:08:42,True
+237,Product 237,Toys,Subcat 3,Brand Beta,900.45,25.15,2.6,3951,908,37,2022-12-01 20:07:14,True
+238,Product 238,Beauty,Subcat 41,Brand Beta,193.87,31.24,4.2,1920,22,20,2022-03-11 22:42:41,True
+239,Product 239,Electronics,Subcat 32,Brand Beta,44.23,99.41,4.0,2481,65,2,2023-05-24 18:53:04,True
+240,Product 240,Sports,Subcat 3,Brand Delta,387.45,329.92,4.1,3249,386,45,2022-09-26 00:03:12,True
+241,Product 241,Beauty,Subcat 29,Brand Beta,416.04,134.67,4.1,3824,85,35,2023-01-17 15:25:01,True
+242,Product 242,Beauty,Subcat 16,Brand Omega,649.39,250.33,2.8,1139,931,15,2023-01-08 16:40:32,False
+243,Product 243,Beauty,Subcat 31,Brand Alpha,94.73,394.25,2.8,2886,944,48,2024-02-11 14:49:25,True
+244,Product 244,Sports,Subcat 16,Brand Omega,823.27,96.97,2.7,1765,711,14,2022-08-11 19:05:46,True
+245,Product 245,Beauty,Subcat 26,Brand Delta,578.24,146.51,4.8,2540,86,36,2022-06-29 11:45:06,True
+246,Product 246,Electronics,Subcat 27,Brand Omega,550.5,365.13,4.0,4955,327,49,2020-08-24 17:48:05,True
+247,Product 247,Home & Garden,Subcat 35,Brand Omega,323.19,8.8,2.7,2022,952,30,2024-02-28 10:38:32,True
+248,Product 248,Books,Subcat 3,Brand Alpha,371.6,379.9,3.6,1183,856,44,2022-09-20 15:14:54,False
+249,Product 249,Books,Subcat 16,Brand Alpha,64.86,339.76,3.4,2647,738,27,2023-09-25 04:46:50,True
+250,Product 250,Clothing,Subcat 6,Brand Alpha,756.21,69.15,2.9,3591,959,2,2022-04-07 09:30:05,False
+251,Product 251,Electronics,Subcat 28,Brand Beta,608.68,125.71,4.6,4191,622,21,2021-07-17 07:43:20,True
+252,Product 252,Food,Subcat 39,Brand Alpha,976.65,12.63,4.4,4975,138,14,2021-04-02 00:09:42,True
+253,Product 253,Food,Subcat 42,Brand Delta,360.02,292.8,3.7,3718,808,27,2024-02-10 00:22:48,True
+254,Product 254,Clothing,Subcat 29,Brand Beta,669.57,201.56,3.8,1023,234,21,2022-01-02 03:00:54,True
+255,Product 255,Food,Subcat 28,Brand Delta,920.34,214.6,3.6,2524,773,23,2023-03-13 19:55:13,True
+256,Product 256,Books,Subcat 2,Brand Delta,714.55,56.08,3.9,2061,873,35,2022-05-27 12:44:41,True
+257,Product 257,Toys,Subcat 29,Brand Alpha,49.9,179.39,4.3,2220,812,48,2022-03-18 17:45:57,True
+258,Product 258,Toys,Subcat 46,Brand Omega,635.9,459.9,4.7,935,720,8,2023-01-31 12:47:50,True
+259,Product 259,Sports,Subcat 39,Brand Delta,549.93,37.04,4.0,2733,227,12,2024-02-27 20:18:25,True
+260,Product 260,Books,Subcat 1,Brand Delta,504.31,487.6,2.8,314,696,28,2022-08-21 19:14:23,True
+261,Product 261,Food,Subcat 18,Brand Alpha,557.5,424.76,4.4,3928,81,41,2023-12-21 11:04:41,False
+262,Product 262,Electronics,Subcat 25,Brand Omega,465.95,105.48,3.4,3648,672,33,2020-12-14 15:32:46,False
+263,Product 263,Sports,Subcat 42,Brand Delta,694.9,354.18,4.1,1064,188,33,2021-10-01 09:06:03,False
+264,Product 264,Clothing,Subcat 28,Brand Omega,24.75,50.02,3.0,3168,17,9,2022-06-04 17:17:21,True
+265,Product 265,Toys,Subcat 2,Brand Delta,196.66,84.03,2.9,2830,6,15,2023-04-19 15:51:05,True
+266,Product 266,Sports,Subcat 3,Brand Omega,371.72,246.54,2.6,2390,284,10,2020-04-01 11:53:50,True
+267,Product 267,Home & Garden,Subcat 22,Brand Delta,458.13,203.23,3.3,1702,196,49,2022-09-10 14:34:52,True
+268,Product 268,Electronics,Subcat 22,Brand Omega,139.17,408.44,4.0,461,399,2,2020-05-09 19:07:23,True
+269,Product 269,Electronics,Subcat 38,Brand Alpha,821.93,469.93,3.3,3037,734,3,2021-11-24 12:27:31,False
+270,Product 270,Food,Subcat 49,Brand Delta,930.09,471.69,3.1,4289,964,23,2022-03-13 02:53:02,True
+271,Product 271,Sports,Subcat 16,Brand Beta,753.69,77.77,5.0,2380,73,10,2022-02-06 14:39:03,True
+272,Product 272,Toys,Subcat 48,Brand Delta,929.52,344.68,5.0,4747,412,19,2024-02-09 23:34:19,True
+273,Product 273,Books,Subcat 5,Brand Delta,745.78,287.54,4.0,2316,412,41,2020-11-18 21:32:55,True
+274,Product 274,Beauty,Subcat 38,Brand Delta,446.64,188.26,3.3,4610,15,18,2021-05-10 22:30:34,True
+275,Product 275,Sports,Subcat 38,Brand Alpha,399.19,497.44,4.7,3612,259,35,2020-01-02 19:52:54,False
+276,Product 276,Food,Subcat 18,Brand Gamma,174.73,230.74,4.3,3442,64,41,2021-03-07 12:31:17,True
+277,Product 277,Electronics,Subcat 37,Brand Alpha,95.57,334.34,4.0,3197,71,43,2021-07-04 12:16:17,False
+278,Product 278,Clothing,Subcat 13,Brand Delta,227.41,253.91,4.8,883,987,9,2021-10-07 13:20:38,True
+279,Product 279,Clothing,Subcat 18,Brand Omega,536.8,55.94,3.6,1713,640,31,2024-02-13 07:21:38,True
+280,Product 280,Home & Garden,Subcat 18,Brand Beta,143.59,74.84,3.1,1375,505,30,2020-09-08 02:25:11,True
+281,Product 281,Toys,Subcat 40,Brand Delta,951.64,376.32,4.9,2779,731,37,2022-11-03 16:25:40,False
+282,Product 282,Home & Garden,Subcat 46,Brand Gamma,226.31,401.83,4.7,3192,130,50,2023-07-11 16:07:54,True
+283,Product 283,Food,Subcat 39,Brand Omega,835.29,185.09,4.8,2103,575,12,2023-01-16 02:18:44,True
+284,Product 284,Home & Garden,Subcat 5,Brand Delta,820.62,38.14,4.8,722,753,17,2022-12-25 19:47:08,True
+285,Product 285,Home & Garden,Subcat 42,Brand Alpha,149.78,478.72,3.5,2566,65,27,2024-02-29 00:08:22,True
+286,Product 286,Beauty,Subcat 42,Brand Alpha,713.63,251.05,4.7,2979,600,21,2022-07-17 18:15:13,True
+287,Product 287,Food,Subcat 25,Brand Delta,825.86,71.4,4.7,3328,824,49,2022-01-08 20:50:05,True
+288,Product 288,Toys,Subcat 6,Brand Beta,885.43,103.24,3.9,1193,356,48,2022-03-02 22:57:10,True
+289,Product 289,Clothing,Subcat 24,Brand Beta,954.43,27.45,4.1,4259,458,27,2022-08-24 13:02:41,False
+290,Product 290,Sports,Subcat 40,Brand Alpha,930.79,356.38,3.9,3960,877,14,2021-09-16 13:08:31,True
+291,Product 291,Beauty,Subcat 3,Brand Beta,318.02,353.53,2.5,4847,273,41,2024-02-18 00:01:58,True
+292,Product 292,Food,Subcat 12,Brand Delta,274.97,303.24,3.8,4286,105,13,2021-07-12 20:15:02,True
+293,Product 293,Food,Subcat 36,Brand Alpha,403.55,275.42,2.6,3657,38,3,2023-06-16 01:40:31,False
+294,Product 294,Toys,Subcat 29,Brand Beta,470.35,193.84,3.6,2890,487,24,2024-01-09 15:33:01,True
+295,Product 295,Electronics,Subcat 40,Brand Alpha,241.54,475.56,2.6,3941,635,32,2023-02-18 07:33:49,False
+296,Product 296,Clothing,Subcat 45,Brand Gamma,95.21,401.26,3.6,1877,120,37,2024-04-30 07:41:12,True
+297,Product 297,Sports,Subcat 36,Brand Alpha,660.01,454.27,3.3,4648,595,8,2021-08-05 01:22:07,True
+298,Product 298,Clothing,Subcat 10,Brand Omega,182.49,159.27,4.4,650,208,35,2023-08-06 15:25:14,False
+299,Product 299,Electronics,Subcat 27,Brand Delta,915.74,489.25,3.7,4357,774,23,2021-05-06 22:43:46,False
+300,Product 300,Toys,Subcat 42,Brand Alpha,294.8,86.85,3.8,946,950,16,2020-09-20 20:28:23,True
+301,Product 301,Home & Garden,Subcat 12,Brand Omega,205.7,32.85,4.8,191,111,36,2023-12-23 10:38:42,False
+302,Product 302,Beauty,Subcat 9,Brand Delta,202.21,163.32,3.7,3792,400,9,2020-03-30 06:48:42,True
+303,Product 303,Books,Subcat 21,Brand Beta,296.56,104.64,2.9,4447,579,39,2023-08-20 00:28:02,True
+304,Product 304,Sports,Subcat 22,Brand Delta,616.03,261.17,2.8,2810,803,18,2020-05-05 07:41:29,True
+305,Product 305,Clothing,Subcat 22,Brand Beta,978.52,178.35,3.3,1070,891,49,2022-04-23 21:16:44,True
+306,Product 306,Clothing,Subcat 29,Brand Alpha,491.4,90.01,3.2,2857,733,31,2023-08-10 07:20:47,True
+307,Product 307,Books,Subcat 20,Brand Delta,603.67,422.91,4.5,3532,0,38,2023-01-06 18:07:27,True
+308,Product 308,Food,Subcat 50,Brand Delta,844.16,256.45,4.4,2850,758,42,2021-06-18 07:52:32,False
+309,Product 309,Clothing,Subcat 7,Brand Beta,340.69,59.22,2.6,152,290,37,2023-01-15 17:54:02,False
+310,Product 310,Home & Garden,Subcat 40,Brand Gamma,188.07,42.29,3.0,1650,75,47,2023-05-11 09:58:50,True
+311,Product 311,Toys,Subcat 17,Brand Omega,439.28,194.67,3.6,3970,400,34,2023-02-11 00:55:22,False
+312,Product 312,Books,Subcat 47,Brand Omega,325.5,454.45,2.7,1330,591,47,2021-05-01 10:07:35,True
+313,Product 313,Home & Garden,Subcat 23,Brand Beta,867.46,256.46,2.9,2353,667,41,2024-06-04 16:34:37,True
+314,Product 314,Home & Garden,Subcat 41,Brand Omega,978.15,73.87,4.8,3139,799,6,2020-09-21 09:12:05,True
+315,Product 315,Food,Subcat 3,Brand Gamma,691.42,127.08,3.9,284,749,36,2023-11-12 19:25:20,False
+316,Product 316,Clothing,Subcat 34,Brand Beta,657.21,29.49,4.5,2590,950,14,2023-03-13 05:05:23,True
+317,Product 317,Electronics,Subcat 41,Brand Delta,717.07,416.76,3.3,4119,802,41,2022-10-05 05:42:07,True
+318,Product 318,Toys,Subcat 40,Brand Delta,472.98,473.3,3.4,3082,895,24,2024-01-07 05:31:06,True
+319,Product 319,Beauty,Subcat 3,Brand Omega,632.5,43.52,4.6,3357,530,33,2023-09-23 17:14:11,True
+320,Product 320,Toys,Subcat 28,Brand Delta,80.54,90.63,4.1,3056,92,42,2022-11-25 01:19:20,True
+321,Product 321,Toys,Subcat 25,Brand Alpha,498.5,89.68,4.2,4882,604,50,2022-12-09 09:33:33,True
+322,Product 322,Toys,Subcat 2,Brand Delta,339.03,402.83,4.1,3747,498,19,2021-03-15 21:04:51,True
+323,Product 323,Books,Subcat 15,Brand Omega,62.64,420.44,3.9,4869,591,29,2020-04-27 07:03:09,False
+324,Product 324,Toys,Subcat 27,Brand Gamma,549.32,212.54,5.0,4838,771,6,2023-12-18 19:48:01,True
+325,Product 325,Books,Subcat 15,Brand Alpha,366.64,484.82,4.7,4475,404,3,2023-10-20 16:51:59,True
+326,Product 326,Beauty,Subcat 18,Brand Gamma,594.7,133.44,4.3,3501,509,18,2022-07-25 21:34:33,True
+327,Product 327,Electronics,Subcat 1,Brand Gamma,518.04,264.93,4.2,239,624,21,2021-03-06 23:52:42,True
+328,Product 328,Beauty,Subcat 38,Brand Omega,283.45,498.16,2.7,145,114,29,2021-01-22 11:32:35,False
+329,Product 329,Home & Garden,Subcat 42,Brand Gamma,544.57,414.42,3.7,1315,683,42,2020-02-05 04:55:24,True
+330,Product 330,Clothing,Subcat 6,Brand Alpha,384.98,246.16,3.7,307,573,36,2020-03-02 14:37:58,True
+331,Product 331,Electronics,Subcat 46,Brand Beta,921.89,58.72,2.6,4919,640,31,2020-08-16 23:12:37,True
+332,Product 332,Sports,Subcat 49,Brand Alpha,381.87,452.65,4.4,884,850,8,2023-08-09 17:40:07,True
+333,Product 333,Food,Subcat 25,Brand Delta,49.74,273.35,2.5,625,306,32,2023-02-14 03:48:25,True
+334,Product 334,Beauty,Subcat 6,Brand Alpha,765.93,157.63,3.6,2579,115,16,2023-05-12 21:26:29,False
+335,Product 335,Food,Subcat 27,Brand Beta,964.04,228.35,4.8,2276,107,22,2024-06-13 05:01:22,True
+336,Product 336,Sports,Subcat 37,Brand Delta,177.68,158.91,3.4,3862,217,2,2024-06-27 11:21:48,False
+337,Product 337,Toys,Subcat 14,Brand Omega,973.05,277.77,4.0,2307,715,15,2021-02-04 15:33:27,False
+338,Product 338,Beauty,Subcat 8,Brand Delta,621.01,140.1,3.3,4709,656,40,2023-03-18 16:07:02,True
+339,Product 339,Books,Subcat 16,Brand Beta,848.9,225.76,2.9,2244,36,17,2022-02-15 00:38:59,True
+340,Product 340,Toys,Subcat 13,Brand Delta,478.16,216.0,4.3,4485,987,13,2022-05-29 06:38:14,True
+341,Product 341,Food,Subcat 16,Brand Alpha,626.29,309.95,3.0,702,35,35,2021-04-12 04:17:56,True
+342,Product 342,Clothing,Subcat 25,Brand Alpha,842.64,12.01,2.7,345,924,25,2024-06-15 01:11:11,True
+343,Product 343,Home & Garden,Subcat 13,Brand Gamma,982.96,301.38,3.6,2688,324,10,2021-02-28 06:54:09,False
+344,Product 344,Clothing,Subcat 19,Brand Gamma,192.94,298.59,4.3,3006,613,45,2021-10-22 21:31:08,False
+345,Product 345,Home & Garden,Subcat 21,Brand Omega,899.75,199.18,4.0,3278,642,11,2020-03-10 20:29:35,False
+346,Product 346,Beauty,Subcat 12,Brand Omega,670.59,127.22,3.1,2895,398,33,2020-10-07 23:30:19,False
+347,Product 347,Food,Subcat 35,Brand Delta,947.38,420.43,4.5,708,962,14,2022-04-20 11:22:19,False
+348,Product 348,Toys,Subcat 2,Brand Delta,324.92,175.67,2.7,1194,332,34,2023-01-28 07:02:02,True
+349,Product 349,Beauty,Subcat 18,Brand Alpha,250.16,159.31,4.2,260,708,22,2021-05-07 18:59:55,True
+350,Product 350,Clothing,Subcat 43,Brand Gamma,371.86,234.27,4.0,1989,916,44,2023-09-01 04:11:09,False
+351,Product 351,Books,Subcat 15,Brand Omega,885.64,142.6,4.7,3849,360,4,2023-02-10 18:47:58,True
+352,Product 352,Books,Subcat 13,Brand Omega,465.03,416.23,3.8,1909,278,44,2021-07-09 02:05:55,False
+353,Product 353,Food,Subcat 12,Brand Beta,951.95,284.65,4.5,3235,46,26,2022-03-11 07:50:21,False
+354,Product 354,Home & Garden,Subcat 48,Brand Delta,249.91,378.42,3.0,1261,213,1,2022-01-03 09:34:09,False
+355,Product 355,Clothing,Subcat 49,Brand Omega,228.33,373.96,3.9,674,545,10,2020-07-15 14:12:11,True
+356,Product 356,Sports,Subcat 25,Brand Alpha,681.61,395.16,3.8,3773,808,36,2023-09-15 23:40:28,True
+357,Product 357,Clothing,Subcat 17,Brand Beta,298.74,435.26,3.2,1326,729,2,2024-06-20 03:39:43,True
+358,Product 358,Clothing,Subcat 18,Brand Gamma,137.85,460.13,2.5,418,814,29,2023-10-16 14:23:57,False
+359,Product 359,Sports,Subcat 18,Brand Omega,382.17,194.89,4.4,1263,158,25,2024-04-30 16:54:23,False
+360,Product 360,Toys,Subcat 24,Brand Omega,273.49,224.64,3.5,196,34,23,2021-10-11 07:27:32,True
+361,Product 361,Sports,Subcat 33,Brand Beta,418.84,29.78,3.3,1290,902,30,2022-07-02 18:29:39,True
+362,Product 362,Electronics,Subcat 7,Brand Beta,194.64,463.22,3.0,1074,487,25,2021-09-08 20:57:23,False
+363,Product 363,Home & Garden,Subcat 26,Brand Omega,957.4,295.64,4.6,3437,812,13,2021-05-26 21:14:11,True
+364,Product 364,Home & Garden,Subcat 20,Brand Omega,803.62,357.6,3.3,237,824,40,2021-04-20 01:11:11,True
+365,Product 365,Food,Subcat 38,Brand Alpha,842.48,220.82,3.0,3407,735,34,2020-08-21 11:30:39,True
+366,Product 366,Toys,Subcat 18,Brand Omega,304.8,239.55,3.8,945,509,35,2020-01-23 13:38:59,True
+367,Product 367,Food,Subcat 27,Brand Delta,858.18,273.87,4.5,706,628,15,2021-04-28 00:22:00,True
+368,Product 368,Home & Garden,Subcat 7,Brand Omega,594.87,398.7,4.0,1088,917,39,2023-12-04 11:11:24,True
+369,Product 369,Home & Garden,Subcat 22,Brand Beta,66.15,308.42,4.9,11,622,42,2020-08-14 12:53:43,False
+370,Product 370,Electronics,Subcat 11,Brand Delta,161.72,406.55,4.9,2986,837,20,2023-03-02 07:05:00,True
+371,Product 371,Food,Subcat 41,Brand Omega,451.49,112.26,4.8,2949,660,43,2023-05-08 07:22:57,True
+372,Product 372,Clothing,Subcat 33,Brand Delta,399.84,106.89,3.9,166,236,22,2021-04-19 14:17:45,True
+373,Product 373,Clothing,Subcat 27,Brand Gamma,797.32,107.37,4.4,1765,358,25,2020-02-04 21:58:06,True
+374,Product 374,Sports,Subcat 36,Brand Beta,874.92,7.4,3.2,3668,560,14,2022-02-14 02:30:20,False
+375,Product 375,Books,Subcat 8,Brand Alpha,866.27,93.64,3.9,3163,46,19,2020-01-30 19:00:01,True
+376,Product 376,Electronics,Subcat 21,Brand Gamma,381.53,63.78,2.7,4063,100,46,2022-09-26 08:54:34,True
+377,Product 377,Sports,Subcat 40,Brand Alpha,639.41,229.61,3.2,2714,922,22,2023-04-25 06:02:56,True
+378,Product 378,Sports,Subcat 7,Brand Alpha,502.11,67.98,3.3,1840,777,23,2023-05-15 02:24:02,True
+379,Product 379,Toys,Subcat 24,Brand Beta,890.02,210.85,3.4,4976,597,1,2022-07-02 03:35:06,False
+380,Product 380,Toys,Subcat 27,Brand Delta,890.07,499.75,2.9,4191,427,39,2022-03-02 14:10:22,True
+381,Product 381,Beauty,Subcat 30,Brand Alpha,63.32,254.17,2.7,2861,946,30,2022-09-09 07:56:55,False
+382,Product 382,Beauty,Subcat 20,Brand Alpha,576.41,462.7,3.9,4321,401,5,2024-04-05 08:05:51,True
+383,Product 383,Home & Garden,Subcat 42,Brand Omega,508.42,352.44,3.7,3571,963,30,2020-08-19 09:34:25,True
+384,Product 384,Food,Subcat 49,Brand Alpha,772.68,447.69,4.0,4748,748,7,2020-01-26 05:15:25,True
+385,Product 385,Sports,Subcat 2,Brand Beta,203.84,314.66,2.8,692,866,13,2024-06-23 03:03:30,False
+386,Product 386,Toys,Subcat 41,Brand Omega,698.04,406.0,4.9,4037,997,31,2020-04-21 14:14:52,True
+387,Product 387,Food,Subcat 32,Brand Beta,741.21,154.89,3.5,1129,293,7,2021-12-05 07:42:09,True
+388,Product 388,Food,Subcat 45,Brand Delta,36.47,189.09,3.6,4985,547,29,2024-05-12 15:40:49,True
+389,Product 389,Beauty,Subcat 38,Brand Delta,436.95,480.33,3.9,4061,315,25,2021-01-17 00:06:45,True
+390,Product 390,Beauty,Subcat 17,Brand Gamma,979.15,137.43,4.2,1100,707,13,2021-07-07 07:25:43,False
+391,Product 391,Food,Subcat 37,Brand Delta,307.59,213.58,3.5,2097,236,48,2023-06-04 10:51:12,False
+392,Product 392,Sports,Subcat 7,Brand Gamma,885.68,327.32,2.9,4748,585,15,2022-02-19 19:03:07,False
+393,Product 393,Home & Garden,Subcat 29,Brand Beta,591.01,199.24,4.5,4787,863,30,2022-01-06 19:48:43,True
+394,Product 394,Beauty,Subcat 42,Brand Omega,303.57,15.37,3.2,3062,841,7,2024-06-05 03:42:49,True
+395,Product 395,Books,Subcat 45,Brand Omega,837.62,397.15,3.6,3546,746,5,2024-06-17 08:45:01,True
+396,Product 396,Food,Subcat 40,Brand Omega,990.75,171.15,4.1,347,428,14,2022-11-04 11:20:10,True
+397,Product 397,Clothing,Subcat 45,Brand Beta,744.58,117.69,4.9,3025,329,30,2023-07-16 02:17:21,True
+398,Product 398,Books,Subcat 2,Brand Delta,70.67,255.26,2.6,207,458,23,2021-04-05 16:16:09,False
+399,Product 399,Books,Subcat 28,Brand Delta,61.88,9.17,3.8,1545,625,16,2023-06-08 18:44:56,True
+400,Product 400,Beauty,Subcat 2,Brand Delta,496.63,432.63,4.8,630,742,24,2020-07-14 23:28:14,True
+401,Product 401,Toys,Subcat 43,Brand Beta,16.0,134.37,3.1,2139,648,43,2023-08-07 00:34:50,True
+402,Product 402,Beauty,Subcat 47,Brand Beta,679.18,461.76,2.8,2716,12,21,2020-04-27 15:32:12,True
+403,Product 403,Food,Subcat 35,Brand Delta,26.13,340.49,4.0,2442,184,43,2022-08-02 18:26:24,True
+404,Product 404,Home & Garden,Subcat 7,Brand Gamma,973.32,276.58,2.9,3751,81,30,2022-04-03 22:19:10,False
+405,Product 405,Food,Subcat 9,Brand Beta,881.82,404.1,4.7,3546,366,12,2021-04-25 03:07:35,False
+406,Product 406,Toys,Subcat 23,Brand Delta,817.21,496.66,4.3,176,312,45,2020-09-18 22:02:51,True
+407,Product 407,Electronics,Subcat 29,Brand Delta,814.28,129.35,2.8,3359,164,40,2022-06-14 23:41:42,True
+408,Product 408,Beauty,Subcat 4,Brand Delta,836.02,180.77,3.9,3366,942,30,2023-12-02 01:45:18,True
+409,Product 409,Clothing,Subcat 26,Brand Delta,439.9,244.79,2.6,1620,522,38,2022-09-17 23:48:32,False
+410,Product 410,Home & Garden,Subcat 2,Brand Beta,793.93,272.04,4.6,129,923,22,2022-01-10 21:55:40,True
+411,Product 411,Clothing,Subcat 10,Brand Alpha,373.47,278.72,3.0,2705,517,2,2022-07-03 06:14:30,True
+412,Product 412,Food,Subcat 45,Brand Alpha,849.89,276.74,4.3,4230,928,23,2020-06-24 01:07:07,True
+413,Product 413,Food,Subcat 40,Brand Gamma,621.78,414.98,2.8,772,909,42,2022-02-10 13:06:27,True
+414,Product 414,Clothing,Subcat 34,Brand Beta,364.75,205.28,3.7,4508,686,23,2021-09-04 21:27:06,True
+415,Product 415,Food,Subcat 47,Brand Beta,748.01,10.43,4.8,4098,796,22,2022-05-05 17:34:28,True
+416,Product 416,Clothing,Subcat 11,Brand Gamma,250.39,438.47,2.7,1090,102,30,2023-07-26 10:29:51,True
+417,Product 417,Toys,Subcat 10,Brand Beta,965.01,332.81,3.2,1095,654,27,2021-11-28 21:04:34,True
+418,Product 418,Beauty,Subcat 17,Brand Delta,668.09,98.79,4.5,3761,495,34,2020-06-11 05:34:12,True
+419,Product 419,Beauty,Subcat 36,Brand Omega,407.18,19.65,3.7,899,695,11,2023-04-07 00:54:11,True
+420,Product 420,Beauty,Subcat 38,Brand Gamma,555.21,161.31,4.1,4521,836,29,2023-07-20 11:49:08,True
+421,Product 421,Home & Garden,Subcat 45,Brand Beta,740.18,66.6,4.5,587,341,37,2022-08-12 05:08:56,True
+422,Product 422,Sports,Subcat 29,Brand Gamma,799.34,448.93,4.5,3429,158,6,2022-12-03 06:00:29,True
+423,Product 423,Toys,Subcat 5,Brand Alpha,975.2,142.54,3.5,4370,786,16,2024-06-17 14:15:23,True
+424,Product 424,Sports,Subcat 20,Brand Delta,216.86,354.3,3.6,3830,754,20,2023-11-22 22:02:41,True
+425,Product 425,Home & Garden,Subcat 31,Brand Alpha,509.38,330.7,3.9,81,145,10,2022-02-28 01:48:34,False
+426,Product 426,Beauty,Subcat 4,Brand Delta,100.53,358.42,2.8,4903,185,46,2022-03-06 16:26:23,True
+427,Product 427,Food,Subcat 27,Brand Beta,91.44,267.37,4.7,4855,709,38,2024-02-19 05:35:31,False
+428,Product 428,Electronics,Subcat 32,Brand Delta,113.28,366.19,2.7,3710,200,37,2023-04-26 03:52:29,False
+429,Product 429,Electronics,Subcat 23,Brand Delta,266.9,258.63,3.0,2849,29,10,2021-06-08 06:30:41,True
+430,Product 430,Beauty,Subcat 39,Brand Delta,699.36,191.92,4.9,4731,734,44,2022-10-29 18:26:35,True
+431,Product 431,Home & Garden,Subcat 26,Brand Gamma,862.51,429.93,3.2,2122,162,25,2021-12-05 16:59:42,False
+432,Product 432,Books,Subcat 22,Brand Delta,441.63,232.07,3.1,3621,528,22,2020-10-14 07:00:17,False
+433,Product 433,Books,Subcat 3,Brand Omega,559.64,286.18,3.6,914,745,32,2024-03-16 10:33:35,True
+434,Product 434,Beauty,Subcat 2,Brand Gamma,214.29,235.18,4.3,1762,911,17,2023-03-27 13:35:20,True
+435,Product 435,Food,Subcat 50,Brand Omega,793.16,388.87,3.4,1683,224,26,2022-05-29 13:39:12,True
+436,Product 436,Clothing,Subcat 44,Brand Delta,889.46,272.18,4.7,2522,323,16,2021-12-13 13:17:05,True
+437,Product 437,Home & Garden,Subcat 43,Brand Alpha,490.73,238.04,2.9,4318,478,10,2022-07-24 03:16:57,True
+438,Product 438,Electronics,Subcat 2,Brand Gamma,169.26,132.62,2.8,1752,765,17,2023-03-28 14:37:24,True
+439,Product 439,Electronics,Subcat 12,Brand Delta,15.04,456.21,2.7,1911,800,2,2020-02-24 00:35:52,True
+440,Product 440,Food,Subcat 8,Brand Gamma,541.04,432.27,3.2,4060,505,2,2023-09-11 23:57:57,False
+441,Product 441,Sports,Subcat 44,Brand Alpha,502.65,218.59,3.0,238,753,29,2024-01-25 21:11:49,True
+442,Product 442,Clothing,Subcat 37,Brand Beta,926.54,331.56,3.7,1645,243,46,2020-06-02 19:11:26,True
+443,Product 443,Toys,Subcat 48,Brand Alpha,46.11,256.52,5.0,3028,803,4,2021-10-15 06:29:29,True
+444,Product 444,Electronics,Subcat 29,Brand Alpha,157.45,92.21,4.7,2016,778,30,2023-09-24 22:01:17,True
+445,Product 445,Electronics,Subcat 40,Brand Delta,205.7,191.13,4.7,2043,699,12,2020-12-28 22:43:02,True
+446,Product 446,Toys,Subcat 29,Brand Delta,551.64,427.34,4.6,478,631,34,2021-06-09 23:38:30,False
+447,Product 447,Home & Garden,Subcat 50,Brand Delta,291.88,399.73,3.2,1204,771,14,2020-12-20 04:49:41,False
+448,Product 448,Beauty,Subcat 49,Brand Alpha,213.61,55.73,3.1,373,190,24,2020-05-05 14:30:21,True
+449,Product 449,Home & Garden,Subcat 45,Brand Beta,519.26,42.28,4.3,3019,242,24,2020-07-27 14:26:30,True
+450,Product 450,Sports,Subcat 27,Brand Omega,50.24,427.49,4.0,2277,867,18,2022-02-16 18:28:12,False
+451,Product 451,Food,Subcat 20,Brand Delta,975.48,450.16,3.0,398,516,25,2021-02-04 10:36:00,True
+452,Product 452,Food,Subcat 42,Brand Beta,862.4,150.65,4.9,4264,191,25,2023-12-30 14:40:28,True
+453,Product 453,Toys,Subcat 29,Brand Omega,279.23,177.9,3.6,1073,852,41,2021-10-06 17:30:53,True
+454,Product 454,Food,Subcat 1,Brand Gamma,342.8,171.22,4.5,3179,716,25,2023-11-08 14:20:13,True
+455,Product 455,Books,Subcat 42,Brand Gamma,253.43,67.85,2.7,4292,643,28,2020-08-25 09:42:44,False
+456,Product 456,Sports,Subcat 20,Brand Alpha,929.11,373.78,2.6,3290,625,30,2020-08-18 15:46:53,True
+457,Product 457,Home & Garden,Subcat 45,Brand Beta,656.66,188.19,3.6,40,290,25,2023-03-22 11:50:10,True
+458,Product 458,Sports,Subcat 36,Brand Gamma,525.96,418.93,2.8,1655,25,24,2023-09-21 21:01:53,False
+459,Product 459,Clothing,Subcat 27,Brand Delta,513.5,439.87,4.9,4634,665,40,2021-09-08 02:05:29,True
+460,Product 460,Food,Subcat 43,Brand Alpha,174.25,456.83,4.5,2746,530,39,2023-04-10 12:50:22,True
+461,Product 461,Books,Subcat 2,Brand Omega,963.01,409.88,3.6,1344,36,13,2021-05-29 15:04:43,False
+462,Product 462,Electronics,Subcat 6,Brand Omega,915.44,395.51,4.9,2189,650,2,2020-05-10 18:08:18,True
+463,Product 463,Books,Subcat 26,Brand Alpha,952.89,227.5,3.1,930,65,34,2021-12-13 21:49:28,True
+464,Product 464,Beauty,Subcat 22,Brand Alpha,298.01,18.34,4.2,1514,383,16,2023-08-22 00:36:29,False
+465,Product 465,Clothing,Subcat 26,Brand Gamma,481.87,60.47,2.5,4117,30,48,2021-06-23 14:30:38,True
+466,Product 466,Beauty,Subcat 5,Brand Omega,523.73,267.78,3.4,1562,401,24,2022-06-01 20:43:02,True
+467,Product 467,Home & Garden,Subcat 10,Brand Alpha,494.77,183.21,2.7,4529,202,50,2023-11-15 20:25:34,False
+468,Product 468,Beauty,Subcat 20,Brand Delta,28.99,415.4,3.4,1889,555,2,2020-12-11 11:02:26,True
+469,Product 469,Toys,Subcat 28,Brand Omega,834.81,283.75,3.5,2229,271,29,2023-11-30 20:08:10,True
+470,Product 470,Beauty,Subcat 27,Brand Alpha,749.07,53.92,3.4,688,953,39,2024-01-25 11:35:28,True
+471,Product 471,Clothing,Subcat 9,Brand Alpha,480.04,241.87,3.5,3930,513,39,2021-12-01 17:12:56,True
+472,Product 472,Clothing,Subcat 22,Brand Delta,274.72,411.87,4.0,3412,570,17,2020-09-14 04:57:55,True
+473,Product 473,Electronics,Subcat 27,Brand Gamma,638.62,432.23,3.0,2150,245,23,2021-11-20 19:51:45,True
+474,Product 474,Sports,Subcat 38,Brand Omega,146.9,87.2,3.1,898,479,12,2023-07-10 06:14:56,True
+475,Product 475,Beauty,Subcat 23,Brand Gamma,997.29,54.65,4.1,4760,375,13,2022-07-30 07:49:54,False
+476,Product 476,Toys,Subcat 5,Brand Alpha,134.08,196.56,3.7,2542,505,5,2020-02-02 13:20:50,False
+477,Product 477,Food,Subcat 10,Brand Beta,67.86,37.43,2.9,323,175,15,2023-08-04 06:24:49,True
+478,Product 478,Electronics,Subcat 24,Brand Delta,616.27,364.55,4.5,2830,495,2,2022-07-02 07:56:18,True
+479,Product 479,Electronics,Subcat 5,Brand Beta,468.77,226.53,4.8,3778,981,6,2020-05-01 02:52:08,False
+480,Product 480,Toys,Subcat 28,Brand Beta,721.8,103.12,3.7,877,675,36,2021-09-19 10:11:02,True
+481,Product 481,Clothing,Subcat 9,Brand Delta,136.68,55.72,4.0,2312,263,23,2021-04-15 14:11:29,False
+482,Product 482,Toys,Subcat 33,Brand Beta,370.1,464.04,4.5,3710,35,13,2021-07-15 05:50:42,False
+483,Product 483,Sports,Subcat 47,Brand Beta,506.01,26.31,4.9,334,106,2,2023-10-15 06:22:21,True
+484,Product 484,Beauty,Subcat 41,Brand Delta,452.51,53.45,4.9,1863,24,5,2023-10-24 00:27:25,False
+485,Product 485,Food,Subcat 2,Brand Gamma,587.19,120.95,4.8,4453,423,40,2020-12-13 00:49:33,True
+486,Product 486,Sports,Subcat 12,Brand Alpha,110.72,51.86,4.5,3852,380,16,2024-01-20 07:26:49,False
+487,Product 487,Clothing,Subcat 25,Brand Gamma,508.68,323.92,3.6,4014,747,39,2020-07-10 17:33:11,True
+488,Product 488,Electronics,Subcat 7,Brand Gamma,559.21,113.02,4.2,619,478,35,2022-12-13 16:45:52,True
+489,Product 489,Toys,Subcat 18,Brand Beta,882.2,242.57,4.4,1412,771,41,2024-02-08 10:11:22,False
+490,Product 490,Sports,Subcat 12,Brand Beta,575.36,430.82,2.7,4962,998,45,2024-01-30 15:44:13,True
+491,Product 491,Food,Subcat 10,Brand Beta,551.81,413.26,2.8,260,620,34,2022-09-10 05:52:17,True
+492,Product 492,Electronics,Subcat 34,Brand Delta,813.95,77.39,4.3,3833,682,19,2023-11-09 11:09:31,False
+493,Product 493,Food,Subcat 43,Brand Alpha,74.34,48.92,4.2,2443,969,43,2021-05-26 06:06:31,False
+494,Product 494,Home & Garden,Subcat 19,Brand Beta,651.47,333.8,4.5,2644,154,26,2023-11-09 19:13:04,True
+495,Product 495,Clothing,Subcat 32,Brand Delta,813.68,109.1,3.0,4505,488,42,2024-06-24 01:23:21,True
+496,Product 496,Books,Subcat 19,Brand Omega,103.64,391.82,4.8,3824,421,43,2022-04-07 11:59:24,False
+497,Product 497,Electronics,Subcat 25,Brand Gamma,813.45,220.07,3.1,4517,464,17,2020-08-13 13:44:55,False
+498,Product 498,Home & Garden,Subcat 38,Brand Delta,789.27,81.49,2.8,151,108,49,2020-10-12 00:00:35,True
+499,Product 499,Home & Garden,Subcat 32,Brand Beta,10.92,487.24,3.3,46,421,35,2020-07-23 15:22:54,True
+500,Product 500,Toys,Subcat 34,Brand Gamma,253.69,32.53,4.5,3329,631,12,2021-10-03 03:50:55,True
+501,Product 501,Clothing,Subcat 23,Brand Alpha,159.74,66.53,2.6,1630,447,35,2021-01-12 04:43:17,True
+502,Product 502,Toys,Subcat 8,Brand Delta,516.21,406.96,3.1,1665,728,37,2024-04-18 09:25:39,True
+503,Product 503,Sports,Subcat 14,Brand Omega,914.86,229.08,4.9,3229,144,6,2020-03-27 00:43:13,False
+504,Product 504,Beauty,Subcat 28,Brand Beta,606.67,469.34,2.5,3224,908,10,2024-02-21 09:32:56,True
+505,Product 505,Electronics,Subcat 34,Brand Delta,605.77,60.93,3.2,2813,852,43,2021-07-09 02:04:24,False
+506,Product 506,Books,Subcat 5,Brand Gamma,131.61,82.71,3.3,1280,334,23,2020-07-23 07:40:38,True
+507,Product 507,Beauty,Subcat 39,Brand Omega,669.71,5.9,4.8,3547,623,19,2021-01-16 22:50:32,True
+508,Product 508,Toys,Subcat 18,Brand Gamma,889.43,112.47,4.6,1214,628,43,2021-05-31 21:40:57,True
+509,Product 509,Beauty,Subcat 50,Brand Gamma,435.04,330.34,3.7,1210,535,8,2020-10-07 02:38:09,True
+510,Product 510,Books,Subcat 35,Brand Omega,684.94,363.05,3.3,1647,774,9,2022-05-05 00:00:26,True
+511,Product 511,Electronics,Subcat 2,Brand Delta,301.97,217.82,4.9,3381,447,3,2021-04-06 03:22:06,True
+512,Product 512,Clothing,Subcat 42,Brand Alpha,276.2,132.39,3.0,2486,116,33,2021-10-26 18:27:39,False
+513,Product 513,Food,Subcat 18,Brand Beta,193.23,359.58,3.7,3677,62,2,2023-08-22 07:07:24,True
+514,Product 514,Books,Subcat 18,Brand Beta,249.08,90.44,3.5,1321,763,34,2022-10-23 06:08:54,True
+515,Product 515,Home & Garden,Subcat 47,Brand Alpha,349.32,384.71,4.8,233,741,35,2023-07-05 19:44:35,True
+516,Product 516,Beauty,Subcat 25,Brand Delta,571.05,394.36,4.4,3136,487,18,2022-07-28 14:02:58,True
+517,Product 517,Electronics,Subcat 15,Brand Alpha,782.84,223.33,3.7,3720,149,27,2023-03-06 21:17:22,True
+518,Product 518,Electronics,Subcat 22,Brand Alpha,296.66,100.84,4.0,3270,617,49,2022-02-06 05:59:59,True
+519,Product 519,Clothing,Subcat 44,Brand Gamma,176.42,316.79,4.8,2098,180,44,2023-09-01 00:48:57,False
+520,Product 520,Food,Subcat 36,Brand Delta,455.26,427.46,4.6,1241,329,27,2021-09-15 15:59:07,False
+521,Product 521,Books,Subcat 3,Brand Gamma,791.61,267.11,4.0,4469,992,38,2023-08-21 07:17:10,True
+522,Product 522,Books,Subcat 3,Brand Alpha,395.43,233.23,4.8,3087,267,39,2020-09-17 00:59:59,True
+523,Product 523,Electronics,Subcat 48,Brand Alpha,914.13,489.72,3.5,189,455,17,2020-11-21 10:01:57,True
+524,Product 524,Beauty,Subcat 41,Brand Delta,255.43,271.03,4.3,696,103,9,2023-07-21 15:54:47,True
+525,Product 525,Sports,Subcat 42,Brand Delta,760.72,21.94,2.5,172,380,32,2022-06-03 00:06:35,False
+526,Product 526,Books,Subcat 9,Brand Gamma,473.07,253.51,4.0,3403,789,23,2023-05-18 11:27:11,True
+527,Product 527,Food,Subcat 29,Brand Alpha,116.04,225.41,2.8,4733,998,44,2021-08-10 17:49:42,True
+528,Product 528,Clothing,Subcat 9,Brand Gamma,288.25,149.59,3.8,4481,166,14,2022-11-14 14:09:50,False
+529,Product 529,Beauty,Subcat 40,Brand Omega,859.63,162.09,3.1,2526,558,11,2023-07-19 07:26:18,True
+530,Product 530,Clothing,Subcat 6,Brand Delta,15.82,465.76,3.5,2852,959,4,2020-04-24 15:42:51,True
+531,Product 531,Home & Garden,Subcat 29,Brand Delta,758.77,71.13,4.5,2997,555,38,2020-11-27 15:29:50,True
+532,Product 532,Food,Subcat 7,Brand Omega,813.28,383.2,2.6,4009,15,48,2024-01-08 13:15:14,True
+533,Product 533,Food,Subcat 18,Brand Gamma,128.63,451.7,3.8,2332,826,16,2021-04-08 16:42:50,True
+534,Product 534,Electronics,Subcat 8,Brand Beta,962.56,133.44,2.9,1856,495,36,2022-02-08 01:16:14,True
+535,Product 535,Clothing,Subcat 7,Brand Gamma,873.56,38.07,3.9,4843,33,25,2020-05-02 10:46:38,True
+536,Product 536,Books,Subcat 9,Brand Alpha,186.74,157.04,4.1,205,941,5,2021-08-26 00:05:08,False
+537,Product 537,Sports,Subcat 7,Brand Omega,249.03,219.28,3.0,374,719,10,2022-06-11 18:14:16,True
+538,Product 538,Sports,Subcat 12,Brand Delta,820.26,475.96,2.5,4208,973,5,2020-11-12 01:48:10,True
+539,Product 539,Food,Subcat 40,Brand Gamma,550.9,217.92,2.7,778,965,41,2023-03-23 06:04:06,True
+540,Product 540,Home & Garden,Subcat 3,Brand Alpha,923.33,50.57,4.2,3001,566,18,2023-08-31 07:58:56,True
+541,Product 541,Sports,Subcat 23,Brand Gamma,979.34,77.71,3.5,4371,887,23,2021-11-18 01:10:50,True
+542,Product 542,Home & Garden,Subcat 34,Brand Gamma,350.0,179.6,3.4,3777,764,38,2020-12-09 00:21:07,True
+543,Product 543,Clothing,Subcat 33,Brand Alpha,105.99,96.17,4.2,414,369,14,2021-06-25 17:13:46,True
+544,Product 544,Home & Garden,Subcat 47,Brand Delta,706.47,34.98,3.7,2399,73,23,2023-05-13 08:06:10,True
+545,Product 545,Sports,Subcat 33,Brand Gamma,923.88,91.75,4.1,3112,535,48,2024-06-07 11:27:55,True
+546,Product 546,Clothing,Subcat 19,Brand Delta,173.22,57.22,4.8,3582,922,35,2023-07-31 12:34:15,True
+547,Product 547,Clothing,Subcat 5,Brand Delta,985.52,105.34,3.8,2036,622,33,2020-02-15 07:29:40,True
+548,Product 548,Food,Subcat 38,Brand Gamma,203.9,498.24,4.1,2740,241,38,2024-02-17 06:34:25,False
+549,Product 549,Beauty,Subcat 13,Brand Gamma,95.4,225.48,4.1,4963,456,1,2021-12-03 19:53:37,True
+550,Product 550,Electronics,Subcat 26,Brand Omega,500.73,331.01,3.8,2083,239,6,2020-03-19 00:36:24,True
+551,Product 551,Electronics,Subcat 41,Brand Delta,807.51,86.81,4.2,2397,399,21,2024-05-25 11:09:00,True
+552,Product 552,Food,Subcat 41,Brand Beta,360.82,425.4,4.6,3238,129,27,2022-10-05 18:55:50,True
+553,Product 553,Beauty,Subcat 47,Brand Omega,338.51,137.12,4.5,1814,670,5,2020-11-04 20:40:19,False
+554,Product 554,Sports,Subcat 11,Brand Beta,205.13,491.33,2.6,611,62,27,2022-05-23 15:04:40,True
+555,Product 555,Home & Garden,Subcat 25,Brand Alpha,986.21,419.17,4.9,2840,46,44,2023-07-19 07:51:24,True
+556,Product 556,Toys,Subcat 41,Brand Gamma,348.44,475.68,4.6,339,254,6,2020-08-03 12:42:32,True
+557,Product 557,Home & Garden,Subcat 50,Brand Omega,669.8,335.81,4.9,101,530,40,2022-05-28 23:35:20,True
+558,Product 558,Beauty,Subcat 45,Brand Alpha,141.05,330.76,3.0,1696,567,25,2023-07-02 17:56:24,False
+559,Product 559,Sports,Subcat 14,Brand Omega,455.25,421.34,3.8,160,10,5,2020-09-03 10:11:31,True
+560,Product 560,Home & Garden,Subcat 6,Brand Delta,797.86,359.1,3.6,2592,853,15,2020-04-06 12:38:13,False
+561,Product 561,Sports,Subcat 50,Brand Gamma,970.63,305.06,3.4,3365,476,46,2024-02-08 18:55:18,True
+562,Product 562,Food,Subcat 15,Brand Beta,185.55,182.34,3.5,1175,376,48,2020-03-26 07:37:29,False
+563,Product 563,Toys,Subcat 45,Brand Gamma,103.69,115.32,4.8,3528,222,38,2023-02-13 17:41:11,True
+564,Product 564,Electronics,Subcat 20,Brand Alpha,987.62,392.21,4.2,1374,903,17,2022-12-01 01:10:54,True
+565,Product 565,Sports,Subcat 38,Brand Gamma,558.63,196.09,3.3,4965,73,17,2022-05-24 16:39:31,True
+566,Product 566,Books,Subcat 17,Brand Beta,351.96,35.3,3.4,1750,133,48,2023-03-29 21:46:37,False
+567,Product 567,Toys,Subcat 28,Brand Delta,960.67,242.41,3.7,1821,670,33,2020-02-06 21:18:28,True
+568,Product 568,Food,Subcat 2,Brand Gamma,396.28,330.47,3.4,4561,754,18,2020-01-28 16:20:55,True
+569,Product 569,Home & Garden,Subcat 30,Brand Gamma,239.67,16.4,3.0,1081,610,36,2022-01-10 19:15:19,True
+570,Product 570,Beauty,Subcat 33,Brand Gamma,805.46,354.03,3.6,4448,305,3,2020-04-14 13:26:46,False
+571,Product 571,Beauty,Subcat 5,Brand Alpha,320.81,116.22,2.7,3036,871,25,2023-12-15 00:08:03,True
+572,Product 572,Home & Garden,Subcat 47,Brand Omega,328.75,115.07,4.6,4751,249,35,2021-03-24 23:57:50,True
+573,Product 573,Beauty,Subcat 33,Brand Alpha,450.53,283.63,4.6,3488,540,45,2020-03-24 08:20:31,True
+574,Product 574,Food,Subcat 11,Brand Delta,696.02,171.96,4.7,3566,276,20,2024-04-01 15:59:05,True
+575,Product 575,Home & Garden,Subcat 40,Brand Alpha,843.34,228.04,3.6,2469,168,36,2023-07-24 01:58:40,True
+576,Product 576,Home & Garden,Subcat 22,Brand Alpha,233.9,258.96,4.1,1174,836,43,2021-03-28 12:35:53,False
+577,Product 577,Home & Garden,Subcat 9,Brand Beta,368.85,460.91,4.5,25,196,31,2020-10-19 21:01:17,True
+578,Product 578,Toys,Subcat 7,Brand Beta,501.2,106.43,3.3,592,599,21,2023-10-26 20:18:51,True
+579,Product 579,Beauty,Subcat 38,Brand Beta,35.34,234.83,4.1,279,334,37,2021-02-09 02:22:30,True
+580,Product 580,Food,Subcat 43,Brand Delta,700.12,394.06,3.6,2666,439,34,2020-01-11 09:48:28,True
+581,Product 581,Home & Garden,Subcat 16,Brand Gamma,570.3,106.56,3.4,3197,795,38,2020-08-07 17:36:09,True
+582,Product 582,Sports,Subcat 35,Brand Delta,142.21,45.78,4.6,4225,161,37,2022-12-27 12:47:15,False
+583,Product 583,Sports,Subcat 22,Brand Delta,139.01,13.79,4.1,380,55,1,2023-02-14 20:01:09,True
+584,Product 584,Sports,Subcat 11,Brand Omega,896.22,56.35,4.1,4776,972,31,2022-04-15 11:09:46,True
+585,Product 585,Beauty,Subcat 9,Brand Omega,686.47,140.92,2.9,2188,182,23,2023-08-01 12:16:15,True
+586,Product 586,Sports,Subcat 11,Brand Beta,394.17,207.58,3.4,90,939,43,2023-12-22 13:26:39,True
+587,Product 587,Home & Garden,Subcat 40,Brand Delta,344.69,298.92,4.6,2709,415,38,2020-06-10 04:53:59,True
+588,Product 588,Toys,Subcat 14,Brand Delta,323.67,104.04,3.0,4398,891,49,2022-12-04 03:47:26,True
+589,Product 589,Electronics,Subcat 8,Brand Beta,658.1,138.5,4.9,4672,213,11,2022-05-06 12:11:43,True
+590,Product 590,Sports,Subcat 5,Brand Gamma,186.95,351.04,4.6,4292,28,39,2022-06-17 22:14:56,True
+591,Product 591,Home & Garden,Subcat 20,Brand Beta,987.55,454.96,3.2,412,2,48,2022-08-25 03:13:07,True
+592,Product 592,Home & Garden,Subcat 12,Brand Gamma,690.17,72.08,2.8,4430,324,20,2023-09-01 05:30:07,True
+593,Product 593,Home & Garden,Subcat 15,Brand Alpha,135.84,238.89,2.9,797,778,37,2021-09-29 07:18:09,True
+594,Product 594,Food,Subcat 6,Brand Delta,146.64,151.23,3.1,2809,765,7,2020-09-10 03:12:28,True
+595,Product 595,Books,Subcat 6,Brand Omega,651.8,266.35,3.1,2349,175,35,2021-04-02 22:51:37,True
+596,Product 596,Toys,Subcat 24,Brand Alpha,389.33,63.97,2.5,2773,616,2,2023-03-31 01:18:07,True
+597,Product 597,Clothing,Subcat 20,Brand Gamma,663.35,139.16,4.3,3624,820,33,2021-09-28 00:17:40,False
+598,Product 598,Food,Subcat 31,Brand Omega,725.28,355.89,4.9,1583,311,40,2023-12-10 03:40:58,False
+599,Product 599,Books,Subcat 38,Brand Alpha,542.53,410.56,3.2,4816,948,24,2023-12-13 15:01:05,True
+600,Product 600,Sports,Subcat 45,Brand Omega,263.98,312.71,2.5,4246,153,39,2022-07-05 00:56:36,False
+601,Product 601,Beauty,Subcat 29,Brand Omega,555.64,472.51,4.8,3003,392,10,2022-03-18 15:59:50,False
+602,Product 602,Beauty,Subcat 41,Brand Delta,427.64,328.19,3.0,1713,363,46,2020-12-11 17:34:58,True
+603,Product 603,Clothing,Subcat 47,Brand Gamma,891.42,374.56,2.5,2931,970,9,2023-11-24 01:39:43,True
+604,Product 604,Food,Subcat 1,Brand Omega,742.8,181.93,3.1,3084,704,43,2022-09-18 01:15:09,True
+605,Product 605,Sports,Subcat 17,Brand Delta,622.78,89.08,2.8,4067,357,33,2020-08-02 10:50:59,True
+606,Product 606,Electronics,Subcat 40,Brand Alpha,49.32,330.65,4.3,1769,55,21,2021-03-21 07:26:58,True
+607,Product 607,Clothing,Subcat 47,Brand Gamma,990.26,459.95,2.5,3430,283,14,2023-10-28 09:24:12,True
+608,Product 608,Clothing,Subcat 41,Brand Delta,570.6,491.04,3.6,4498,662,50,2023-05-29 11:02:03,True
+609,Product 609,Home & Garden,Subcat 44,Brand Omega,266.38,227.77,3.7,2739,926,23,2021-06-26 17:43:19,True
+610,Product 610,Beauty,Subcat 37,Brand Beta,595.6,272.15,4.5,424,961,12,2024-04-15 18:40:59,True
+611,Product 611,Home & Garden,Subcat 50,Brand Alpha,819.71,159.05,3.8,91,188,22,2020-01-05 17:32:24,True
+612,Product 612,Beauty,Subcat 35,Brand Alpha,543.16,337.89,2.8,2074,593,28,2024-01-23 01:20:13,True
+613,Product 613,Clothing,Subcat 43,Brand Omega,779.11,383.78,3.6,2966,15,27,2020-05-08 21:16:33,True
+614,Product 614,Home & Garden,Subcat 33,Brand Beta,418.9,25.39,4.8,18,186,10,2024-04-30 06:19:53,True
+615,Product 615,Toys,Subcat 43,Brand Delta,594.05,424.08,3.1,3490,745,18,2022-08-24 09:32:00,False
+616,Product 616,Sports,Subcat 15,Brand Omega,428.02,259.33,3.2,4484,976,24,2023-11-12 00:07:56,False
+617,Product 617,Books,Subcat 6,Brand Delta,532.51,291.96,4.7,3671,175,3,2024-04-27 06:10:41,True
+618,Product 618,Food,Subcat 46,Brand Gamma,175.82,107.08,4.5,3972,272,4,2021-09-27 14:44:50,False
+619,Product 619,Books,Subcat 12,Brand Delta,602.65,10.1,3.2,92,494,30,2020-08-09 14:31:36,True
+620,Product 620,Home & Garden,Subcat 2,Brand Gamma,979.15,476.34,4.3,4136,546,21,2022-08-23 02:36:34,True
+621,Product 621,Home & Garden,Subcat 25,Brand Alpha,767.16,464.56,2.7,4847,606,22,2022-02-10 22:04:00,True
+622,Product 622,Sports,Subcat 43,Brand Beta,326.84,388.3,3.9,2095,994,28,2020-08-05 13:00:40,True
+623,Product 623,Home & Garden,Subcat 3,Brand Beta,865.21,239.43,4.7,604,442,9,2024-03-25 16:20:43,False
+624,Product 624,Electronics,Subcat 21,Brand Omega,896.76,162.22,4.6,3255,215,44,2022-08-14 15:25:30,False
+625,Product 625,Sports,Subcat 15,Brand Delta,185.03,82.26,3.0,2303,680,41,2021-04-25 17:56:06,True
+626,Product 626,Food,Subcat 38,Brand Delta,62.59,45.06,3.8,4640,292,41,2024-04-22 14:26:16,False
+627,Product 627,Beauty,Subcat 22,Brand Delta,576.74,231.37,3.5,2266,112,16,2022-06-30 00:23:23,True
+628,Product 628,Electronics,Subcat 20,Brand Alpha,481.11,397.16,3.9,1442,29,37,2023-08-14 23:43:11,False
+629,Product 629,Electronics,Subcat 16,Brand Gamma,717.53,364.33,2.7,2149,337,5,2024-04-16 13:12:29,True
+630,Product 630,Home & Garden,Subcat 49,Brand Gamma,300.12,379.19,5.0,3439,218,14,2021-01-11 03:42:43,False
+631,Product 631,Sports,Subcat 46,Brand Gamma,386.4,63.73,3.9,3657,399,14,2024-06-28 20:39:25,False
+632,Product 632,Toys,Subcat 11,Brand Delta,271.2,432.06,2.8,1013,979,47,2022-02-22 08:26:53,True
+633,Product 633,Food,Subcat 33,Brand Alpha,299.21,402.97,4.1,3107,872,16,2022-07-14 03:54:07,True
+634,Product 634,Food,Subcat 18,Brand Omega,19.18,51.57,2.5,2475,46,39,2022-10-27 07:30:17,True
+635,Product 635,Books,Subcat 23,Brand Delta,515.64,181.48,2.5,4230,795,43,2023-09-24 19:47:13,True
+636,Product 636,Clothing,Subcat 42,Brand Omega,478.41,190.74,2.9,3356,916,4,2023-11-14 13:46:46,False
+637,Product 637,Beauty,Subcat 5,Brand Gamma,362.31,368.88,3.2,3791,40,37,2022-10-03 21:48:48,True
+638,Product 638,Books,Subcat 9,Brand Alpha,544.78,430.94,3.2,4411,252,14,2023-10-23 15:38:12,True
+639,Product 639,Books,Subcat 39,Brand Beta,397.83,190.98,3.6,4463,812,41,2023-07-22 16:00:40,True
+640,Product 640,Beauty,Subcat 43,Brand Omega,438.23,69.77,3.8,3362,352,23,2020-01-23 10:11:07,True
+641,Product 641,Beauty,Subcat 49,Brand Alpha,11.95,45.87,3.6,238,623,9,2024-01-10 16:47:28,True
+642,Product 642,Beauty,Subcat 37,Brand Gamma,75.63,321.23,3.4,696,200,24,2023-08-15 20:12:35,True
+643,Product 643,Beauty,Subcat 14,Brand Alpha,159.19,251.5,4.2,2076,447,11,2023-03-17 18:30:23,True
+644,Product 644,Beauty,Subcat 35,Brand Omega,192.17,451.51,3.1,4300,215,28,2024-01-13 23:19:37,True
+645,Product 645,Home & Garden,Subcat 30,Brand Alpha,457.66,477.0,4.1,1523,652,19,2020-07-31 05:21:35,True
+646,Product 646,Food,Subcat 45,Brand Omega,876.15,449.54,4.9,2279,221,19,2023-07-16 19:10:41,False
+647,Product 647,Sports,Subcat 34,Brand Delta,411.96,42.44,3.7,4687,170,12,2021-09-01 17:26:37,True
+648,Product 648,Food,Subcat 33,Brand Beta,630.91,145.71,3.8,1721,224,47,2022-11-28 09:42:09,True
+649,Product 649,Home & Garden,Subcat 18,Brand Omega,35.53,123.21,4.3,1869,118,34,2023-05-11 19:20:06,True
+650,Product 650,Toys,Subcat 13,Brand Beta,856.29,38.99,3.8,335,109,12,2021-11-10 07:23:57,True
+651,Product 651,Sports,Subcat 5,Brand Gamma,121.99,459.54,2.9,3619,884,3,2023-01-25 19:19:37,True
+652,Product 652,Home & Garden,Subcat 1,Brand Gamma,291.44,447.92,4.0,2099,569,30,2024-01-23 17:29:20,False
+653,Product 653,Sports,Subcat 29,Brand Delta,818.56,198.43,3.8,3927,471,47,2024-04-01 03:51:49,True
+654,Product 654,Sports,Subcat 19,Brand Alpha,272.22,479.56,4.9,1394,275,46,2021-06-01 22:19:45,True
+655,Product 655,Beauty,Subcat 37,Brand Gamma,265.41,283.86,2.7,3866,113,35,2024-05-01 06:23:34,True
+656,Product 656,Sports,Subcat 6,Brand Beta,606.95,219.85,3.8,4263,190,15,2023-03-02 07:12:11,True
+657,Product 657,Sports,Subcat 17,Brand Delta,904.2,277.08,4.0,2979,512,43,2021-10-04 17:57:12,True
+658,Product 658,Food,Subcat 34,Brand Alpha,221.5,213.92,4.0,3003,22,22,2024-04-22 02:34:27,True
+659,Product 659,Books,Subcat 29,Brand Omega,624.6,149.48,2.6,3868,544,9,2020-03-21 02:01:08,True
+660,Product 660,Books,Subcat 27,Brand Beta,604.18,94.65,3.3,350,696,28,2020-02-01 04:48:31,True
+661,Product 661,Food,Subcat 18,Brand Alpha,662.92,233.01,3.2,2562,208,29,2023-06-16 07:51:52,True
+662,Product 662,Sports,Subcat 12,Brand Omega,947.29,267.73,4.2,652,693,39,2021-01-03 17:12:18,True
+663,Product 663,Food,Subcat 29,Brand Alpha,174.21,411.7,4.3,2047,449,39,2021-04-05 12:46:29,True
+664,Product 664,Books,Subcat 14,Brand Beta,657.8,239.32,3.0,2479,606,39,2023-12-28 18:03:16,True
+665,Product 665,Clothing,Subcat 1,Brand Alpha,190.55,415.56,4.6,974,634,17,2023-07-04 09:21:21,True
+666,Product 666,Sports,Subcat 1,Brand Beta,321.15,477.55,3.7,827,670,4,2022-04-07 19:54:49,False
+667,Product 667,Sports,Subcat 38,Brand Gamma,396.05,362.14,3.2,4097,437,4,2022-04-24 14:24:52,True
+668,Product 668,Clothing,Subcat 11,Brand Omega,837.03,64.26,3.2,965,245,7,2023-06-11 04:04:34,True
+669,Product 669,Clothing,Subcat 4,Brand Gamma,63.16,233.33,3.2,1902,911,2,2023-02-07 03:01:49,False
+670,Product 670,Toys,Subcat 49,Brand Beta,736.31,429.07,4.0,3852,164,37,2021-11-14 14:09:35,True
+671,Product 671,Books,Subcat 7,Brand Gamma,913.46,248.36,3.8,2594,868,10,2020-07-14 22:36:58,True
+672,Product 672,Sports,Subcat 35,Brand Beta,88.44,406.31,4.8,4914,247,18,2024-05-08 21:49:09,False
+673,Product 673,Clothing,Subcat 36,Brand Beta,792.81,389.07,3.2,2155,390,28,2023-01-31 10:12:45,True
+674,Product 674,Home & Garden,Subcat 32,Brand Gamma,116.56,84.12,3.3,4720,244,46,2024-02-15 18:25:04,True
+675,Product 675,Toys,Subcat 4,Brand Alpha,963.22,168.1,2.5,2103,995,35,2023-10-23 13:45:41,True
+676,Product 676,Beauty,Subcat 50,Brand Beta,817.2,383.14,3.2,4135,768,35,2022-03-31 21:31:46,False
+677,Product 677,Books,Subcat 27,Brand Delta,698.02,83.79,3.1,504,989,30,2022-09-17 08:45:45,True
+678,Product 678,Toys,Subcat 41,Brand Delta,554.55,214.28,3.5,698,145,21,2023-07-23 01:39:50,True
+679,Product 679,Toys,Subcat 39,Brand Delta,921.6,72.99,3.7,11,425,25,2020-04-20 12:30:06,True
+680,Product 680,Food,Subcat 48,Brand Beta,127.87,121.67,4.2,1807,806,13,2024-01-21 01:46:06,True
+681,Product 681,Books,Subcat 41,Brand Alpha,130.56,146.38,3.0,4020,793,7,2022-12-09 13:19:59,True
+682,Product 682,Food,Subcat 35,Brand Delta,824.25,267.48,3.9,234,330,6,2021-12-17 21:19:57,False
+683,Product 683,Electronics,Subcat 13,Brand Omega,487.49,456.39,4.3,3699,192,20,2022-06-14 10:36:44,False
+684,Product 684,Books,Subcat 10,Brand Gamma,846.6,195.85,3.1,1320,636,45,2021-10-31 19:21:06,False
+685,Product 685,Food,Subcat 49,Brand Delta,396.75,425.73,3.4,1596,124,5,2024-03-25 02:54:51,True
+686,Product 686,Clothing,Subcat 37,Brand Delta,457.33,349.11,3.0,3617,568,38,2022-01-11 06:16:03,True
+687,Product 687,Food,Subcat 10,Brand Alpha,338.75,391.32,2.8,2322,485,44,2021-01-08 06:13:23,True
+688,Product 688,Clothing,Subcat 18,Brand Omega,951.22,382.29,4.4,4698,196,40,2023-02-01 17:51:56,True
+689,Product 689,Books,Subcat 4,Brand Alpha,470.29,154.55,3.1,3818,213,25,2020-01-01 17:06:42,True
+690,Product 690,Clothing,Subcat 6,Brand Beta,757.54,121.94,3.4,3255,460,18,2023-06-02 05:19:54,True
+691,Product 691,Sports,Subcat 8,Brand Omega,698.94,488.9,3.1,2471,528,24,2021-01-23 08:29:51,True
+692,Product 692,Sports,Subcat 25,Brand Omega,242.73,370.22,2.6,4544,497,15,2022-08-24 09:28:18,False
+693,Product 693,Sports,Subcat 12,Brand Gamma,914.83,186.06,4.3,2567,390,8,2020-06-24 18:17:47,True
+694,Product 694,Sports,Subcat 33,Brand Gamma,549.23,279.42,4.1,925,869,13,2022-07-26 16:20:28,True
+695,Product 695,Books,Subcat 2,Brand Alpha,857.24,389.06,3.7,664,710,39,2020-09-17 04:41:14,True
+696,Product 696,Toys,Subcat 6,Brand Alpha,833.86,32.61,4.2,3639,267,48,2022-06-28 12:41:14,True
+697,Product 697,Home & Garden,Subcat 50,Brand Alpha,68.07,54.02,4.6,2915,293,25,2020-12-10 03:27:28,True
+698,Product 698,Books,Subcat 27,Brand Alpha,623.57,17.41,4.0,3392,214,23,2020-09-22 17:05:43,True
+699,Product 699,Books,Subcat 35,Brand Beta,791.08,86.21,4.8,3358,687,5,2021-10-14 14:53:00,True
+700,Product 700,Electronics,Subcat 3,Brand Alpha,907.42,64.08,3.0,315,438,22,2021-08-14 16:22:27,True
+701,Product 701,Clothing,Subcat 30,Brand Alpha,511.22,234.21,4.7,1680,821,47,2022-11-15 05:37:03,True
+702,Product 702,Sports,Subcat 16,Brand Gamma,753.2,147.16,3.9,3100,583,22,2021-03-31 09:51:20,True
+703,Product 703,Books,Subcat 11,Brand Alpha,969.92,27.57,4.6,3566,14,25,2020-07-21 07:51:01,True
+704,Product 704,Beauty,Subcat 34,Brand Beta,829.55,227.47,4.4,1669,29,47,2022-05-28 06:28:02,True
+705,Product 705,Clothing,Subcat 7,Brand Delta,855.87,291.4,2.6,3415,566,1,2023-08-18 14:05:26,True
+706,Product 706,Electronics,Subcat 37,Brand Alpha,413.2,188.26,4.6,1541,72,4,2023-09-20 13:52:22,True
+707,Product 707,Sports,Subcat 30,Brand Gamma,100.76,133.87,3.3,642,620,32,2023-03-30 23:18:06,False
+708,Product 708,Beauty,Subcat 24,Brand Gamma,966.36,198.28,3.6,4254,148,26,2022-09-21 18:23:30,True
+709,Product 709,Clothing,Subcat 41,Brand Gamma,698.85,262.35,2.5,1611,235,36,2023-08-03 06:30:24,True
+710,Product 710,Clothing,Subcat 42,Brand Beta,179.44,220.83,4.4,4231,315,15,2020-01-18 07:37:03,True
+711,Product 711,Sports,Subcat 42,Brand Delta,974.08,51.17,3.7,2282,973,35,2020-05-04 06:49:32,True
+712,Product 712,Food,Subcat 47,Brand Delta,718.62,231.13,4.8,1625,647,38,2024-02-24 03:43:44,False
+713,Product 713,Sports,Subcat 3,Brand Alpha,99.45,361.56,3.2,4858,174,27,2022-11-07 15:30:42,True
+714,Product 714,Home & Garden,Subcat 30,Brand Gamma,179.1,410.9,3.7,281,759,14,2024-04-01 22:36:04,True
+715,Product 715,Electronics,Subcat 32,Brand Alpha,866.75,222.57,3.5,398,887,34,2021-02-02 03:52:48,True
+716,Product 716,Home & Garden,Subcat 10,Brand Alpha,954.28,496.93,4.5,2508,931,25,2023-06-27 22:58:35,True
+717,Product 717,Home & Garden,Subcat 5,Brand Gamma,371.17,422.21,3.8,4693,840,27,2024-06-05 16:23:05,True
+718,Product 718,Electronics,Subcat 33,Brand Gamma,419.12,111.62,3.6,2169,537,21,2023-03-09 17:58:06,True
+719,Product 719,Clothing,Subcat 36,Brand Beta,401.49,231.1,4.9,4413,595,48,2020-06-16 06:39:12,True
+720,Product 720,Food,Subcat 40,Brand Omega,836.99,151.25,3.4,2605,741,35,2023-02-19 16:31:51,True
+721,Product 721,Sports,Subcat 2,Brand Omega,458.71,277.37,3.7,1205,122,6,2021-06-06 03:12:40,False
+722,Product 722,Home & Garden,Subcat 28,Brand Delta,381.49,115.94,3.9,2966,837,35,2020-10-03 08:17:09,True
+723,Product 723,Home & Garden,Subcat 27,Brand Delta,625.64,22.44,2.6,4107,673,26,2023-01-12 11:02:03,True
+724,Product 724,Toys,Subcat 23,Brand Gamma,495.62,452.67,3.8,2600,59,15,2022-09-11 17:32:55,True
+725,Product 725,Electronics,Subcat 42,Brand Delta,538.08,262.28,3.3,4523,150,5,2024-03-21 09:56:56,False
+726,Product 726,Toys,Subcat 4,Brand Omega,412.93,457.91,4.1,3769,764,26,2020-09-19 12:32:26,True
+727,Product 727,Toys,Subcat 43,Brand Omega,465.9,63.49,4.1,522,486,33,2020-12-08 09:23:20,True
+728,Product 728,Toys,Subcat 22,Brand Alpha,45.61,79.98,4.3,4754,736,25,2022-04-30 00:35:00,True
+729,Product 729,Toys,Subcat 28,Brand Omega,926.51,117.11,3.5,4168,636,17,2024-03-02 03:56:43,False
+730,Product 730,Sports,Subcat 24,Brand Alpha,40.26,231.27,2.8,3209,596,44,2022-01-19 07:57:29,False
+731,Product 731,Electronics,Subcat 24,Brand Gamma,775.07,440.6,3.6,4243,680,20,2020-08-06 18:37:25,True
+732,Product 732,Food,Subcat 15,Brand Omega,305.28,326.95,3.9,4426,345,42,2020-08-27 02:51:23,False
+733,Product 733,Electronics,Subcat 18,Brand Gamma,121.12,32.23,2.6,3816,68,2,2021-12-13 07:54:37,False
+734,Product 734,Toys,Subcat 2,Brand Beta,613.59,206.56,3.9,1646,761,8,2022-04-20 07:28:12,False
+735,Product 735,Beauty,Subcat 4,Brand Delta,709.87,363.01,3.5,636,182,19,2022-07-17 15:40:32,True
+736,Product 736,Toys,Subcat 10,Brand Alpha,633.89,164.58,3.7,2683,584,29,2024-05-22 18:12:21,True
+737,Product 737,Sports,Subcat 28,Brand Gamma,580.31,248.82,3.3,3195,379,48,2020-12-04 09:27:24,True
+738,Product 738,Food,Subcat 44,Brand Alpha,540.81,357.16,3.7,830,556,19,2021-02-15 20:28:50,True
+739,Product 739,Books,Subcat 32,Brand Omega,545.64,482.67,4.7,4749,60,9,2020-08-12 21:42:50,True
+740,Product 740,Toys,Subcat 6,Brand Gamma,866.76,169.94,4.5,3784,416,8,2024-02-11 07:55:38,False
+741,Product 741,Clothing,Subcat 27,Brand Gamma,99.24,373.47,4.0,4149,472,49,2024-02-13 14:46:52,True
+742,Product 742,Home & Garden,Subcat 5,Brand Delta,165.79,374.96,4.1,2981,691,15,2024-03-16 01:43:08,True
+743,Product 743,Books,Subcat 30,Brand Gamma,814.51,273.64,4.7,4178,366,34,2021-10-03 18:09:01,True
+744,Product 744,Clothing,Subcat 9,Brand Alpha,310.0,407.62,3.7,2665,336,4,2020-09-05 12:34:25,True
+745,Product 745,Clothing,Subcat 30,Brand Beta,773.83,270.38,3.8,372,255,27,2023-05-28 08:05:50,True
+746,Product 746,Electronics,Subcat 29,Brand Delta,359.16,314.37,4.7,1533,359,38,2022-07-23 05:37:27,True
+747,Product 747,Home & Garden,Subcat 21,Brand Beta,926.15,419.42,4.4,849,622,47,2021-03-22 04:37:01,False
+748,Product 748,Beauty,Subcat 15,Brand Omega,288.51,240.75,3.6,4387,18,13,2023-09-06 18:34:56,True
+749,Product 749,Sports,Subcat 44,Brand Alpha,432.62,241.59,3.3,2767,970,32,2023-10-12 21:45:18,True
+750,Product 750,Sports,Subcat 40,Brand Alpha,167.24,297.56,3.8,772,775,35,2020-11-22 23:57:24,True
+751,Product 751,Books,Subcat 37,Brand Beta,670.01,403.08,2.8,4606,709,48,2021-09-08 19:46:33,False
+752,Product 752,Electronics,Subcat 22,Brand Beta,408.84,67.96,4.2,1087,645,46,2023-11-24 00:57:08,True
+753,Product 753,Sports,Subcat 17,Brand Beta,941.78,386.75,3.7,1003,711,36,2020-11-17 08:51:12,False
+754,Product 754,Home & Garden,Subcat 14,Brand Alpha,25.58,150.91,4.0,2025,440,10,2022-01-22 09:16:49,True
+755,Product 755,Food,Subcat 44,Brand Gamma,393.76,40.16,4.6,341,87,23,2020-02-02 10:27:22,False
+756,Product 756,Books,Subcat 6,Brand Gamma,33.38,397.13,3.4,1924,571,23,2022-07-04 06:03:09,False
+757,Product 757,Sports,Subcat 45,Brand Omega,335.74,76.85,3.7,443,886,4,2020-06-26 10:34:09,True
+758,Product 758,Home & Garden,Subcat 41,Brand Omega,386.43,110.56,3.9,4358,402,44,2023-02-19 09:56:42,True
+759,Product 759,Toys,Subcat 41,Brand Delta,265.55,354.55,3.2,2175,124,5,2023-06-21 06:32:10,True
+760,Product 760,Beauty,Subcat 42,Brand Beta,262.97,284.44,3.2,2821,179,4,2022-03-21 16:20:22,False
+761,Product 761,Toys,Subcat 28,Brand Delta,267.45,460.65,3.8,2672,936,30,2024-04-28 23:40:22,True
+762,Product 762,Sports,Subcat 7,Brand Delta,273.58,477.4,3.1,267,346,41,2020-02-23 10:03:45,False
+763,Product 763,Home & Garden,Subcat 5,Brand Omega,289.45,160.41,4.7,1505,467,33,2022-02-05 15:10:21,True
+764,Product 764,Electronics,Subcat 35,Brand Alpha,852.77,165.48,5.0,3860,855,48,2024-05-04 14:02:23,True
+765,Product 765,Clothing,Subcat 27,Brand Beta,48.65,108.82,3.0,3769,677,40,2023-04-20 17:12:34,True
+766,Product 766,Sports,Subcat 38,Brand Omega,989.01,261.22,3.9,3293,382,13,2021-03-29 03:33:18,True
+767,Product 767,Electronics,Subcat 34,Brand Gamma,288.7,192.1,2.9,1282,324,18,2022-08-22 17:37:05,True
+768,Product 768,Toys,Subcat 8,Brand Gamma,37.66,12.25,3.0,1976,655,32,2021-10-06 11:05:00,False
+769,Product 769,Books,Subcat 18,Brand Gamma,183.4,200.5,4.4,1076,550,33,2021-08-23 18:57:38,False
+770,Product 770,Sports,Subcat 50,Brand Omega,942.44,35.54,3.0,908,864,7,2023-09-07 01:56:53,True
+771,Product 771,Sports,Subcat 46,Brand Gamma,997.54,400.53,4.4,4580,201,14,2022-03-06 14:15:00,True
+772,Product 772,Home & Garden,Subcat 12,Brand Omega,254.28,464.8,3.5,3514,562,40,2020-05-28 21:55:29,True
+773,Product 773,Sports,Subcat 42,Brand Omega,233.18,151.43,3.7,1341,900,48,2021-11-28 11:24:23,True
+774,Product 774,Toys,Subcat 8,Brand Delta,837.72,327.1,3.1,2468,115,14,2020-02-02 10:57:57,False
+775,Product 775,Clothing,Subcat 33,Brand Gamma,915.06,48.82,3.9,716,82,10,2023-10-03 04:56:12,True
+776,Product 776,Clothing,Subcat 24,Brand Beta,653.85,184.94,3.3,3161,445,41,2021-02-06 16:04:45,True
+777,Product 777,Toys,Subcat 37,Brand Delta,936.45,290.08,2.9,2827,114,39,2020-09-14 19:54:41,True
+778,Product 778,Toys,Subcat 12,Brand Gamma,950.5,56.57,2.8,344,808,37,2020-07-05 19:59:15,False
+779,Product 779,Beauty,Subcat 37,Brand Delta,762.08,191.68,5.0,433,84,46,2021-07-04 16:24:11,True
+780,Product 780,Clothing,Subcat 16,Brand Alpha,355.21,477.84,3.4,4654,194,18,2021-10-21 22:33:51,True
+781,Product 781,Clothing,Subcat 4,Brand Alpha,157.96,87.21,4.5,4623,58,19,2023-12-01 09:47:56,True
+782,Product 782,Books,Subcat 2,Brand Gamma,522.49,312.01,3.4,2413,756,40,2022-02-28 13:44:45,True
+783,Product 783,Clothing,Subcat 19,Brand Delta,296.7,417.51,4.1,1423,859,42,2020-05-17 00:06:03,True
+784,Product 784,Toys,Subcat 44,Brand Beta,127.31,386.73,4.6,983,232,43,2023-10-04 12:18:18,False
+785,Product 785,Beauty,Subcat 18,Brand Omega,400.05,386.83,4.2,2281,146,37,2023-08-01 20:06:30,True
+786,Product 786,Beauty,Subcat 39,Brand Gamma,484.96,34.27,2.7,2646,847,47,2023-01-26 23:01:12,True
+787,Product 787,Toys,Subcat 10,Brand Gamma,665.36,486.93,3.0,4159,573,3,2020-06-14 12:20:28,True
+788,Product 788,Books,Subcat 11,Brand Beta,228.92,364.94,4.7,4573,692,7,2024-05-09 08:37:14,True
+789,Product 789,Home & Garden,Subcat 38,Brand Beta,869.8,477.4,3.7,2992,961,7,2022-09-12 16:19:58,True
+790,Product 790,Sports,Subcat 18,Brand Omega,193.58,489.73,4.0,3476,775,38,2021-12-29 15:34:17,True
+791,Product 791,Toys,Subcat 27,Brand Alpha,997.25,181.72,2.6,948,813,6,2021-09-03 06:09:07,True
+792,Product 792,Books,Subcat 36,Brand Omega,561.3,273.97,3.7,3773,357,10,2020-11-28 02:41:23,True
+793,Product 793,Food,Subcat 40,Brand Alpha,155.36,366.09,3.6,4048,651,44,2021-07-21 20:59:37,True
+794,Product 794,Home & Garden,Subcat 30,Brand Alpha,836.04,425.3,4.2,693,87,36,2020-09-28 13:32:26,True
+795,Product 795,Toys,Subcat 26,Brand Delta,261.18,485.62,3.2,4334,64,37,2022-11-09 20:34:11,False
+796,Product 796,Electronics,Subcat 41,Brand Alpha,196.42,487.36,4.4,4235,977,48,2023-11-13 09:32:32,True
+797,Product 797,Electronics,Subcat 7,Brand Omega,143.43,167.24,4.2,2597,534,27,2020-12-03 06:15:48,True
+798,Product 798,Electronics,Subcat 27,Brand Delta,555.38,341.84,3.8,3405,294,45,2021-05-06 12:20:32,True
+799,Product 799,Electronics,Subcat 27,Brand Beta,880.52,77.73,3.4,2138,59,1,2023-12-18 10:22:36,True
+800,Product 800,Beauty,Subcat 50,Brand Omega,898.13,406.21,3.3,3217,922,1,2021-04-07 06:46:55,False
+801,Product 801,Food,Subcat 8,Brand Beta,787.75,83.95,3.8,1619,952,48,2021-05-22 07:02:26,True
+802,Product 802,Electronics,Subcat 8,Brand Omega,585.62,445.89,3.9,674,555,21,2021-04-04 17:30:23,True
+803,Product 803,Sports,Subcat 35,Brand Gamma,534.57,489.65,3.6,4435,747,37,2020-03-03 14:10:59,True
+804,Product 804,Home & Garden,Subcat 24,Brand Delta,380.02,47.74,3.3,3269,69,28,2021-11-26 10:09:34,True
+805,Product 805,Home & Garden,Subcat 30,Brand Alpha,53.62,258.62,4.7,3545,923,49,2021-06-28 08:09:02,False
+806,Product 806,Toys,Subcat 3,Brand Beta,838.21,136.04,3.3,454,918,39,2022-08-31 18:03:44,True
+807,Product 807,Electronics,Subcat 48,Brand Delta,999.47,237.67,4.2,1381,883,36,2022-07-13 06:33:58,True
+808,Product 808,Electronics,Subcat 4,Brand Alpha,921.63,150.42,4.8,843,545,2,2023-05-19 13:19:47,True
+809,Product 809,Beauty,Subcat 6,Brand Gamma,933.7,37.5,4.1,1296,536,2,2020-05-27 10:21:56,True
+810,Product 810,Sports,Subcat 2,Brand Alpha,339.88,200.09,3.4,1940,906,4,2021-10-15 07:57:03,False
+811,Product 811,Clothing,Subcat 37,Brand Alpha,108.3,106.26,3.2,4165,559,2,2020-08-31 03:43:06,False
+812,Product 812,Sports,Subcat 11,Brand Alpha,872.86,276.9,4.6,3886,832,1,2021-12-03 05:54:43,True
+813,Product 813,Beauty,Subcat 4,Brand Beta,766.16,341.88,3.7,2980,869,49,2022-01-21 23:19:00,True
+814,Product 814,Food,Subcat 31,Brand Delta,396.46,205.63,4.0,1806,137,40,2022-06-24 20:51:06,True
+815,Product 815,Sports,Subcat 15,Brand Gamma,835.23,105.8,4.0,1930,712,18,2020-07-09 18:54:21,True
+816,Product 816,Clothing,Subcat 29,Brand Omega,147.34,99.89,3.8,1032,409,41,2022-10-27 14:55:39,False
+817,Product 817,Electronics,Subcat 36,Brand Beta,654.56,6.18,4.8,268,905,34,2020-03-12 04:43:47,False
+818,Product 818,Books,Subcat 45,Brand Alpha,953.84,352.68,4.8,3077,273,27,2022-01-21 23:27:50,True
+819,Product 819,Sports,Subcat 28,Brand Beta,911.3,130.3,2.6,384,187,36,2022-01-27 12:28:21,True
+820,Product 820,Sports,Subcat 26,Brand Alpha,763.23,485.52,3.8,4996,328,39,2021-11-29 10:04:55,True
+821,Product 821,Clothing,Subcat 21,Brand Omega,273.91,374.79,3.9,1601,44,26,2023-10-18 20:12:04,True
+822,Product 822,Home & Garden,Subcat 23,Brand Delta,111.53,151.21,4.8,981,665,11,2020-06-18 18:02:54,True
+823,Product 823,Electronics,Subcat 43,Brand Omega,331.48,83.68,2.7,2143,873,40,2023-07-28 08:08:05,False
+824,Product 824,Beauty,Subcat 31,Brand Omega,621.17,314.05,4.5,124,904,3,2024-01-11 02:18:02,True
+825,Product 825,Beauty,Subcat 8,Brand Delta,323.33,432.96,4.1,2600,35,49,2023-12-12 18:59:51,True
+826,Product 826,Home & Garden,Subcat 39,Brand Alpha,418.97,294.24,4.3,2993,654,28,2022-11-07 23:17:08,True
+827,Product 827,Home & Garden,Subcat 22,Brand Alpha,409.56,10.43,3.2,2416,407,36,2023-11-09 15:54:02,True
+828,Product 828,Sports,Subcat 22,Brand Delta,342.46,394.22,4.4,2324,935,16,2021-06-07 06:50:17,True
+829,Product 829,Toys,Subcat 31,Brand Delta,924.21,482.29,3.2,3280,762,35,2023-10-03 12:26:15,True
+830,Product 830,Clothing,Subcat 11,Brand Gamma,326.74,28.5,4.2,4020,641,22,2024-02-29 05:28:25,False
+831,Product 831,Toys,Subcat 37,Brand Delta,993.58,405.52,4.5,192,387,16,2023-03-06 09:03:57,True
+832,Product 832,Electronics,Subcat 3,Brand Alpha,217.23,360.9,4.5,2207,741,33,2020-09-19 19:58:26,True
+833,Product 833,Clothing,Subcat 13,Brand Gamma,873.89,201.76,3.9,487,350,13,2024-06-25 00:43:15,False
+834,Product 834,Electronics,Subcat 17,Brand Gamma,735.0,318.87,3.5,3679,531,49,2020-06-03 14:28:26,False
+835,Product 835,Food,Subcat 5,Brand Gamma,672.11,83.61,3.1,3027,678,28,2023-02-17 01:28:52,False
+836,Product 836,Home & Garden,Subcat 42,Brand Delta,450.88,361.45,2.6,4342,812,44,2022-01-10 07:37:08,True
+837,Product 837,Sports,Subcat 15,Brand Beta,818.41,292.71,2.6,4101,153,16,2023-02-01 20:08:17,False
+838,Product 838,Home & Garden,Subcat 35,Brand Beta,497.29,47.86,3.5,552,443,2,2023-09-28 05:19:23,True
+839,Product 839,Clothing,Subcat 27,Brand Omega,144.17,434.78,2.7,2080,196,26,2023-03-28 19:47:10,True
+840,Product 840,Home & Garden,Subcat 21,Brand Gamma,287.68,68.54,2.8,1303,67,42,2023-04-10 17:42:14,True
+841,Product 841,Clothing,Subcat 5,Brand Delta,190.6,221.96,3.0,3678,853,28,2023-02-27 19:10:49,True
+842,Product 842,Electronics,Subcat 30,Brand Delta,573.91,69.93,3.7,3979,69,3,2022-08-10 07:42:30,True
+843,Product 843,Clothing,Subcat 25,Brand Gamma,658.84,324.83,4.0,3050,740,44,2023-07-27 19:42:03,True
+844,Product 844,Books,Subcat 32,Brand Delta,342.57,370.24,4.2,4850,117,21,2024-03-25 06:25:17,False
+845,Product 845,Clothing,Subcat 44,Brand Omega,49.11,473.88,3.7,945,798,32,2022-09-08 13:35:36,True
+846,Product 846,Electronics,Subcat 43,Brand Alpha,662.14,130.04,4.2,2685,382,6,2023-01-29 22:08:31,True
+847,Product 847,Toys,Subcat 42,Brand Gamma,71.33,186.32,4.7,3,708,5,2023-03-16 17:51:28,True
+848,Product 848,Electronics,Subcat 45,Brand Gamma,966.01,196.43,3.4,4149,390,24,2023-12-11 04:58:45,False
+849,Product 849,Food,Subcat 42,Brand Delta,888.39,53.02,4.2,3521,324,1,2021-04-11 08:27:10,False
+850,Product 850,Beauty,Subcat 42,Brand Omega,832.56,404.91,4.1,4004,259,23,2024-04-07 04:26:41,True
+851,Product 851,Food,Subcat 15,Brand Gamma,373.86,45.94,4.1,44,730,16,2021-10-29 03:42:17,True
+852,Product 852,Electronics,Subcat 42,Brand Omega,747.53,172.58,4.0,3725,200,8,2023-07-25 01:45:19,True
+853,Product 853,Beauty,Subcat 31,Brand Alpha,55.38,99.24,4.3,2899,548,45,2020-05-15 12:04:20,True
+854,Product 854,Home & Garden,Subcat 10,Brand Omega,98.73,333.87,4.5,2218,117,25,2022-03-17 16:15:43,True
+855,Product 855,Electronics,Subcat 32,Brand Gamma,499.59,453.26,3.5,449,513,46,2024-05-12 18:32:08,False
+856,Product 856,Food,Subcat 11,Brand Alpha,590.89,374.51,4.1,366,688,11,2022-03-03 03:27:47,True
+857,Product 857,Food,Subcat 23,Brand Omega,769.27,388.39,3.1,2950,978,12,2023-07-28 12:29:59,False
+858,Product 858,Toys,Subcat 38,Brand Omega,304.73,43.86,4.4,310,230,45,2022-08-09 02:39:50,True
+859,Product 859,Toys,Subcat 46,Brand Alpha,547.17,370.79,4.7,4772,784,8,2022-08-14 07:34:51,True
+860,Product 860,Sports,Subcat 2,Brand Omega,71.91,35.95,4.4,3856,16,10,2020-08-15 23:47:52,True
+861,Product 861,Clothing,Subcat 26,Brand Gamma,476.15,244.68,3.7,1502,495,35,2024-02-27 13:49:52,True
+862,Product 862,Electronics,Subcat 13,Brand Omega,674.54,347.51,2.8,250,935,38,2020-09-08 09:28:02,True
+863,Product 863,Electronics,Subcat 23,Brand Omega,989.74,131.09,4.7,3142,306,21,2022-10-11 17:02:11,True
+864,Product 864,Beauty,Subcat 40,Brand Alpha,770.27,342.87,4.5,254,369,18,2021-04-29 21:53:34,True
+865,Product 865,Books,Subcat 45,Brand Gamma,995.52,440.86,4.2,4224,471,18,2022-04-23 16:28:06,False
+866,Product 866,Sports,Subcat 15,Brand Delta,502.93,439.59,4.6,513,460,26,2020-01-13 21:43:39,False
+867,Product 867,Clothing,Subcat 8,Brand Alpha,438.61,100.09,3.8,350,27,20,2020-03-06 11:03:33,False
+868,Product 868,Beauty,Subcat 11,Brand Beta,835.85,140.89,5.0,3194,889,25,2021-03-08 21:49:11,False
+869,Product 869,Home & Garden,Subcat 50,Brand Beta,467.75,334.69,4.6,3744,557,31,2023-04-20 19:47:44,True
+870,Product 870,Home & Garden,Subcat 8,Brand Delta,758.57,421.45,2.9,3980,881,18,2023-05-02 04:57:22,True
+871,Product 871,Sports,Subcat 45,Brand Delta,994.55,230.33,3.5,2880,364,16,2020-03-30 20:00:45,True
+872,Product 872,Toys,Subcat 24,Brand Beta,727.34,461.49,2.9,3378,638,45,2024-03-29 11:11:24,True
+873,Product 873,Books,Subcat 5,Brand Gamma,24.15,289.43,3.1,3232,617,43,2022-11-11 13:28:56,True
+874,Product 874,Sports,Subcat 43,Brand Alpha,188.47,134.66,3.8,2562,461,18,2020-07-05 18:25:36,True
+875,Product 875,Home & Garden,Subcat 3,Brand Alpha,283.5,14.88,3.4,1595,214,48,2020-02-21 14:37:38,True
+876,Product 876,Food,Subcat 2,Brand Beta,823.9,404.64,4.8,1707,598,14,2023-09-20 13:31:29,True
+877,Product 877,Clothing,Subcat 39,Brand Alpha,932.8,50.94,2.5,2425,969,7,2021-06-24 20:29:14,True
+878,Product 878,Beauty,Subcat 39,Brand Gamma,653.19,43.83,2.5,103,869,38,2023-02-13 15:57:04,True
+879,Product 879,Food,Subcat 39,Brand Beta,97.15,389.68,4.8,942,560,49,2020-07-17 07:36:20,True
+880,Product 880,Home & Garden,Subcat 7,Brand Alpha,504.52,20.67,3.1,4650,400,29,2020-06-25 14:26:02,False
+881,Product 881,Books,Subcat 12,Brand Omega,860.44,422.17,2.5,4004,538,23,2021-10-04 08:06:30,True
+882,Product 882,Electronics,Subcat 40,Brand Delta,368.55,301.37,3.6,4044,701,47,2022-09-27 13:38:38,False
+883,Product 883,Food,Subcat 38,Brand Alpha,74.61,320.09,3.0,3869,266,42,2022-11-17 12:35:26,True
+884,Product 884,Toys,Subcat 34,Brand Beta,781.77,469.34,2.6,1917,978,49,2022-04-02 01:58:40,False
+885,Product 885,Home & Garden,Subcat 12,Brand Beta,660.54,434.01,3.8,2267,635,34,2020-02-10 05:31:26,False
+886,Product 886,Sports,Subcat 47,Brand Alpha,472.29,42.62,2.9,2185,492,17,2021-11-30 20:26:23,True
+887,Product 887,Sports,Subcat 18,Brand Beta,851.3,427.23,4.6,4763,171,45,2022-04-02 08:22:34,True
+888,Product 888,Home & Garden,Subcat 34,Brand Gamma,851.21,335.24,3.3,2309,875,18,2021-12-27 15:28:08,False
+889,Product 889,Food,Subcat 28,Brand Delta,703.94,161.8,3.1,4680,730,19,2021-08-19 18:39:02,True
+890,Product 890,Books,Subcat 7,Brand Delta,942.89,427.41,4.3,1587,803,2,2021-05-27 15:17:30,False
+891,Product 891,Electronics,Subcat 14,Brand Delta,459.39,16.53,4.6,1105,376,29,2020-04-11 22:49:39,True
+892,Product 892,Beauty,Subcat 44,Brand Delta,731.63,419.58,2.7,4524,655,2,2021-05-29 12:32:52,True
+893,Product 893,Beauty,Subcat 6,Brand Omega,832.36,311.99,2.9,3445,315,18,2021-08-03 17:34:25,True
+894,Product 894,Beauty,Subcat 7,Brand Delta,639.23,134.28,3.7,4566,470,39,2023-10-20 08:07:10,False
+895,Product 895,Sports,Subcat 1,Brand Omega,557.57,7.95,4.0,4876,608,42,2021-10-24 03:55:09,True
+896,Product 896,Clothing,Subcat 13,Brand Omega,734.67,263.06,2.7,970,947,36,2023-06-06 04:59:25,False
+897,Product 897,Food,Subcat 21,Brand Delta,360.95,214.02,3.4,586,21,36,2020-03-15 17:56:31,False
+898,Product 898,Beauty,Subcat 34,Brand Alpha,372.76,431.96,4.7,717,205,21,2020-12-31 05:53:09,True
+899,Product 899,Sports,Subcat 2,Brand Delta,976.84,395.02,4.7,1292,76,33,2020-12-02 13:57:05,True
+900,Product 900,Toys,Subcat 30,Brand Gamma,127.64,296.88,3.3,1824,213,2,2022-11-06 03:54:54,True
+901,Product 901,Electronics,Subcat 30,Brand Alpha,843.57,79.67,3.1,4324,454,10,2022-02-16 22:21:48,False
+902,Product 902,Clothing,Subcat 45,Brand Alpha,790.85,364.43,4.0,4039,376,15,2022-01-12 06:12:39,True
+903,Product 903,Toys,Subcat 6,Brand Omega,63.61,298.84,2.7,3858,549,12,2021-02-20 09:07:44,False
+904,Product 904,Clothing,Subcat 4,Brand Alpha,706.46,16.16,3.1,1123,576,3,2022-02-25 09:36:11,True
+905,Product 905,Toys,Subcat 38,Brand Omega,102.93,382.09,2.9,4513,690,4,2023-08-17 11:52:46,True
+906,Product 906,Food,Subcat 6,Brand Alpha,218.39,416.7,3.0,1214,480,9,2024-05-27 22:47:00,True
+907,Product 907,Toys,Subcat 11,Brand Alpha,958.62,388.37,3.0,2810,853,46,2022-06-24 18:13:13,True
+908,Product 908,Sports,Subcat 4,Brand Delta,368.52,92.28,4.1,3583,382,42,2022-05-17 14:44:29,True
+909,Product 909,Electronics,Subcat 44,Brand Beta,66.22,253.74,3.7,3964,150,10,2022-09-29 04:26:54,False
+910,Product 910,Food,Subcat 17,Brand Omega,525.98,266.0,4.7,4405,382,31,2022-03-12 23:17:38,True
+911,Product 911,Sports,Subcat 46,Brand Omega,214.34,467.51,4.3,1841,782,37,2022-08-29 11:20:45,True
+912,Product 912,Food,Subcat 22,Brand Delta,432.06,463.17,3.7,832,363,11,2021-09-14 05:08:22,True
+913,Product 913,Home & Garden,Subcat 44,Brand Delta,110.63,35.83,3.3,220,334,27,2023-12-04 13:47:49,False
+914,Product 914,Home & Garden,Subcat 38,Brand Beta,105.0,499.6,4.6,4225,286,46,2024-06-03 16:00:33,True
+915,Product 915,Books,Subcat 15,Brand Beta,509.09,394.41,2.7,3245,923,6,2024-03-15 19:54:36,False
+916,Product 916,Food,Subcat 33,Brand Gamma,342.51,190.89,4.2,4093,322,43,2020-02-02 02:29:44,False
+917,Product 917,Books,Subcat 31,Brand Omega,163.71,372.92,2.8,758,425,30,2021-08-27 14:01:21,True
+918,Product 918,Beauty,Subcat 39,Brand Gamma,584.56,191.44,3.8,4163,664,43,2021-10-19 07:19:10,True
+919,Product 919,Sports,Subcat 24,Brand Gamma,71.56,468.46,4.8,2194,800,35,2022-07-08 01:58:38,True
+920,Product 920,Toys,Subcat 39,Brand Alpha,755.2,192.17,3.1,2515,608,45,2024-01-26 07:50:59,True
+921,Product 921,Sports,Subcat 25,Brand Gamma,60.81,384.22,2.7,2052,406,18,2022-04-01 01:38:35,True
+922,Product 922,Clothing,Subcat 15,Brand Delta,970.66,81.86,3.3,4680,347,50,2023-11-04 01:37:35,True
+923,Product 923,Food,Subcat 34,Brand Alpha,738.26,426.9,3.7,4307,820,6,2022-05-19 08:37:44,False
+924,Product 924,Electronics,Subcat 43,Brand Beta,898.23,312.12,4.3,446,143,13,2021-09-28 00:34:08,True
+925,Product 925,Clothing,Subcat 20,Brand Gamma,445.54,404.76,2.6,3635,420,38,2020-06-04 23:50:03,True
+926,Product 926,Sports,Subcat 21,Brand Beta,67.49,211.89,2.8,2416,388,12,2023-01-27 21:51:43,True
+927,Product 927,Clothing,Subcat 16,Brand Gamma,237.14,176.43,3.5,4411,234,7,2022-08-20 06:46:58,True
+928,Product 928,Electronics,Subcat 21,Brand Omega,971.37,268.65,2.7,122,650,14,2023-02-08 15:07:48,True
+929,Product 929,Home & Garden,Subcat 47,Brand Alpha,622.69,197.15,4.9,4474,779,9,2024-03-03 22:04:21,True
+930,Product 930,Books,Subcat 18,Brand Delta,235.58,259.5,3.8,3667,276,35,2023-11-18 05:33:31,True
+931,Product 931,Food,Subcat 26,Brand Alpha,487.98,218.17,3.4,1939,401,47,2022-11-18 00:01:13,False
+932,Product 932,Home & Garden,Subcat 35,Brand Alpha,324.26,102.34,4.9,3174,653,7,2021-09-09 18:04:56,True
+933,Product 933,Home & Garden,Subcat 8,Brand Alpha,494.81,488.43,4.1,2720,288,39,2023-06-28 19:10:51,True
+934,Product 934,Sports,Subcat 40,Brand Beta,838.25,12.96,3.8,4499,660,21,2022-08-04 14:17:29,True
+935,Product 935,Sports,Subcat 27,Brand Gamma,230.32,463.2,3.1,4656,409,19,2020-07-26 02:02:02,False
+936,Product 936,Books,Subcat 25,Brand Delta,405.09,414.56,3.1,300,472,27,2021-09-20 01:51:23,True
+937,Product 937,Toys,Subcat 12,Brand Alpha,451.62,213.35,3.4,1526,487,2,2020-10-01 02:10:53,False
+938,Product 938,Home & Garden,Subcat 13,Brand Gamma,591.17,164.44,4.4,2935,920,14,2024-01-20 01:27:06,True
+939,Product 939,Sports,Subcat 47,Brand Omega,86.94,86.52,4.5,1399,34,37,2023-10-10 18:51:13,False
+940,Product 940,Beauty,Subcat 44,Brand Beta,214.93,70.86,3.0,2350,62,33,2020-11-08 20:35:40,True
+941,Product 941,Home & Garden,Subcat 4,Brand Beta,403.84,277.7,4.5,4340,113,44,2020-11-09 14:16:24,True
+942,Product 942,Home & Garden,Subcat 1,Brand Gamma,811.24,57.19,3.3,2335,372,12,2023-06-13 12:39:23,True
+943,Product 943,Sports,Subcat 13,Brand Omega,194.96,240.85,3.0,1052,886,21,2024-03-28 20:39:49,True
+944,Product 944,Beauty,Subcat 29,Brand Gamma,882.7,408.28,3.0,4294,124,30,2024-04-09 02:12:10,True
+945,Product 945,Home & Garden,Subcat 15,Brand Beta,345.76,379.72,3.7,1116,147,22,2020-10-04 03:07:58,True
+946,Product 946,Home & Garden,Subcat 26,Brand Delta,261.29,70.59,4.4,3288,318,2,2022-07-08 18:10:34,True
+947,Product 947,Toys,Subcat 13,Brand Gamma,415.28,480.73,3.9,4394,705,29,2021-05-13 23:42:16,True
+948,Product 948,Beauty,Subcat 30,Brand Delta,558.16,146.65,3.7,1471,616,24,2024-02-16 12:21:15,True
+949,Product 949,Clothing,Subcat 50,Brand Gamma,736.62,354.32,2.5,1114,117,32,2021-11-06 00:56:39,True
+950,Product 950,Electronics,Subcat 44,Brand Alpha,482.16,153.75,3.9,3734,766,45,2023-10-26 00:40:29,True
+951,Product 951,Clothing,Subcat 23,Brand Delta,819.81,310.63,4.2,3387,510,12,2020-04-05 18:01:24,True
+952,Product 952,Beauty,Subcat 31,Brand Beta,820.55,288.38,2.7,1309,242,7,2023-02-07 05:00:07,True
+953,Product 953,Beauty,Subcat 49,Brand Delta,11.71,93.27,4.9,3334,907,2,2023-11-17 17:52:53,True
+954,Product 954,Home & Garden,Subcat 3,Brand Omega,793.66,328.02,2.7,3813,543,40,2023-09-28 16:40:36,True
+955,Product 955,Sports,Subcat 34,Brand Gamma,448.32,166.37,4.2,1822,618,19,2023-08-22 09:59:51,False
+956,Product 956,Electronics,Subcat 5,Brand Beta,967.41,307.52,3.8,3817,96,18,2020-04-25 07:18:34,True
+957,Product 957,Books,Subcat 22,Brand Omega,822.01,272.98,4.7,2066,303,34,2022-06-23 18:45:11,True
+958,Product 958,Toys,Subcat 5,Brand Omega,390.16,422.11,3.5,4147,990,2,2023-05-05 06:02:47,False
+959,Product 959,Toys,Subcat 45,Brand Beta,638.28,110.73,3.8,2798,992,45,2024-05-02 14:12:57,True
+960,Product 960,Books,Subcat 35,Brand Omega,202.29,79.95,3.9,1529,253,38,2023-03-08 18:44:06,False
+961,Product 961,Food,Subcat 46,Brand Delta,297.44,428.17,4.7,2552,375,40,2023-01-16 11:43:33,True
+962,Product 962,Food,Subcat 1,Brand Beta,210.07,225.05,4.5,3205,186,19,2023-07-02 23:52:09,True
+963,Product 963,Toys,Subcat 47,Brand Delta,753.63,392.01,3.2,4985,275,6,2022-05-25 16:12:34,False
+964,Product 964,Electronics,Subcat 30,Brand Omega,18.12,479.99,4.9,3282,616,41,2022-01-17 03:59:19,True
+965,Product 965,Toys,Subcat 32,Brand Beta,413.19,274.44,4.4,3571,868,47,2020-05-23 15:53:08,True
+966,Product 966,Clothing,Subcat 35,Brand Gamma,839.18,153.84,2.5,2188,804,17,2023-05-31 08:55:26,True
+967,Product 967,Home & Garden,Subcat 15,Brand Alpha,711.98,398.14,3.0,4603,551,23,2021-08-25 21:49:54,True
+968,Product 968,Books,Subcat 14,Brand Alpha,427.53,465.82,4.6,4123,118,40,2020-01-02 06:18:23,True
+969,Product 969,Clothing,Subcat 50,Brand Gamma,636.7,126.35,4.1,3076,956,9,2020-04-08 00:50:45,True
+970,Product 970,Food,Subcat 28,Brand Beta,437.47,345.73,3.1,1197,567,37,2024-04-23 01:02:13,True
+971,Product 971,Beauty,Subcat 34,Brand Gamma,845.56,391.39,2.9,813,781,38,2021-08-12 21:03:35,False
+972,Product 972,Sports,Subcat 12,Brand Delta,576.87,18.15,2.9,2202,163,21,2023-12-01 07:07:27,True
+973,Product 973,Beauty,Subcat 27,Brand Gamma,636.28,298.17,3.3,4853,203,21,2020-03-31 02:16:09,True
+974,Product 974,Home & Garden,Subcat 5,Brand Alpha,988.73,318.42,4.7,1085,345,27,2022-08-08 02:20:54,True
+975,Product 975,Clothing,Subcat 19,Brand Delta,772.4,320.09,3.4,195,33,11,2023-06-20 05:22:47,True
+976,Product 976,Electronics,Subcat 45,Brand Gamma,293.09,46.63,4.2,4185,517,39,2023-01-14 01:05:06,True
+977,Product 977,Beauty,Subcat 46,Brand Alpha,775.23,15.74,2.8,3680,557,30,2022-10-02 17:59:33,True
+978,Product 978,Sports,Subcat 20,Brand Delta,929.19,150.38,3.8,639,716,28,2024-04-27 03:53:52,True
+979,Product 979,Sports,Subcat 26,Brand Gamma,302.12,182.13,3.4,395,630,20,2022-10-01 10:49:10,True
+980,Product 980,Electronics,Subcat 17,Brand Beta,819.12,76.59,2.9,1484,405,47,2022-01-21 11:56:21,False
+981,Product 981,Sports,Subcat 50,Brand Beta,245.43,257.25,4.5,3540,354,45,2022-06-04 01:53:36,True
+982,Product 982,Clothing,Subcat 23,Brand Alpha,439.68,117.64,4.5,1062,82,47,2021-03-10 16:48:51,True
+983,Product 983,Toys,Subcat 24,Brand Gamma,693.26,172.08,3.3,2630,996,46,2023-02-25 23:44:24,True
+984,Product 984,Toys,Subcat 29,Brand Gamma,251.08,149.95,4.1,3536,150,38,2021-02-24 10:54:21,True
+985,Product 985,Beauty,Subcat 23,Brand Alpha,195.41,387.16,3.5,76,113,4,2021-03-12 11:49:26,True
+986,Product 986,Toys,Subcat 15,Brand Delta,467.91,439.15,2.6,4887,575,18,2023-08-04 17:45:33,False
+987,Product 987,Toys,Subcat 5,Brand Omega,785.36,152.74,3.6,2860,607,50,2021-08-02 19:30:15,True
+988,Product 988,Electronics,Subcat 4,Brand Delta,599.89,191.44,3.9,2823,171,29,2023-11-10 08:48:06,True
+989,Product 989,Home & Garden,Subcat 3,Brand Gamma,704.19,408.56,3.2,3527,10,36,2020-10-06 15:23:21,True
+990,Product 990,Toys,Subcat 9,Brand Alpha,692.37,380.75,4.9,3201,579,27,2021-04-19 03:07:06,True
+991,Product 991,Food,Subcat 27,Brand Gamma,549.04,355.85,3.9,322,316,1,2024-01-06 23:05:59,True
+992,Product 992,Beauty,Subcat 28,Brand Omega,322.44,355.39,3.4,665,587,35,2023-07-15 09:00:11,True
+993,Product 993,Books,Subcat 36,Brand Beta,427.48,152.1,4.3,549,567,5,2021-07-17 21:57:53,True
+994,Product 994,Clothing,Subcat 39,Brand Delta,386.8,468.58,3.4,3906,690,6,2023-09-08 11:33:07,True
+995,Product 995,Clothing,Subcat 46,Brand Omega,88.27,405.55,2.6,3232,62,36,2020-09-15 17:11:37,False
+996,Product 996,Food,Subcat 29,Brand Beta,899.47,109.91,2.5,1302,230,5,2020-09-15 11:26:06,True
+997,Product 997,Toys,Subcat 20,Brand Delta,645.43,332.76,3.3,358,797,44,2020-12-26 20:40:28,True
+998,Product 998,Toys,Subcat 12,Brand Beta,858.61,81.67,2.9,2810,9,32,2020-05-04 17:52:37,True
+999,Product 999,Clothing,Subcat 31,Brand Gamma,778.29,290.93,3.4,2031,498,39,2020-07-03 09:55:44,True
+1000,Product 1000,Home & Garden,Subcat 21,Brand Delta,77.6,148.1,4.4,3591,983,45,2021-11-04 08:45:49,True

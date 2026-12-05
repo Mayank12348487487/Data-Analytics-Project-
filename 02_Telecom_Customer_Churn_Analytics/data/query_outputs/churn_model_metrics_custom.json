@@ -1,0 +1,37 @@
+{
+  "customers": 6000,
+  "churned": 1449,
+  "churn_rate_pct": 24.15,
+  "monthly_rev_lost_usd": 116499.52,
+  "oof_logistic_roc_auc": 0.8649,
+  "oof_logistic_pr_auc": 0.669,
+  "oof_logistic_brier": 0.1218,
+  "oof_gb_roc_auc": 0.8557,
+  "top20_pct_churn_captured_pct": 54.3,
+  "top20_lift": 2.72,
+  "high_tier_active_customers": 392,
+  "high_tier_active_mrr_usd": 34987.0,
+  "roi_scenarios": {
+    "high_only": {
+      "targeted": 392,
+      "expected_churners": 249.2,
+      "cost_usd": 11406.0,
+      "net_benefit_usd": 21949.0,
+      "roi_pct": 192.4
+    },
+    "high_plus_med": {
+      "targeted": 1288,
+      "expected_churners": 533.4,
+      "cost_usd": 33155.0,
+      "net_benefit_usd": 28308.0,
+      "roi_pct": 85.4
+    },
+    "all_active": {
+      "targeted": 4551,
+      "expected_churners": 728.8,
+      "cost_usd": 99988.0,
+      "net_benefit_usd": -31276.0,
+      "roi_pct": -31.3
+    }
+  }
+}

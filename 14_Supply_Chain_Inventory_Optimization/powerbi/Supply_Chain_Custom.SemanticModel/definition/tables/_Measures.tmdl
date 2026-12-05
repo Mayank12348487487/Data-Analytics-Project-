@@ -1,0 +1,33 @@
+table _Measures
+	lineageTag: 9d1abe7a-b214-4c91-8095-880c5515e072
+
+	measure 'Total SKUs' = DISTINCTCOUNT(products[product_id])
+		formatString: #,0
+		lineageTag: 0e097a3f-3db2-4914-95c3-8629f7f3e9bd
+
+	measure 'Stockout Rate %' = AVERAGE(inventory_snapshots[stockout])
+		formatString: 0.0%
+		lineageTag: 0aa49812-19a4-44c5-9213-15119808bd01
+
+	measure 'Total POs' = COUNTROWS(purchase_orders)
+		formatString: #,0
+		lineageTag: 1aa8cd7c-4188-49fb-bcf6-2784a65d9da5
+
+	measure 'Supplier On-Time %' = DIVIDE(CALCULATE(COUNTROWS(purchase_orders), purchase_orders[has_unknown_supplier] = 0, purchase_orders[is_on_time] = 1), CALCULATE(COUNTROWS(purchase_orders), purchase_orders[has_unknown_supplier] = 0), 0)
+		formatString: 0.0%
+		lineageTag: a6349f67-8e92-47f0-a911-e0526d74d513
+
+	column Column
+		formatString: 0
+		lineageTag: daca8b51-1ce6-40c1-875f-74e1725b71c9
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = 967f32f3b17c47fdbb4e6dcf1d68600b

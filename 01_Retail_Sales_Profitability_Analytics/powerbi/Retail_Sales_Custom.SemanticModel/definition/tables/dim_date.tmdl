@@ -1,0 +1,101 @@
+table dim_date
+	lineageTag: 25150ea4-a9a8-4a49-a442-57cf99eec7fe
+
+	column date_key
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 07db6b2f-d8ff-454a-9407-ce5f1dc9f174
+		summarizeBy: none
+		sourceColumn: date_key
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column calendar_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 77726dce-e9f3-4fe7-841f-3829ba65b914
+		summarizeBy: none
+		sourceColumn: calendar_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column quarter_label
+		dataType: string
+		lineageTag: 3371da97-966a-4097-84e1-b222dfe05378
+		summarizeBy: none
+		sourceColumn: quarter_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_num
+		dataType: int64
+		formatString: 0
+		lineageTag: 3471587b-2805-45db-929d-60886ba3af6b
+		summarizeBy: none
+		sourceColumn: month_num
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_name
+		dataType: string
+		lineageTag: bd968d13-1071-4c4a-810f-9c6fd2792f8e
+		summarizeBy: none
+		sourceColumn: month_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column year_month
+		dataType: string
+		lineageTag: 34191c47-5e47-4abc-93b4-b8677b5d5e60
+		summarizeBy: none
+		sourceColumn: year_month
+
+		annotation SummarizationSetBy = Automatic
+
+	column weekday_name
+		dataType: string
+		lineageTag: 8a089bcf-f3f3-4a71-aa8b-fbf4b209ca45
+		summarizeBy: none
+		sourceColumn: weekday_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column fy_india
+		dataType: string
+		lineageTag: 89cb42eb-e767-43df-862d-029613ed82a3
+		summarizeBy: none
+		sourceColumn: fy_india
+
+		annotation SummarizationSetBy = Automatic
+
+	column fy_quarter
+		dataType: string
+		lineageTag: 7354af29-dba1-4e51-b3c0-fa26d92f398c
+		summarizeBy: none
+		sourceColumn: fy_quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_festive_q4
+		dataType: int64
+		formatString: 0
+		lineageTag: 7052d726-641c-47cd-897f-fc02fdfd349d
+		summarizeBy: none
+		sourceColumn: is_festive_q4
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_date.csv"),[Delimiter=",", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"date_key", type date}, {"calendar_year", Int64.Type}, {"quarter_label", type text}, {"month_num", Int64.Type}, {"month_name", type text}, {"year_month", type text}, {"weekday_name", type text}, {"fy_india", type text}, {"fy_quarter", type text}, {"is_festive_q4", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,4 @@
+check_name,row_count,notes
+production_log_rows,2196,Cleaned daily production logs
+monthly_cost_rows,288,Cleaned monthly cost rows
+null_cost_amounts,10,Preserved as NULL (no fabrication)

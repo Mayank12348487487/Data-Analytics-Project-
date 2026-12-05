@@ -1,0 +1,60 @@
+table inventory_snapshots
+	lineageTag: 367332f2-87c1-4b32-8e26-b1de2e7b4390
+
+	column product_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 0eff4d73-2a69-48d9-a2b2-ea130482d752
+		summarizeBy: none
+		sourceColumn: product_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column snapshot_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: dd9635c8-beb2-47ce-ad42-be40df842141
+		summarizeBy: none
+		sourceColumn: snapshot_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column stock_on_hand
+		dataType: double
+		lineageTag: bd4aef67-6202-483c-a9f9-e90a61339332
+		summarizeBy: sum
+		sourceColumn: stock_on_hand
+
+		annotation SummarizationSetBy = Automatic
+
+	column stockout
+		dataType: int64
+		formatString: 0
+		lineageTag: 895ea0ab-4d50-4249-b0c5-7079d0149053
+		summarizeBy: none
+		sourceColumn: stockout
+
+		annotation SummarizationSetBy = Automatic
+
+	column was_invalid_reading
+		dataType: int64
+		formatString: 0
+		lineageTag: db670ee3-04ec-42f1-9e96-fad0f2d4497d
+		summarizeBy: none
+		sourceColumn: was_invalid_reading
+
+		annotation SummarizationSetBy = Automatic
+
+	partition inventory_snapshots = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "inventory_snapshots_clean.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"product_id", Int64.Type}, {"snapshot_date", type date}, {"stock_on_hand", type number}, {"stockout", Int64.Type}, {"was_invalid_reading", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

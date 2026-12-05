@@ -1,0 +1,42 @@
+table _Measures
+	lineageTag: 969edb57-0476-4ff4-87ac-88ec36ff4a01
+
+	measure 'Total Customers' = COUNTROWS(customer_360)
+		formatString: #,0
+		lineageTag: c405218c-d5b2-43ae-956b-9d1a353c3cbd
+
+	measure 'Churned Customers' = SUM(customer_360[churned])
+		formatString: #,0
+		lineageTag: a5594891-8535-40cf-be93-cf454147782d
+
+	measure 'Churn Rate %' = DIVIDE([Churned Customers], [Total Customers], 0)
+		formatString: 0.0%
+		lineageTag: 3360165a-99f3-47a3-824f-4ea15bd39224
+
+	measure 'Monthly Rev Lost' = CALCULATE(SUM(customer_360[monthly_charges]), customer_360[churned] = 1)
+		formatString: $#,0
+		lineageTag: 44ddf56f-bd20-4a52-8031-e9307644429f
+
+	measure 'High-Risk Active' = CALCULATE(COUNTROWS(churn_scores), churn_scores[risk_tier] = "High (>50%)", churn_scores[churned] = 0)
+		formatString: #,0
+		lineageTag: e2fb8d49-ce07-402a-b0f8-d0408ac4aa96
+
+	measure 'SLA Breach %' = DIVIDE(SUM(fact_tickets[sla_breach_48h]), COUNTROWS(fact_tickets), 0)
+		formatString: 0.0%
+		lineageTag: ab5e490f-4b89-481a-844e-15b3802339b1
+
+	column Column
+		formatString: 0
+		lineageTag: 475973a0-48c3-4102-a2b4-87f514295a71
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = cdf709a18ef145708181b89fc133e03b
+

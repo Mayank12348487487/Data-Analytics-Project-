@@ -1,0 +1,20 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["amazon_sales", "DataFolder"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table amazon_sales
+ref table _Measures
+
+ref cultureInfo en-US
+

@@ -1,0 +1,166 @@
+table customer_rfm_clv
+	lineageTag: 0eef3f26-6dc2-45ec-9e08-21c7d4e86be1
+
+	column customer_id
+		dataType: string
+		lineageTag: c1af07d8-b254-4d63-9f5f-666609171803
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column customer_name
+		dataType: string
+		lineageTag: 68946782-5795-4d57-9f0f-e91ad28b6f64
+		summarizeBy: none
+		sourceColumn: customer_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column segment
+		dataType: string
+		lineageTag: 00c54050-cf89-4e30-b07a-6915f5cf166f
+		summarizeBy: none
+		sourceColumn: segment
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: 74499184-3a55-4e34-afec-a917f9781a47
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column city
+		dataType: string
+		lineageTag: 7a750cce-33a6-4e76-ab01-36be64b23434
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_active_buyer
+		dataType: int64
+		formatString: 0
+		lineageTag: 7afb1534-bb6e-40b0-ad96-c1d5c5f87848
+		summarizeBy: sum
+		sourceColumn: is_active_buyer
+
+		annotation SummarizationSetBy = Automatic
+
+	column pre_signup_order_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: c8f5ed6a-b777-44e3-b86f-744b094354f9
+		summarizeBy: sum
+		sourceColumn: pre_signup_order_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column recency_days
+		dataType: double
+		lineageTag: 974dcbbd-e35c-4233-bf20-bb75fbb53e8a
+		summarizeBy: sum
+		sourceColumn: recency_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column lifespan_days
+		dataType: double
+		lineageTag: a6dffbce-e5f4-4698-aabb-d3c266173d62
+		summarizeBy: sum
+		sourceColumn: lifespan_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column frequency
+		dataType: int64
+		formatString: 0
+		lineageTag: 6088e8a4-3cdb-4873-86e8-d531abbc454d
+		summarizeBy: sum
+		sourceColumn: frequency
+
+		annotation SummarizationSetBy = Automatic
+
+	column monetary_revenue
+		dataType: double
+		lineageTag: cfe7fccd-efb3-4118-89ce-d89cee8b4f97
+		summarizeBy: sum
+		sourceColumn: monetary_revenue
+
+		annotation SummarizationSetBy = Automatic
+
+	column lifetime_profit
+		dataType: double
+		lineageTag: 0785c9b3-3611-48b0-9609-c3f8bb6c5ca0
+		summarizeBy: sum
+		sourceColumn: lifetime_profit
+
+		annotation SummarizationSetBy = Automatic
+
+	column avg_discount_pct
+		dataType: double
+		lineageTag: f55d33d3-d7bb-4383-b07f-6cbcd3f60b05
+		summarizeBy: sum
+		sourceColumn: avg_discount_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column r_score
+		dataType: int64
+		formatString: 0
+		lineageTag: 09ed4cb8-0243-4050-b9a0-f297d2da5e34
+		summarizeBy: sum
+		sourceColumn: r_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column f_score
+		dataType: int64
+		formatString: 0
+		lineageTag: 35d5db44-925d-40ba-a2ad-42ff35301aed
+		summarizeBy: sum
+		sourceColumn: f_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column m_score
+		dataType: int64
+		formatString: 0
+		lineageTag: f0658c01-e075-469c-af15-557f0aaad820
+		summarizeBy: sum
+		sourceColumn: m_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column rfm_total_score
+		dataType: int64
+		formatString: 0
+		lineageTag: 742c6f71-bf71-4aec-b24c-8b575b8d551b
+		summarizeBy: sum
+		sourceColumn: rfm_total_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column rfm_segment
+		dataType: string
+		lineageTag: 2690fbd4-6de9-4056-ba7e-c03c1e6e780a
+		summarizeBy: none
+		sourceColumn: rfm_segment
+
+		annotation SummarizationSetBy = Automatic
+
+	partition customer_rfm_clv = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "customer_rfm_clv.csv"),[Delimiter=",", Columns=18, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"customer_id", type text}, {"customer_name", type text}, {"segment", type text}, {"region", type text}, {"city", type text}, {"is_active_buyer", Int64.Type}, {"pre_signup_order_flag", Int64.Type}, {"recency_days", type number}, {"lifespan_days", type number}, {"frequency", Int64.Type}, {"monetary_revenue", type number}, {"lifetime_profit", type number}, {"avg_discount_pct", type number}, {"r_score", Int64.Type}, {"f_score", Int64.Type}, {"m_score", Int64.Type}, {"rfm_total_score", Int64.Type}, {"rfm_segment", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

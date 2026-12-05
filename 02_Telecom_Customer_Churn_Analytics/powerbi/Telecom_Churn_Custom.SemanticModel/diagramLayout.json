@@ -1,0 +1,74 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 852.38305001469382,
+            "y": 25
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "969edb57-0476-4ff4-87ac-88ec36ff4a01",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 618.38305001469382,
+            "y": -34.422348979922816
+          },
+          "nodeIndex": "churn_scores",
+          "nodeLineageTag": "5a78da6e-4cd3-4044-8e07-ab1aeb2dd10f",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 334.20156119318534,
+            "y": -15.577651020077155
+          },
+          "nodeIndex": "customer_360",
+          "nodeLineageTag": "741c67d2-90bc-4f3a-9b6b-1ceb4d8d6fd2",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 7.5627617996773893
+          },
+          "nodeIndex": "fact_tickets",
+          "nodeLineageTag": "0ffc4dca-d345-4a9a-bd21-05f6bcb470bc",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

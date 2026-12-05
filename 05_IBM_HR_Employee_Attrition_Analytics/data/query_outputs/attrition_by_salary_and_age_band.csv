@@ -1,0 +1,14 @@
+salary_band,age_bracket,employees,attrition_rate_pct
+Low,18-20,28,57.14
+Low,21-30,280,26.07
+Low,51-60,35,20.0
+Low,31-40,300,17.67
+Medium,21-30,73,15.07
+Low,41-50,106,13.21
+Medium,41-50,93,12.9
+High,31-40,72,11.11
+High,51-60,81,11.11
+Medium,31-40,247,9.72
+Medium,51-60,27,7.41
+High,41-50,123,6.5
+High,21-30,5,0.0

@@ -1,0 +1,5 @@
+Service,transactions,tpv_inr,tpv_share_pct,avg_ticket_inr,success_rate_pct
+Loans,50000,2532509362.75,72.89,50650.19,95.95
+Insurance,50000,512922965.71,14.76,10258.46,95.75
+Money_Transfer,150000,378194632.22,10.89,2521.3,96.04
+Recharge_Bills,50000,50694973.48,1.46,1013.9,96.16

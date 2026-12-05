@@ -1,0 +1,2 @@
+gross_revenue_inr,total_discount_given_inr,effective_discount_pct,net_revenue_inr,total_cost_inr,net_profit_inr,net_margin_pct,total_orders,total_line_items,total_units_sold,avg_units_per_order,avg_order_value_inr,active_customers,zero_order_customers,loss_making_lines,loss_making_line_pct,profit_eroded_on_losses_inr
+327984837.0,30081951.3,9.17,297902885.7,273246742.0,24656143.7,8.28,9000,16758,32105,3.57,33100.32,1498,2,2672,15.94,9222143.9

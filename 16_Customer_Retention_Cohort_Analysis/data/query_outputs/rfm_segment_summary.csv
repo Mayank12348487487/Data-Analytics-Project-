@@ -1,0 +1,6 @@
+segment,customers,avg_frequency,avg_monetary_usd,total_revenue_usd
+Churned,306,5.2,685.54,209775.78
+Loyal,112,12.4,1631.98,182782.17
+At Risk,111,6.9,897.07,99575.05
+Active,67,2.3,305.22,20449.58
+No Purchase,4,0.0,0.0,0.0

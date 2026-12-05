@@ -1,0 +1,11 @@
+relationship 728194f0-441c-4529-9b0c-a9556be8f6c5
+	fromColumn: inventory_snapshots.product_id
+	toColumn: products.product_id
+
+relationship 59b24c54-270b-45e3-87cf-ea48160ee5eb
+	fromColumn: purchase_orders.product_id
+	toColumn: products.product_id
+
+relationship c21ab980-417b-4c05-a2e0-e25254a2819f
+	fromColumn: purchase_orders.supplier_id
+	toColumn: suppliers.supplier_id

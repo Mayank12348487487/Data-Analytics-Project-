@@ -1,0 +1,12 @@
+category,orders_with_category,units_sold,item_revenue_inr,avg_margin_pct,est_gross_profit_inr
+Dairy & Breakfast,566,1114,639222.19,20.0,127844.44
+Pharmacy,481,973,592368.57,20.0,118473.71
+Fruits & Vegetables,492,966,559053.08,25.0,139763.27
+Pet Care,501,1003,539888.75,35.0,188961.06
+Household Care,509,1078,444244.25,25.0,111061.06
+Personal Care,454,887,394894.61,35.0,138213.11
+Snacks & Munchies,483,963,394648.71,35.0,138127.05
+Cold Drinks & Juices,375,758,392717.62,30.0,117815.29
+Grocery & Staples,449,895,359937.82,15.0,53990.67
+Baby Care,334,655,348227.18,30.0,104468.15
+Instant & Frozen Food,356,742,307212.65,40.0,122885.06

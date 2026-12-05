@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "HR_Attrition_Custom"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7b18b4a2-2f8c-49f4-be33-22719401a3e6"
+  }
+}

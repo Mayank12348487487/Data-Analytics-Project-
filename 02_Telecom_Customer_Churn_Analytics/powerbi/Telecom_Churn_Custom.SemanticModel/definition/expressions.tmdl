@@ -1,0 +1,5 @@
+expression DataFolder = "c:/Users/HP/Desktop/Data Analytics Project/MY_DATA_ANALYTICS_PORTFOLIO/02_Telecom_Customer_Churn_Analytics/data/clean/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 5de9ec8d-fabc-4434-a3e7-8eac37176cb2
+
+	annotation PBI_ResultType = Text
+

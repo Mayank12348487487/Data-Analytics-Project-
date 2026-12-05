@@ -1,0 +1,89 @@
+table transactions
+	lineageTag: db4016a0-1251-447e-b845-9162afb234fd
+
+	column Transaction_ID
+		dataType: string
+		lineageTag: 7d68dfae-fcba-4284-9992-0c436e3db84e
+		summarizeBy: none
+		sourceColumn: Transaction_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Amount
+		dataType: double
+		lineageTag: b1e59aa9-8232-437e-9df8-90716190043f
+		summarizeBy: sum
+		sourceColumn: Amount
+
+		annotation SummarizationSetBy = Automatic
+
+	column User_ID
+		dataType: string
+		lineageTag: 31051894-259b-4283-9393-f7ba55d895d2
+		summarizeBy: none
+		sourceColumn: User_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Service
+		dataType: string
+		lineageTag: 96628380-927e-468a-b95d-85caf3883f48
+		summarizeBy: none
+		sourceColumn: Service
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Service Type'
+		dataType: string
+		lineageTag: 49fb8f13-df25-4d16-b8f5-9cd4a2524682
+		summarizeBy: none
+		sourceColumn: Service Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Payment_Status
+		dataType: string
+		lineageTag: 9ef68deb-c71d-47d1-a0b4-cb0c00bda954
+		summarizeBy: none
+		sourceColumn: Payment_Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column Reason
+		dataType: string
+		lineageTag: ffbbb417-b32c-4ffc-aeec-9b41a53a9f04
+		summarizeBy: none
+		sourceColumn: Reason
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 4b4e1e11-d5e9-4d33-9697-d7149de84317
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column year_month
+		dataType: string
+		lineageTag: 7298fb02-cddc-48fe-a44a-6af377d78ec7
+		summarizeBy: none
+		sourceColumn: year_month
+
+		annotation SummarizationSetBy = Automatic
+
+	partition transactions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "phonepe_transactions_clean.csv"),[Delimiter=",", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Transaction_ID", type text}, {"Amount", type number}, {"User_ID", type text}, {"Service", type text}, {"Service Type", type text}, {"Payment_Status", type text}, {"Reason", type text}, {"Date", type date}, {"year_month", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

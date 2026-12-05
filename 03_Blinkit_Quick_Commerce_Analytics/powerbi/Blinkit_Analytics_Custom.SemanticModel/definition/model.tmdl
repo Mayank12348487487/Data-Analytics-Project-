@@ -1,0 +1,23 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+annotation PBI_QueryOrder = ["orders", "order_items", "products", "customers", "delivery", "feedback", "marketing", "DataFolder"]
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table orders
+ref table order_items
+ref table products
+ref table customers
+ref table delivery
+ref table feedback
+ref table marketing
+ref table _Measures
+
+ref cultureInfo en-US

@@ -1,0 +1,4 @@
+ship_mode,orders,order_share_pct,net_revenue,net_profit,net_margin_pct,aov_inr
+Standard,5528,61.42,182327793.0,15280874.0,8.38,32983.0
+Express,2577,28.63,84438955.0,6710943.0,7.95,32766.0
+Same Day,895,9.94,31136138.0,2664327.0,8.56,34789.0

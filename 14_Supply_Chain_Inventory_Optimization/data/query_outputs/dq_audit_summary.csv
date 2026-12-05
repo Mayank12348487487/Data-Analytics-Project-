@@ -1,0 +1,4 @@
+check_name,row_count,notes
+raw_negative_stock_readings,42,Converted to NULL (not abs()) so stockout=1 implies zero/null stock
+null_supplier_pos,11,Mapped to supplier_id = -1 (No supplier on record)
+deduplicated_po_count,537,Unique PO rows after deduplication

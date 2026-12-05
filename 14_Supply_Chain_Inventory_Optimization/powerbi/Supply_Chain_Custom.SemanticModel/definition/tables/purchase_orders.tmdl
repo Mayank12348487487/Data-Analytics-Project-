@@ -1,0 +1,110 @@
+table purchase_orders
+	lineageTag: a7c2bc05-5a1a-40a5-a1d2-3ceba72e6fd0
+
+	column po_id
+		dataType: int64
+		formatString: 0
+		lineageTag: ed001f33-59b4-47d8-b1a0-d24f5e7571a6
+		summarizeBy: none
+		sourceColumn: po_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column product_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 24af8095-16e7-4efd-92d9-921f5c9133a2
+		summarizeBy: none
+		sourceColumn: product_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column supplier_id
+		dataType: int64
+		formatString: 0
+		lineageTag: f2db7ed3-349c-436b-83bd-af9bd8dd5fe7
+		summarizeBy: none
+		sourceColumn: supplier_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: bc6ea1f6-357a-4397-9705-b4bbdc2152c7
+		summarizeBy: none
+		sourceColumn: order_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column expected_delivery_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: abb6b49c-cab7-449c-8c8e-08af8eff42e3
+		summarizeBy: none
+		sourceColumn: expected_delivery_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column actual_delivery_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 697d15d0-b107-4b51-bc0b-90386f0a9071
+		summarizeBy: none
+		sourceColumn: actual_delivery_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column quantity_ordered
+		dataType: int64
+		formatString: 0
+		lineageTag: 2958ab34-8d65-4052-8a79-8224960251e0
+		summarizeBy: sum
+		sourceColumn: quantity_ordered
+
+		annotation SummarizationSetBy = Automatic
+
+	column has_unknown_supplier
+		dataType: int64
+		formatString: 0
+		lineageTag: 48dcd207-f979-405d-b195-7d52fcdac1b9
+		summarizeBy: none
+		sourceColumn: has_unknown_supplier
+
+		annotation SummarizationSetBy = Automatic
+
+	column actual_lead_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 6fccdb1c-1a06-4f7f-bc31-479b0d51cf83
+		summarizeBy: sum
+		sourceColumn: actual_lead_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_on_time
+		dataType: int64
+		formatString: 0
+		lineageTag: 7a7404f0-fab6-44c2-afb5-dff95f0d9392
+		summarizeBy: none
+		sourceColumn: is_on_time
+
+		annotation SummarizationSetBy = Automatic
+
+	partition purchase_orders = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "purchase_orders_clean.csv"),[Delimiter=",", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"po_id", Int64.Type}, {"product_id", Int64.Type}, {"supplier_id", Int64.Type}, {"order_date", type date}, {"expected_delivery_date", type date}, {"actual_delivery_date", type date}, {"quantity_ordered", Int64.Type}, {"has_unknown_supplier", Int64.Type}, {"actual_lead_days", Int64.Type}, {"is_on_time", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

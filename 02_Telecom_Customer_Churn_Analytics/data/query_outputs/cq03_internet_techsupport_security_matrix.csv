@@ -1,0 +1,10 @@
+internet_service,tech_support,online_security,customers,churned_customers,churn_rate_pct,avg_arpu_usd
+DSL,No,No,961,183,19.04,62.22
+DSL,Yes,No,439,72,16.4,66.98
+DSL,No,Yes,426,64,15.02,66.9
+DSL,Yes,Yes,199,24,12.06,71.34
+Fiber optic,No,No,1317,587,44.57,89.06
+Fiber optic,No,Yes,532,182,34.21,93.76
+Fiber optic,Yes,No,515,172,33.4,94.25
+Fiber optic,Yes,Yes,231,55,23.81,98.94
+No internet,No internet,No internet,1380,110,7.97,23.25

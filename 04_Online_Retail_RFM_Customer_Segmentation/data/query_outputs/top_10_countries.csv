@@ -1,0 +1,11 @@
+Country,customers,invoices,revenue_gbp,revenue_share_pct
+United Kingdom,5350,33541,14723147.52,82.98
+EIRE,5,567,621631.11,3.5
+Netherlands,22,228,554232.34,3.12
+Germany,107,789,431262.46,2.43
+France,95,614,355257.47,2.0
+Australia,15,95,169968.11,0.96
+Spain,41,154,109178.53,0.62
+Switzerland,22,90,100365.34,0.57
+Sweden,19,104,91549.72,0.52
+Denmark,12,43,69862.19,0.39

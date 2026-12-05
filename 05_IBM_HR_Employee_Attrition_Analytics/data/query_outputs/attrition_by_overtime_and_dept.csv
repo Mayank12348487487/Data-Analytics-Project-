@@ -1,0 +1,7 @@
+Department,OverTime,employees,attritions,attrition_rate_pct,avg_income_usd
+Sales,Yes,128,48,37.5,6993.0
+Human Resources,Yes,17,5,29.41,7281.0
+Research & Development,Yes,271,74,27.31,6293.0
+Human Resources,No,46,7,15.22,6423.0
+Sales,No,318,44,13.84,6946.0
+Research & Development,No,690,59,8.55,6277.0

@@ -1,0 +1,8 @@
+relationship 3873df4e-f3fc-47fe-85cc-8c092941a0be
+	fromColumn: churn_scores.customer_id
+	toColumn: customer_360.customer_id
+
+relationship 4ef6c8dd-56a4-41f2-b631-672e59cf36f1
+	fromColumn: fact_tickets.customer_id
+	toColumn: customer_360.customer_id
+

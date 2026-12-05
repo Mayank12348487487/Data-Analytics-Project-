@@ -1,0 +1,13 @@
+contract,tenure_band,customers,churned_customers,churn_rate_pct,monthly_rev_lost_usd,active_monthly_rev_usd
+Month-to-month,0-12m (Year 1),1354,647,47.78,51304.0,40708.0
+Month-to-month,13-24m (Year 2),1033,395,38.24,31738.0,37681.0
+Month-to-month,25-48m (Established),774,227,29.33,18290.0,33933.0
+One year,0-12m (Year 1),113,22,19.47,1811.0,5752.0
+Month-to-month,49+m (Loyal),174,26,14.94,2111.0,9440.0
+One year,13-24m (Year 2),298,35,11.74,2878.0,16819.0
+One year,25-48m (Established),520,52,10.0,4333.0,29720.0
+Two year,0-12m (Year 1),29,2,6.9,193.0,1776.0
+One year,49+m (Loyal),294,14,4.76,1266.0,18858.0
+Two year,25-48m (Established),577,20,3.47,1809.0,36179.0
+Two year,13-24m (Year 2),154,5,3.25,430.0,9568.0
+Two year,49+m (Loyal),680,4,0.59,335.0,45613.0

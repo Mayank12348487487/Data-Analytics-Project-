@@ -1,0 +1,37 @@
+table _Measures
+	lineageTag: d3764968-03ab-4a8e-9533-c3db2ba0883c
+
+	measure 'Headcount' = COUNTROWS(hr_employees)
+		formatString: #,0
+		lineageTag: 7e505cd6-d253-4aac-ac68-301eb4fee3ae
+
+	measure 'Attrited' = SUM(hr_employees[Attrition_Flag])
+		formatString: #,0
+		lineageTag: a33da9ba-ddfd-4377-a9a5-3519747eaf6a
+
+	measure 'Attrition Rate %' = DIVIDE([Attrited], [Headcount], 0)
+		formatString: 0.0%
+		lineageTag: c6369587-fef9-46d7-a456-92e3f2d15565
+
+	measure 'Avg Monthly Income' = AVERAGE(hr_employees[MonthlyIncome])
+		formatString: $#,0
+		lineageTag: 979200c7-1de3-424e-9a86-550f76034dab
+
+	measure 'Avg Tenure Years' = AVERAGE(hr_employees[YearsAtCompany])
+		formatString: 0.0
+		lineageTag: d574bd52-dd50-4544-bcb0-3e77bb2ff2ff
+
+	column Column
+		formatString: 0
+		lineageTag: fbb633ed-d9e4-4068-b390-28603b73aa48
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = 98b4cc7046dd44d0bf9353cc418a8dd9

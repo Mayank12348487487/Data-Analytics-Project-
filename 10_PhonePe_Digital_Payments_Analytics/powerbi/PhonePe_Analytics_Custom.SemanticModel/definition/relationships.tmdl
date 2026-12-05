@@ -1,0 +1,3 @@
+relationship b753e2dd-ef91-4d43-af5a-9290465f5c1a
+	fromColumn: transactions.User_ID
+	toColumn: users.User_ID

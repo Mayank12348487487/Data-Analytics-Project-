@@ -1,0 +1,6 @@
+category,total_tickets,affected_customers,avg_resolution_hours,sla_breach_48h_pct,avg_satisfaction_score,ticket_customer_churn_pct
+Device,717,673,18.67,3.07,3.25,32.36
+Network outage,1795,1532,18.39,3.18,3.25,31.59
+Plan change,1089,996,17.82,2.75,3.23,31.31
+Slow speed,1819,1567,18.52,3.3,3.28,30.73
+Billing,1758,1497,17.87,2.5,3.29,30.32

@@ -1,0 +1,13 @@
+Gross Revenue: Rs 327,984,837.00 | Discount Leakage: Rs 30,081,951.30 (9.17%)
+Net Revenue: Rs 297,902,885.70 | Net Profit: Rs 24,656,143.70 (8.28% margin)
+Spearman correlation (discount vs line margin %): r = -0.6716 (p = 0.00e+00)
+Kruskal-Wallis across discount bands: H = 8020.75 (p = 0.00e+00)
+Mann-Whitney rank-biserial effect size (<=10% vs >10% discount): r = 0.8431
+Chi-square (loss-making vs >10% discount): chi2 = 9048.58
+What-If Cap 10% (0% vol loss): Rs 39,114,458 (+58.64%)
+What-If Cap 10% (-10% vol buffer on >10% lines): Rs 38,553,990 (+56.37%)
+What-If Cap 15% (0% vol loss): Rs 34,947,423 (+41.74%)
+Hold-out Forecast (last 6m): MAPE = 13.47%, RMSE = Rs 1,530,201
+Q1-2025 Forecast: Jan Rs 8,881,714, Feb Rs 9,040,119, Mar Rs 11,288,978
+Laptop Attach Rate: 152/1325 (11.47%)
+Top 20% Customers Revenue Share: 42.54%

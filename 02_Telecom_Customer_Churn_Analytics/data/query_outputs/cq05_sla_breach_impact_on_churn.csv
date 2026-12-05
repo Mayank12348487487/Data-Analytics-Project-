@@ -1,0 +1,4 @@
+support_experience,customers,churned_customers,churn_rate_pct,avg_satisfaction
+0 Tickets,1950,332,17.03,
+Tickets with >48h SLA Breach,205,54,26.34,3.31
+Tickets (All <=48h SLA),3845,1063,27.65,3.28

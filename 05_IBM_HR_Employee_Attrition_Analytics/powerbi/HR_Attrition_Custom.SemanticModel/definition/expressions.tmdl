@@ -1,0 +1,4 @@
+expression DataFolder = "c:/Users/HP/Desktop/Data Analytics Project/MY_DATA_ANALYTICS_PORTFOLIO/05_IBM_HR_Employee_Attrition_Analytics/data/clean/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 4815b94a-bc02-48cf-a6ab-81f6972e2cd0
+
+	annotation PBI_ResultType = Text

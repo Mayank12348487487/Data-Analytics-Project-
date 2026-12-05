@@ -1,0 +1,87 @@
+table dim_product
+	lineageTag: cb8d25d1-e906-401a-8a03-85e64c1521dd
+
+	column product_id
+		dataType: string
+		lineageTag: 696c9d68-3693-4ffd-b261-bb6fd967459f
+		summarizeBy: none
+		sourceColumn: product_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column product_name
+		dataType: string
+		lineageTag: 37a925ea-2312-452d-ae95-1f6aca1a913b
+		summarizeBy: none
+		sourceColumn: product_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		lineageTag: 129f0f7a-3a56-4fd7-94f9-5de3c19b9bc7
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column sub_category
+		dataType: string
+		lineageTag: a6a7e7fa-1b71-4e65-a66b-ee33ab930f2e
+		summarizeBy: none
+		sourceColumn: sub_category
+
+		annotation SummarizationSetBy = Automatic
+
+	column unit_cost
+		dataType: double
+		lineageTag: 7cbd6b4e-c8ba-4c74-a5e9-553309e0df44
+		summarizeBy: sum
+		sourceColumn: unit_cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column unit_price
+		dataType: double
+		lineageTag: aa94b47e-2193-4a0c-93f0-00ea9a1082dd
+		summarizeBy: sum
+		sourceColumn: unit_price
+
+		annotation SummarizationSetBy = Automatic
+
+	column unit_margin
+		dataType: double
+		lineageTag: 243df21f-16b3-4ec3-9c9a-893413e3b75d
+		summarizeBy: sum
+		sourceColumn: unit_margin
+
+		annotation SummarizationSetBy = Automatic
+
+	column gross_margin_pct
+		dataType: double
+		lineageTag: 0f99d575-a74a-4963-b68d-a862ac33cd15
+		summarizeBy: sum
+		sourceColumn: gross_margin_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column price_tier
+		dataType: string
+		lineageTag: 48e66979-3d05-41d8-9cdd-feba901db639
+		summarizeBy: none
+		sourceColumn: price_tier
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_product = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_product.csv"),[Delimiter=",", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"product_id", type text}, {"product_name", type text}, {"category", type text}, {"sub_category", type text}, {"unit_cost", type number}, {"unit_price", type number}, {"unit_margin", type number}, {"gross_margin_pct", type number}, {"price_tier", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

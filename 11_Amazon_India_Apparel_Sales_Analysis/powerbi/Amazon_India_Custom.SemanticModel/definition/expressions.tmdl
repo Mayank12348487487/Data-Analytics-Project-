@@ -1,0 +1,5 @@
+expression DataFolder = "c:/Users/HP/Desktop/Data Analytics Project/MY_DATA_ANALYTICS_PORTFOLIO/11_Amazon_India_Apparel_Sales_Analysis/data/clean/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: f27b9468-2f15-421c-83f8-d708013eaf7f
+
+	annotation PBI_ResultType = Text
+

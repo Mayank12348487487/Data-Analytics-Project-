@@ -1,0 +1,4 @@
+check_name,row_count,notes
+all_users_rows,110002,Registered PhonePe users
+all_transactions_rows,300000,Total payment transactions
+orphan_transactions,0,Transactions without matching User_ID

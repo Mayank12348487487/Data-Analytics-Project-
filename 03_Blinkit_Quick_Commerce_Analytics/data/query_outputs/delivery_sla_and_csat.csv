@@ -1,0 +1,5 @@
+delivery_status,delay_reason,orders,avg_delivery_mins,avg_distance_km,avg_csat
+On Time,On Time,1902,-2.47,2.71,3.35
+On Time,Traffic,1568,3.02,2.72,3.32
+Slightly Delayed,Traffic,1037,10.52,2.74,3.39
+Significantly Delayed,Traffic,493,22.84,2.69,3.33

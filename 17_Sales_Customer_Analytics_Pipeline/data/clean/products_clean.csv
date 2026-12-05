@@ -1,0 +1,61 @@
+product_id,product_name,category,unit_cost,unit_price
+1,Wireless Mouse,Electronics,152.94,327.32
+2,Mechanical Keyboard,Electronics,294.14,498.15
+3,USB-C Hub,Electronics,66.63,89.39
+4,27in Monitor,Electronics,27.94,56.24
+5,Webcam HD,Electronics,242.44,439.06
+6,Noise Cancelling Headset,Electronics,13.13,28.51
+7,Portable SSD 1TB,Electronics,333.81,460.0
+8,Laptop Stand,Electronics,76.82,104.4
+9,Bluetooth Speaker,Electronics,125.18,203.1
+10,Wireless Mouse,Electronics,175.62,251.58
+11,Mechanical Keyboard,Electronics,246.68,328.39
+12,USB-C Hub,Electronics,120.4,179.23
+13,27in Monitor,Electronics,185.15,352.54
+14,Webcam HD,Electronics,83.87,135.27
+15,Noise Cancelling Headset,Electronics,239.0,304.95
+16,Portable SSD 1TB,Electronics,244.98,330.91
+17,Laptop Stand,Electronics,30.7,65.61
+18,Bluetooth Speaker,Electronics,386.42,747.34
+19,Ergonomic Chair,Office Supplies,125.32,163.64
+20,Standing Desk,Office Supplies,275.27,426.15
+21,Desk Lamp,Office Supplies,53.21,84.91
+22,Notebook Set,Office Supplies,18.58,38.57
+23,Whiteboard,Office Supplies,107.22,188.73
+24,Filing Cabinet,Office Supplies,128.13,207.34
+25,Stapler,Office Supplies,220.95,300.49
+26,Printer Paper (Box),Office Supplies,387.99,733.85
+27,Ergonomic Chair,Office Supplies,376.1,772.58
+28,Standing Desk,Office Supplies,241.17,505.23
+29,Desk Lamp,Office Supplies,39.95,54.62
+30,Notebook Set,Office Supplies,22.86,33.32
+31,Whiteboard,Office Supplies,158.53,224.86
+32,Filing Cabinet,Office Supplies,332.35,492.27
+33,Stapler,Office Supplies,115.97,190.1
+34,Printer Paper (Box),Office Supplies,60.67,116.85
+35,Analytics Suite License,Software,34.45,75.78
+36,CRM Subscription (Annual),Software,310.04,424.45
+37,Antivirus Bundle,Software,7.18,13.95
+38,Cloud Storage Plan,Software,284.21,521.63
+39,Project Mgmt Tool,Software,309.65,400.02
+40,Analytics Suite License,Software,146.59,193.02
+41,CRM Subscription (Annual),Software,345.93,594.54
+42,Antivirus Bundle,Software,135.7,174.48
+43,Cloud Storage Plan,Software,127.84,186.31
+44,Project Mgmt Tool,Software,293.19,508.26
+45,Analytics Suite License,Software,355.45,560.01
+46,CRM Subscription (Annual),Software,52.24,94.92
+47,Antivirus Bundle,Software,305.51,506.19
+48,Cloud Storage Plan,Software,309.53,493.53
+49,Project Mgmt Tool,Software,211.48,325.17
+50,Analytics Suite License,Software,15.04,19.73
+51,CRM Subscription (Annual),Software,17.41,30.16
+52,Antivirus Bundle,Software,129.17,207.67
+53,Cloud Storage Plan,Software,363.49,509.98
+54,Project Mgmt Tool,Software,167.1,312.01
+55,Bookshelf,Furniture,95.38,123.38
+56,Conference Table,Furniture,119.45,160.64
+57,Office Cabinet,Furniture,372.23,719.76
+58,Reception Sofa,Furniture,255.19,515.55
+59,Bookshelf,Furniture,322.45,438.89
+60,Conference Table,Furniture,357.56,584.98

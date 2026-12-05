@@ -1,0 +1,601 @@
+customer_id,signup_date,acquisition_channel,region
+1,2023-11-01 00:00:00,Organic Search,South
+2,2023-10-22 00:00:00,Email,North
+3,2023-10-13 00:00:00,Paid Ads,Central
+4,2024-01-29 00:00:00,Email,East
+5,2023-07-16 00:00:00,Paid Ads,South
+6,2024-02-15 00:00:00,Referral,East
+7,2024-06-26 00:00:00,Email,West
+8,2023-11-14 00:00:00,Social Media,Central
+9,2024-07-14 00:00:00,Email,South
+10,2024-05-01 00:00:00,Organic Search,West
+11,2024-04-19 00:00:00,Social Media,East
+12,2024-07-07 00:00:00,Paid Ads,North
+13,2024-01-01 00:00:00,Email,West
+14,2024-04-11 00:00:00,Email,North
+15,2024-02-29 00:00:00,Organic Search,North
+16,2024-02-11 00:00:00,Email,West
+17,2024-08-18 00:00:00,Social Media,Central
+18,2024-04-04 00:00:00,Email,East
+19,2024-02-19 00:00:00,Paid Ads,North
+20,2023-10-30 00:00:00,Paid Ads,West
+21,2023-09-13 00:00:00,Social Media,Central
+22,2024-03-23 00:00:00,Email,North
+23,2024-04-08 00:00:00,Referral,West
+24,2023-07-13 00:00:00,Referral,Central
+25,2023-10-26 00:00:00,Referral,South
+26,2023-12-13 00:00:00,Referral,Central
+27,2023-07-10 00:00:00,Email,East
+28,2024-05-19 00:00:00,Paid Ads,North
+29,2023-10-05 00:00:00,Social Media,Central
+30,2023-11-15 00:00:00,Paid Ads,South
+31,2024-04-06 00:00:00,Email,South
+32,2024-01-31 00:00:00,Referral,East
+33,2024-09-30 00:00:00,Email,North
+34,2024-06-20 00:00:00,Organic Search,South
+35,2023-07-17 00:00:00,Organic Search,North
+36,2023-08-11 00:00:00,Referral,West
+37,2024-02-14 00:00:00,Email,Central
+38,2024-11-05 00:00:00,Paid Ads,South
+39,2023-10-14 00:00:00,Organic Search,West
+40,2024-10-30 00:00:00,Organic Search,North
+41,2023-09-10 00:00:00,Social Media,North
+42,2024-03-20 00:00:00,Paid Ads,West
+43,2024-01-13 00:00:00,Referral,North
+44,2024-10-05 00:00:00,Email,Central
+45,2023-07-25 00:00:00,Organic Search,South
+46,2024-08-29 00:00:00,Social Media,North
+47,2023-12-25 00:00:00,Unknown,West
+48,2024-04-06 00:00:00,Social Media,Central
+49,2024-11-19 00:00:00,Paid Ads,North
+50,2023-09-10 00:00:00,Referral,Central
+51,2023-12-18 00:00:00,Organic Search,South
+52,2023-09-18 00:00:00,Email,West
+53,2023-11-09 00:00:00,Email,Central
+54,2023-10-01 00:00:00,Social Media,East
+55,2024-04-02 00:00:00,Paid Ads,East
+56,2024-08-18 00:00:00,Paid Ads,East
+57,2023-09-22 00:00:00,Organic Search,North
+58,2023-09-23 00:00:00,Email,East
+59,2023-09-18 00:00:00,Paid Ads,Central
+60,2024-05-14 00:00:00,Email,Central
+61,2023-07-18 00:00:00,Email,South
+62,2024-04-05 00:00:00,Organic Search,South
+63,2024-04-13 00:00:00,Referral,South
+64,2024-04-05 00:00:00,Email,North
+65,2023-10-12 00:00:00,Social Media,East
+66,2023-11-20 00:00:00,Referral,West
+67,2023-07-19 00:00:00,Organic Search,South
+68,2023-08-15 00:00:00,Referral,South
+69,2023-08-21 00:00:00,Referral,North
+70,2024-07-10 00:00:00,Paid Ads,East
+71,2024-08-29 00:00:00,Email,South
+72,2023-12-23 00:00:00,Paid Ads,East
+73,2024-09-03 00:00:00,Paid Ads,North
+74,2024-08-04 00:00:00,Organic Search,West
+75,2024-07-02 00:00:00,Referral,South
+76,2023-08-03 00:00:00,Paid Ads,North
+77,2024-04-20 00:00:00,Referral,Central
+78,2024-06-13 00:00:00,Organic Search,South
+79,2024-04-06 00:00:00,Organic Search,East
+80,2024-09-28 00:00:00,Email,Central
+81,2024-01-20 00:00:00,Unknown,West
+82,2023-07-11 00:00:00,Email,South
+83,2024-07-16 00:00:00,Social Media,East
+84,2024-05-26 00:00:00,Organic Search,East
+85,2024-08-31 00:00:00,Referral,South
+86,2024-01-22 00:00:00,Social Media,South
+87,2024-05-13 00:00:00,Social Media,East
+88,2024-02-10 00:00:00,Social Media,East
+89,2024-10-28 00:00:00,Social Media,West
+90,2023-12-30 00:00:00,Organic Search,Central
+91,2024-06-17 00:00:00,Organic Search,East
+92,2024-02-25 00:00:00,Paid Ads,West
+93,2023-09-22 00:00:00,Social Media,South
+94,2024-08-06 00:00:00,Social Media,North
+95,2023-10-27 00:00:00,Social Media,Central
+96,2024-10-27 00:00:00,Organic Search,North
+97,2024-10-19 00:00:00,Paid Ads,Central
+98,2024-05-29 00:00:00,Social Media,Central
+99,2024-09-18 00:00:00,Email,West
+100,2024-10-12 00:00:00,Referral,East
+101,2024-12-24 00:00:00,Social Media,North
+102,2024-04-27 00:00:00,Paid Ads,Central
+103,2023-09-30 00:00:00,Paid Ads,South
+104,2024-02-14 00:00:00,Organic Search,West
+105,2024-09-07 00:00:00,Organic Search,Central
+106,2023-07-30 00:00:00,Email,East
+107,2024-05-10 00:00:00,Social Media,West
+108,2024-02-20 00:00:00,Social Media,North
+109,2024-08-11 00:00:00,Referral,South
+110,2024-10-30 00:00:00,Paid Ads,West
+111,2023-08-06 00:00:00,Organic Search,West
+112,2024-01-12 00:00:00,Organic Search,West
+113,2024-06-08 00:00:00,Referral,West
+114,2024-03-24 00:00:00,Organic Search,North
+115,2024-07-02 00:00:00,Paid Ads,North
+116,2023-08-10 00:00:00,Paid Ads,South
+117,2024-03-10 00:00:00,Paid Ads,South
+118,2024-10-28 00:00:00,Referral,Central
+119,2023-11-04 00:00:00,Paid Ads,North
+120,2024-05-24 00:00:00,Email,West
+121,2024-01-29 00:00:00,Organic Search,South
+122,2023-10-22 00:00:00,Referral,North
+123,2023-08-21 00:00:00,Referral,North
+124,2024-12-09 00:00:00,Unknown,West
+125,2024-11-22 00:00:00,Organic Search,West
+126,2023-12-13 00:00:00,Social Media,East
+127,2024-11-16 00:00:00,Social Media,East
+128,2024-06-04 00:00:00,Paid Ads,West
+129,2024-03-15 00:00:00,Social Media,East
+130,2023-08-08 00:00:00,Social Media,South
+131,2024-07-07 00:00:00,Referral,East
+132,2023-07-20 00:00:00,Email,West
+133,2024-11-21 00:00:00,Email,West
+134,2024-10-10 00:00:00,Organic Search,South
+135,2024-05-18 00:00:00,Email,East
+136,2024-09-17 00:00:00,Email,East
+137,2024-05-18 00:00:00,Referral,East
+138,2023-11-09 00:00:00,Email,South
+139,2024-02-16 00:00:00,Social Media,Central
+140,2024-04-24 00:00:00,Organic Search,East
+141,2024-01-09 00:00:00,Unknown,Central
+142,2023-11-16 00:00:00,Unknown,North
+143,2024-05-04 00:00:00,Paid Ads,North
+144,2023-07-22 00:00:00,Email,East
+145,2024-01-14 00:00:00,Organic Search,North
+146,2023-09-14 00:00:00,Social Media,North
+147,2023-12-12 00:00:00,Paid Ads,North
+148,2024-03-20 00:00:00,Organic Search,Central
+149,2024-02-26 00:00:00,Email,East
+150,2024-09-21 00:00:00,Referral,North
+151,2024-02-07 00:00:00,Paid Ads,South
+152,2024-01-03 00:00:00,Email,West
+153,2024-11-02 00:00:00,Unknown,East
+154,2024-04-24 00:00:00,Social Media,East
+155,2024-01-28 00:00:00,Social Media,South
+156,2024-04-07 00:00:00,Paid Ads,East
+157,2024-04-30 00:00:00,Social Media,West
+158,2024-04-13 00:00:00,Email,Central
+159,2023-08-19 00:00:00,Social Media,North
+160,2023-10-11 00:00:00,Paid Ads,Central
+161,2023-07-31 00:00:00,Referral,South
+162,2024-11-02 00:00:00,Email,South
+163,2024-09-28 00:00:00,Social Media,West
+164,2024-06-15 00:00:00,Referral,East
+165,2024-09-03 00:00:00,Social Media,Central
+166,2023-08-16 00:00:00,Social Media,North
+167,2024-08-26 00:00:00,Email,Central
+168,2024-10-25 00:00:00,Social Media,Central
+169,2024-12-01 00:00:00,Social Media,Central
+170,2023-11-21 00:00:00,Referral,North
+171,2023-08-08 00:00:00,Email,East
+172,2023-07-24 00:00:00,Email,North
+173,2024-10-24 00:00:00,Organic Search,East
+174,2024-12-12 00:00:00,Referral,West
+175,2024-03-15 00:00:00,Social Media,Central
+176,2024-12-11 00:00:00,Paid Ads,West
+177,2024-06-22 00:00:00,Email,East
+178,2024-11-22 00:00:00,Paid Ads,East
+179,2024-07-30 00:00:00,Social Media,South
+180,2024-08-05 00:00:00,Paid Ads,East
+181,2024-11-05 00:00:00,Social Media,South
+182,2024-11-28 00:00:00,Organic Search,East
+183,2023-10-20 00:00:00,Social Media,North
+184,2023-12-04 00:00:00,Social Media,North
+185,2024-11-01 00:00:00,Referral,North
+186,2024-06-10 00:00:00,Email,West
+187,2023-08-15 00:00:00,Email,East
+188,2024-02-27 00:00:00,Organic Search,North
+189,2024-10-06 00:00:00,Paid Ads,North
+190,2024-06-06 00:00:00,Organic Search,South
+191,2024-03-16 00:00:00,Email,South
+192,2023-12-31 00:00:00,Paid Ads,Central
+193,2024-03-12 00:00:00,Social Media,West
+194,2024-03-26 00:00:00,Social Media,West
+195,2024-04-29 00:00:00,Email,East
+196,2024-05-11 00:00:00,Social Media,East
+197,2024-01-29 00:00:00,Social Media,West
+198,2024-07-11 00:00:00,Email,North
+199,2024-08-18 00:00:00,Unknown,North
+200,2024-11-29 00:00:00,Referral,East
+201,2024-02-19 00:00:00,Paid Ads,South
+202,2023-10-17 00:00:00,Organic Search,Central
+203,2024-07-17 00:00:00,Paid Ads,West
+204,2024-01-05 00:00:00,Paid Ads,East
+205,2024-12-04 00:00:00,Referral,West
+206,2024-05-07 00:00:00,Referral,North
+207,2023-12-01 00:00:00,Paid Ads,West
+208,2024-07-18 00:00:00,Organic Search,Central
+209,2023-11-13 00:00:00,Social Media,East
+210,2024-08-03 00:00:00,Referral,North
+211,2024-06-09 00:00:00,Email,West
+212,2024-05-14 00:00:00,Social Media,North
+213,2024-05-16 00:00:00,Social Media,Central
+214,2023-11-25 00:00:00,Social Media,Central
+215,2024-09-11 00:00:00,Email,West
+216,2023-10-19 00:00:00,Social Media,East
+217,2023-08-12 00:00:00,Referral,South
+218,2024-07-15 00:00:00,Organic Search,East
+219,2023-09-10 00:00:00,Social Media,West
+220,2023-10-11 00:00:00,Paid Ads,North
+221,2023-08-30 00:00:00,Referral,Central
+222,2024-02-05 00:00:00,Organic Search,Central
+223,2024-02-16 00:00:00,Paid Ads,Central
+224,2023-07-12 00:00:00,Referral,South
+225,2024-03-22 00:00:00,Paid Ads,South
+226,2023-07-25 00:00:00,Referral,East
+227,2023-07-26 00:00:00,Paid Ads,West
+228,2024-12-29 00:00:00,Organic Search,East
+229,2024-12-16 00:00:00,Email,Central
+230,2023-08-23 00:00:00,Email,North
+231,2023-09-10 00:00:00,Social Media,North
+232,2024-11-23 00:00:00,Social Media,Central
+233,2023-12-08 00:00:00,Organic Search,Central
+234,2024-06-06 00:00:00,Social Media,West
+235,2024-12-08 00:00:00,Email,North
+236,2024-02-15 00:00:00,Social Media,East
+237,2024-10-16 00:00:00,Social Media,West
+238,2024-05-25 00:00:00,Referral,West
+239,2023-09-16 00:00:00,Organic Search,North
+240,2024-07-25 00:00:00,Paid Ads,Central
+241,2024-06-11 00:00:00,Organic Search,West
+242,2023-08-31 00:00:00,Referral,Central
+243,2024-12-10 00:00:00,Paid Ads,North
+244,2024-07-02 00:00:00,Email,Central
+245,2024-02-26 00:00:00,Social Media,Central
+246,2023-08-05 00:00:00,Email,East
+247,2023-08-08 00:00:00,Paid Ads,East
+248,2024-07-03 00:00:00,Organic Search,West
+249,2023-09-19 00:00:00,Paid Ads,North
+250,2024-02-15 00:00:00,Social Media,East
+251,2024-05-24 00:00:00,Referral,North
+252,2023-09-01 00:00:00,Paid Ads,North
+253,2024-04-13 00:00:00,Social Media,West
+254,2024-09-06 00:00:00,Referral,East
+255,2024-09-22 00:00:00,Organic Search,West
+256,2024-12-30 00:00:00,Unknown,West
+257,2023-09-04 00:00:00,Organic Search,South
+258,2024-03-27 00:00:00,Referral,West
+259,2024-01-05 00:00:00,Paid Ads,Central
+260,2024-07-06 00:00:00,Organic Search,West
+261,2023-07-29 00:00:00,Social Media,Central
+262,2024-09-21 00:00:00,Email,East
+263,2023-11-04 00:00:00,Unknown,East
+264,2024-01-01 00:00:00,Email,East
+265,2023-10-08 00:00:00,Social Media,Central
+266,2024-08-23 00:00:00,Email,East
+267,2024-02-21 00:00:00,Referral,North
+268,2024-12-13 00:00:00,Paid Ads,South
+269,2024-03-07 00:00:00,Organic Search,Central
+270,2023-12-13 00:00:00,Organic Search,West
+271,2024-10-27 00:00:00,Email,Central
+272,2024-06-04 00:00:00,Referral,West
+273,2024-05-15 00:00:00,Referral,North
+274,2024-05-22 00:00:00,Social Media,East
+275,2023-09-26 00:00:00,Organic Search,West
+276,2023-08-21 00:00:00,Social Media,South
+277,2024-06-03 00:00:00,Email,North
+278,2024-10-13 00:00:00,Organic Search,North
+279,2024-12-07 00:00:00,Unknown,West
+280,2024-10-01 00:00:00,Email,East
+281,2024-04-24 00:00:00,Social Media,Central
+282,2023-09-01 00:00:00,Referral,West
+283,2024-04-25 00:00:00,Referral,Central
+284,2023-12-10 00:00:00,Referral,East
+285,2024-05-22 00:00:00,Social Media,North
+286,2024-05-22 00:00:00,Email,South
+287,2024-12-30 00:00:00,Organic Search,East
+288,2023-07-28 00:00:00,Referral,East
+289,2024-11-18 00:00:00,Paid Ads,North
+290,2024-05-07 00:00:00,Organic Search,Central
+291,2023-08-17 00:00:00,Referral,Central
+292,2024-07-29 00:00:00,Paid Ads,Central
+293,2023-12-26 00:00:00,Unknown,East
+294,2024-03-09 00:00:00,Social Media,West
+295,2024-03-05 00:00:00,Email,West
+296,2024-01-24 00:00:00,Referral,West
+297,2024-10-24 00:00:00,Referral,West
+298,2023-12-22 00:00:00,Paid Ads,East
+299,2023-09-01 00:00:00,Social Media,North
+300,2024-12-19 00:00:00,Organic Search,East
+301,2024-10-12 00:00:00,Email,South
+302,2024-10-13 00:00:00,Referral,West
+303,2024-12-05 00:00:00,Referral,East
+304,2024-02-24 00:00:00,Organic Search,East
+305,2023-12-06 00:00:00,Unknown,West
+306,2023-11-29 00:00:00,Social Media,North
+307,2023-07-29 00:00:00,Referral,Central
+308,2024-12-31 00:00:00,Social Media,East
+309,2023-11-11 00:00:00,Organic Search,Central
+310,2024-10-20 00:00:00,Organic Search,Central
+311,2023-07-26 00:00:00,Email,East
+312,2024-09-21 00:00:00,Organic Search,West
+313,2024-01-17 00:00:00,Organic Search,Central
+314,2024-12-10 00:00:00,Email,West
+315,2023-08-23 00:00:00,Social Media,North
+316,2024-07-09 00:00:00,Organic Search,North
+317,2024-06-14 00:00:00,Unknown,Central
+318,2024-06-20 00:00:00,Paid Ads,West
+319,2024-01-12 00:00:00,Paid Ads,West
+320,2023-08-16 00:00:00,Referral,North
+321,2024-05-28 00:00:00,Referral,Central
+322,2024-11-05 00:00:00,Unknown,South
+323,2024-04-27 00:00:00,Referral,East
+324,2024-04-14 00:00:00,Organic Search,West
+325,2024-10-02 00:00:00,Social Media,West
+326,2024-07-20 00:00:00,Email,West
+327,2023-09-28 00:00:00,Social Media,Central
+328,2024-05-05 00:00:00,Referral,East
+329,2024-05-18 00:00:00,Social Media,West
+330,2024-07-03 00:00:00,Unknown,East
+331,2024-09-27 00:00:00,Referral,North
+332,2023-09-24 00:00:00,Social Media,South
+333,2023-08-10 00:00:00,Paid Ads,West
+334,2023-08-14 00:00:00,Paid Ads,East
+335,2024-07-14 00:00:00,Social Media,South
+336,2024-10-12 00:00:00,Referral,Central
+337,2023-11-27 00:00:00,Email,East
+338,2024-03-21 00:00:00,Unknown,South
+339,2024-12-02 00:00:00,Email,East
+340,2024-04-01 00:00:00,Social Media,West
+341,2024-01-30 00:00:00,Organic Search,South
+342,2024-10-07 00:00:00,Organic Search,East
+343,2024-06-29 00:00:00,Organic Search,East
+344,2023-12-18 00:00:00,Paid Ads,North
+345,2024-01-31 00:00:00,Paid Ads,East
+346,2024-07-21 00:00:00,Social Media,Central
+347,2023-10-06 00:00:00,Organic Search,West
+348,2024-12-29 00:00:00,Social Media,North
+349,2023-11-15 00:00:00,Referral,Central
+350,2024-06-26 00:00:00,Paid Ads,Central
+351,2024-01-12 00:00:00,Paid Ads,North
+352,2023-11-14 00:00:00,Email,East
+353,2024-02-25 00:00:00,Referral,East
+354,2023-09-28 00:00:00,Referral,East
+355,2023-11-15 00:00:00,Referral,South
+356,2023-12-14 00:00:00,Paid Ads,Central
+357,2024-06-19 00:00:00,Unknown,North
+358,2023-10-01 00:00:00,Organic Search,East
+359,2024-02-10 00:00:00,Email,West
+360,2024-05-01 00:00:00,Referral,West
+361,2024-05-09 00:00:00,Social Media,West
+362,2024-09-07 00:00:00,Social Media,South
+363,2024-05-25 00:00:00,Referral,West
+364,2023-11-20 00:00:00,Referral,South
+365,2024-10-29 00:00:00,Organic Search,North
+366,2023-08-30 00:00:00,Referral,West
+367,2024-03-20 00:00:00,Paid Ads,East
+368,2024-01-20 00:00:00,Paid Ads,West
+369,2024-05-20 00:00:00,Unknown,West
+370,2024-12-08 00:00:00,Social Media,East
+371,2023-08-28 00:00:00,Organic Search,West
+372,2024-04-27 00:00:00,Unknown,North
+373,2024-09-23 00:00:00,Paid Ads,West
+374,2024-07-18 00:00:00,Organic Search,South
+375,2024-07-15 00:00:00,Email,West
+376,2024-04-21 00:00:00,Email,North
+377,2024-08-16 00:00:00,Referral,East
+378,2023-12-04 00:00:00,Paid Ads,North
+379,2023-08-25 00:00:00,Organic Search,West
+380,2024-12-22 00:00:00,Social Media,South
+381,2024-06-09 00:00:00,Email,Central
+382,2024-05-11 00:00:00,Email,Central
+383,2024-11-22 00:00:00,Email,East
+384,2024-06-13 00:00:00,Organic Search,North
+385,2024-11-06 00:00:00,Referral,Central
+386,2024-02-28 00:00:00,Organic Search,Central
+387,2024-08-02 00:00:00,Paid Ads,Central
+388,2023-10-30 00:00:00,Unknown,East
+389,2024-09-10 00:00:00,Paid Ads,Central
+390,2024-11-03 00:00:00,Organic Search,Central
+391,2024-06-06 00:00:00,Social Media,South
+392,2024-10-22 00:00:00,Email,East
+393,2024-11-16 00:00:00,Paid Ads,East
+394,2024-02-25 00:00:00,Referral,West
+395,2024-05-29 00:00:00,Social Media,East
+396,2024-04-29 00:00:00,Organic Search,West
+397,2024-06-27 00:00:00,Paid Ads,North
+398,2024-06-28 00:00:00,Social Media,South
+399,2024-02-01 00:00:00,Email,East
+400,2023-11-27 00:00:00,Organic Search,South
+401,2023-08-30 00:00:00,Email,North
+402,2024-09-05 00:00:00,Referral,South
+403,2023-07-15 00:00:00,Email,West
+404,2024-11-09 00:00:00,Paid Ads,East
+405,2023-09-08 00:00:00,Organic Search,North
+406,2024-01-05 00:00:00,Social Media,North
+407,2024-08-19 00:00:00,Social Media,East
+408,2023-08-17 00:00:00,Organic Search,East
+409,2024-04-26 00:00:00,Social Media,West
+410,2023-11-24 00:00:00,Email,North
+411,2024-06-12 00:00:00,Paid Ads,South
+412,2023-07-24 00:00:00,Referral,South
+413,2024-01-05 00:00:00,Email,West
+414,2024-12-18 00:00:00,Referral,South
+415,2023-11-30 00:00:00,Social Media,East
+416,2024-08-05 00:00:00,Paid Ads,East
+417,2024-05-14 00:00:00,Email,East
+418,2024-03-07 00:00:00,Organic Search,South
+419,2024-08-28 00:00:00,Email,East
+420,2023-11-07 00:00:00,Referral,South
+421,2024-11-10 00:00:00,Paid Ads,East
+422,2024-09-07 00:00:00,Email,South
+423,2024-03-19 00:00:00,Email,West
+424,2024-12-31 00:00:00,Referral,North
+425,2024-12-08 00:00:00,Paid Ads,East
+426,2024-12-23 00:00:00,Social Media,Central
+427,2024-11-21 00:00:00,Organic Search,North
+428,2024-10-16 00:00:00,Paid Ads,North
+429,2024-10-25 00:00:00,Referral,North
+430,2024-02-18 00:00:00,Email,North
+431,2023-09-09 00:00:00,Organic Search,East
+432,2024-08-31 00:00:00,Paid Ads,West
+433,2024-07-27 00:00:00,Social Media,West
+434,2024-07-28 00:00:00,Organic Search,Central
+435,2023-11-23 00:00:00,Referral,West
+436,2023-11-17 00:00:00,Paid Ads,East
+437,2024-10-26 00:00:00,Email,South
+438,2024-03-19 00:00:00,Social Media,North
+439,2023-08-11 00:00:00,Social Media,North
+440,2024-03-12 00:00:00,Paid Ads,West
+441,2023-08-28 00:00:00,Paid Ads,South
+442,2024-02-17 00:00:00,Organic Search,South
+443,2024-05-31 00:00:00,Email,East
+444,2024-03-08 00:00:00,Referral,Central
+445,2024-02-21 00:00:00,Social Media,Central
+446,2024-01-05 00:00:00,Social Media,East
+447,2024-08-03 00:00:00,Email,South
+448,2024-05-12 00:00:00,Social Media,South
+449,2024-02-25 00:00:00,Referral,West
+450,2023-09-07 00:00:00,Email,Central
+451,2023-11-24 00:00:00,Social Media,North
+452,2024-10-12 00:00:00,Referral,South
+453,2023-08-31 00:00:00,Referral,North
+454,2023-09-22 00:00:00,Paid Ads,Central
+455,2024-02-17 00:00:00,Social Media,East
+456,2023-07-25 00:00:00,Paid Ads,North
+457,2024-11-11 00:00:00,Paid Ads,West
+458,2024-03-11 00:00:00,Email,West
+459,2024-07-11 00:00:00,Referral,West
+460,2024-10-29 00:00:00,Organic Search,East
+461,2024-02-03 00:00:00,Referral,South
+462,2023-12-06 00:00:00,Organic Search,Central
+463,2024-09-09 00:00:00,Referral,West
+464,2024-03-17 00:00:00,Social Media,East
+465,2024-03-29 00:00:00,Social Media,West
+466,2024-10-23 00:00:00,Paid Ads,South
+467,2024-11-21 00:00:00,Paid Ads,North
+468,2024-12-27 00:00:00,Organic Search,North
+469,2023-07-16 00:00:00,Social Media,North
+470,2023-12-11 00:00:00,Organic Search,North
+471,2024-11-15 00:00:00,Unknown,Central
+472,2024-09-03 00:00:00,Unknown,East
+473,2024-04-28 00:00:00,Organic Search,West
+474,2024-01-09 00:00:00,Organic Search,South
+475,2024-01-22 00:00:00,Email,East
+476,2024-08-19 00:00:00,Organic Search,Central
+477,2024-03-15 00:00:00,Paid Ads,North
+478,2023-08-11 00:00:00,Organic Search,West
+479,2023-09-05 00:00:00,Organic Search,West
+480,2024-06-13 00:00:00,Email,Central
+481,2023-08-22 00:00:00,Paid Ads,Central
+482,2024-11-07 00:00:00,Unknown,North
+483,2024-04-22 00:00:00,Email,East
+484,2023-07-26 00:00:00,Paid Ads,West
+485,2023-09-26 00:00:00,Referral,West
+486,2024-06-13 00:00:00,Social Media,North
+487,2024-12-03 00:00:00,Referral,North
+488,2024-06-22 00:00:00,Email,West
+489,2024-06-08 00:00:00,Organic Search,West
+490,2024-11-23 00:00:00,Paid Ads,West
+491,2024-01-16 00:00:00,Email,Central
+492,2024-05-07 00:00:00,Paid Ads,South
+493,2024-08-02 00:00:00,Paid Ads,North
+494,2023-10-11 00:00:00,Organic Search,East
+495,2023-10-22 00:00:00,Paid Ads,Central
+496,2024-12-15 00:00:00,Social Media,Central
+497,2023-10-13 00:00:00,Email,West
+498,2023-07-22 00:00:00,Referral,Central
+499,2024-03-14 00:00:00,Email,South
+500,2023-11-29 00:00:00,Referral,North
+501,2023-12-28 00:00:00,Social Media,North
+502,2024-07-13 00:00:00,Referral,West
+503,2024-01-26 00:00:00,Social Media,West
+504,2024-06-14 00:00:00,Email,West
+505,2024-06-16 00:00:00,Social Media,Central
+506,2023-11-26 00:00:00,Referral,South
+507,2024-11-11 00:00:00,Referral,East
+508,2024-05-03 00:00:00,Social Media,East
+509,2024-07-29 00:00:00,Referral,North
+510,2024-01-30 00:00:00,Email,Central
+511,2023-08-06 00:00:00,Social Media,East
+512,2023-09-18 00:00:00,Social Media,East
+513,2024-03-13 00:00:00,Referral,West
+514,2023-09-23 00:00:00,Social Media,West
+515,2024-12-09 00:00:00,Social Media,East
+516,2023-10-05 00:00:00,Organic Search,East
+517,2023-12-27 00:00:00,Unknown,West
+518,2024-06-13 00:00:00,Social Media,South
+519,2024-12-13 00:00:00,Email,South
+520,2024-10-08 00:00:00,Referral,Central
+521,2024-12-03 00:00:00,Paid Ads,North
+522,2024-05-07 00:00:00,Social Media,South
+523,2024-06-30 00:00:00,Referral,Central
+524,2024-11-15 00:00:00,Referral,West
+525,2024-05-31 00:00:00,Organic Search,North
+526,2023-08-02 00:00:00,Referral,South
+527,2024-03-15 00:00:00,Email,Central
+528,2024-09-18 00:00:00,Social Media,South
+529,2024-01-16 00:00:00,Social Media,South
+530,2024-10-12 00:00:00,Email,South
+531,2024-02-05 00:00:00,Referral,North
+532,2023-10-22 00:00:00,Email,West
+533,2023-11-03 00:00:00,Referral,East
+534,2024-08-10 00:00:00,Email,East
+535,2024-10-20 00:00:00,Email,East
+536,2023-10-04 00:00:00,Paid Ads,North
+537,2024-01-13 00:00:00,Referral,West
+538,2023-11-28 00:00:00,Email,Central
+539,2024-01-03 00:00:00,Email,South
+540,2024-05-27 00:00:00,Social Media,North
+541,2024-11-17 00:00:00,Paid Ads,Central
+542,2024-12-08 00:00:00,Social Media,West
+543,2024-11-21 00:00:00,Paid Ads,South
+544,2024-05-04 00:00:00,Organic Search,South
+545,2024-10-20 00:00:00,Email,Central
+546,2024-12-14 00:00:00,Organic Search,Central
+547,2024-07-19 00:00:00,Email,West
+548,2024-02-18 00:00:00,Social Media,South
+549,2024-05-09 00:00:00,Organic Search,North
+550,2024-10-01 00:00:00,Organic Search,Central
+551,2024-07-03 00:00:00,Email,South
+552,2024-02-06 00:00:00,Paid Ads,Central
+553,2024-04-22 00:00:00,Email,East
+554,2024-05-01 00:00:00,Email,North
+555,2023-11-25 00:00:00,Social Media,South
+556,2023-11-22 00:00:00,Paid Ads,South
+557,2024-08-15 00:00:00,Social Media,West
+558,2024-07-28 00:00:00,Social Media,North
+559,2024-08-25 00:00:00,Email,East
+560,2024-10-17 00:00:00,Social Media,North
+561,2024-10-21 00:00:00,Referral,West
+562,2024-02-18 00:00:00,Social Media,East
+563,2024-04-25 00:00:00,Referral,West
+564,2024-06-25 00:00:00,Unknown,West
+565,2023-07-26 00:00:00,Organic Search,West
+566,2023-07-10 00:00:00,Social Media,South
+567,2024-05-14 00:00:00,Paid Ads,North
+568,2024-07-13 00:00:00,Referral,South
+569,2023-09-01 00:00:00,Social Media,South
+570,2024-09-21 00:00:00,Organic Search,West
+571,2023-09-27 00:00:00,Paid Ads,West
+572,2023-07-19 00:00:00,Organic Search,West
+573,2023-11-22 00:00:00,Social Media,North
+574,2023-10-23 00:00:00,Referral,West
+575,2023-11-23 00:00:00,Paid Ads,Central
+576,2023-12-25 00:00:00,Social Media,South
+577,2024-09-03 00:00:00,Email,North
+578,2023-10-20 00:00:00,Paid Ads,West
+579,2024-07-03 00:00:00,Social Media,East
+580,2023-10-04 00:00:00,Paid Ads,Central
+581,2024-04-26 00:00:00,Organic Search,East
+582,2024-02-05 00:00:00,Email,West
+583,2024-05-07 00:00:00,Organic Search,South
+584,2024-11-27 00:00:00,Social Media,Central
+585,2023-09-20 00:00:00,Email,East
+586,2024-05-29 00:00:00,Paid Ads,West
+587,2024-07-18 00:00:00,Email,North
+588,2023-07-27 00:00:00,Email,North
+589,2023-09-09 00:00:00,Social Media,Central
+590,2024-09-07 00:00:00,Social Media,Central
+591,2023-12-13 00:00:00,Referral,South
+592,2023-12-16 00:00:00,Email,North
+593,2024-05-22 00:00:00,Social Media,North
+594,2024-03-16 00:00:00,Organic Search,Central
+595,2023-09-04 00:00:00,Referral,South
+596,2023-11-09 00:00:00,Organic Search,South
+597,2024-11-29 00:00:00,Referral,East
+598,2023-12-27 00:00:00,Referral,East
+599,2023-11-07 00:00:00,Organic Search,Central
+600,2023-09-13 00:00:00,Referral,North

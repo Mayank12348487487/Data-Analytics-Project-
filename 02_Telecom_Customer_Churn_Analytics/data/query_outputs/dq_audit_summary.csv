@@ -1,0 +1,7 @@
+check_name,affected_rows,resolution
+duplicate_customer_ids,25,Deduplicated via ROW_NUMBER() OVER (PARTITION BY customer_id)
+blank_total_charges_tenure_zero,16,Imputed to 0.0 (verified 100% have tenure_months = 0)
+blank_total_charges_tenure_gt_zero,0,Checked for anomalous missing billing on tenured accounts
+inconsistent_no_internet_labels,1385,"Normalized ""No internet service"" to ""No internet"" across add-on columns"
+orphan_support_tickets,0,Verified referential integrity against stg_customers
+duplicate_ticket_ids,0,Verified primary key uniqueness on tickets

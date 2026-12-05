@@ -1,0 +1,5 @@
+expression DataFolder = "c:/Users/HP/Desktop/Data Analytics Project/MY_DATA_ANALYTICS_PORTFOLIO/01_Retail_Sales_Profitability_Analytics/data/clean/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 0bc42ef9-f096-4fd1-be0c-492d088d791f
+
+	annotation PBI_ResultType = Text
+

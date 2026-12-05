@@ -1,0 +1,5 @@
+ship_mode,orders,valid_avg_ship_days
+Express,509,124.03
+Economy,505,126.72
+Standard,501,112.44
+Same Day,485,123.19

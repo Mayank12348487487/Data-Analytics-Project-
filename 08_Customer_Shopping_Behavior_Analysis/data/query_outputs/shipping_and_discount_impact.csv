@@ -1,0 +1,13 @@
+shipping_type,discount_applied,orders,avg_spend_usd,revenue_usd
+Free Shipping,No,397,61.12,24263.0
+2-Day Shipping,No,372,60.77,22605.0
+Express,No,367,60.72,22286.0
+2-Day Shipping,Yes,255,60.69,15475.0
+Store Pickup,No,365,60.5,22084.0
+Express,Yes,279,60.15,16781.0
+Free Shipping,Yes,278,59.4,16514.0
+Next Day Air,No,353,59.19,20894.0
+Store Pickup,Yes,285,59.11,16847.0
+Standard,Yes,285,58.58,16695.0
+Standard,No,369,58.37,21538.0
+Next Day Air,Yes,295,57.96,17099.0

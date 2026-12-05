@@ -1,0 +1,4 @@
+expression DataFolder = "c:/Users/HP/Desktop/Data Analytics Project/MY_DATA_ANALYTICS_PORTFOLIO/14_Supply_Chain_Inventory_Optimization/data/clean/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 400ac457-f03f-4285-9734-4daf30a957f0
+
+	annotation PBI_ResultType = Text

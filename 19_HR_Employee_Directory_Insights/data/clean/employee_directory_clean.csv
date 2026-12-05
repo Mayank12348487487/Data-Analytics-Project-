@@ -1,0 +1,101 @@
+employee_id,first_name,last_name,department,job_title,hire_date,salary,email,city,is_active
+1,Jane,Brown,Sales,Coordinator,2024-05-02,47185,emp1@company.com,Chicago,1
+2,John,Martinez,Operations,Director,2019-10-19,98704,emp2@company.com,Los Angeles,1
+3,David,Martinez,Operations,Director,2024-01-21,74099,emp3@company.com,Philadelphia,1
+4,Sarah,Jones,Sales,Manager,2022-01-15,43571,emp4@company.com,Chicago,0
+5,Sarah,Wilson,Marketing,Analyst,2022-12-03,73044,emp5@company.com,Los Angeles,1
+6,Michael,Miller,Sales,Director,2022-09-04,86214,emp6@company.com,Philadelphia,1
+7,Jane,Wilson,Sales,Analyst,2022-03-22,96228,emp7@company.com,Houston,1
+8,Robert,Miller,IT,Manager,2019-02-19,83984,emp8@company.com,Phoenix,0
+9,Jane,Garcia,Sales,Analyst,2022-03-21,75774,emp9@company.com,Philadelphia,1
+10,Olivia,Brown,Finance,Director,2023-02-06,37568,emp10@company.com,Houston,1
+11,James,Williams,Marketing,Analyst,2020-12-17,97592,emp11@company.com,Phoenix,1
+12,John,Martinez,IT,Associate,2020-11-20,102563,emp12@company.com,New York,1
+13,John,Davis,Operations,Manager,2023-04-04,37695,emp13@company.com,New York,1
+14,Jane,Johnson,HR,Coordinator,2020-06-07,83190,emp14@company.com,New York,1
+15,Sarah,Smith,Marketing,Analyst,2020-10-19,40258,emp15@company.com,Philadelphia,0
+16,Sarah,Johnson,Finance,Director,2021-07-10,74504,emp16@company.com,Los Angeles,1
+17,Robert,Williams,Marketing,Manager,2020-10-20,68159,emp17@company.com,Phoenix,0
+18,Olivia,Williams,Operations,Director,2022-05-31,48986,emp18@company.com,New York,1
+19,John,Miller,Finance,Director,2022-09-11,96858,emp19@company.com,Chicago,1
+20,Robert,Wilson,Finance,Analyst,2020-09-18,47666,emp20@company.com,Phoenix,1
+21,Sarah,Johnson,HR,Director,2018-02-22,73660,emp21@company.com,Phoenix,0
+22,Robert,Miller,Marketing,Analyst,2021-05-19,38561,emp22@company.com,Los Angeles,0
+23,James,Miller,HR,Coordinator,2018-02-08,61854,emp23@company.com,Houston,1
+24,Sarah,Wilson,HR,Associate,2024-09-09,99505,emp24@company.com,Los Angeles,1
+25,Emma,Davis,Marketing,Director,2021-05-15,87251,emp25@company.com,New York,0
+26,Olivia,Martinez,Sales,Director,2018-12-18,57662,emp26@company.com,Chicago,1
+27,David,Jones,Sales,Director,2021-02-20,43392,emp27@company.com,Chicago,1
+28,John,Martinez,Operations,Specialist,2023-08-12,65535,emp28@company.com,New York,1
+29,Michael,Smith,HR,Specialist,2021-05-16,113603,emp29@company.com,Chicago,1
+30,James,Johnson,IT,Manager,2024-09-19,87256,emp30@company.com,Los Angeles,0
+31,Emily,Martinez,HR,Associate,2021-05-20,70222,emp31@company.com,Philadelphia,1
+32,David,Jones,HR,Associate,2019-12-22,112373,emp32@company.com,Los Angeles,0
+33,Michael,Garcia,HR,Specialist,2024-05-08,114575,emp33@company.com,Philadelphia,0
+34,Sarah,Johnson,Operations,Manager,2023-09-27,119651,emp34@company.com,New York,0
+35,Emily,Jones,Sales,Specialist,2022-12-08,98335,emp35@company.com,Chicago,1
+36,Jane,Miller,Operations,Coordinator,2024-02-29,45965,emp36@company.com,Phoenix,0
+37,Jane,Williams,Operations,Manager,2020-07-12,59538,emp37@company.com,Houston,1
+38,James,Davis,Operations,Associate,2021-10-29,105592,emp38@company.com,Phoenix,1
+39,Jane,Smith,Sales,Associate,2022-10-15,43110,emp39@company.com,Philadelphia,1
+40,Emily,Jones,Sales,Specialist,2019-08-29,114309,emp40@company.com,Los Angeles,1
+41,Emily,Martinez,HR,Coordinator,2019-01-06,62266,emp41@company.com,Los Angeles,1
+42,Olivia,Williams,Operations,Specialist,2019-12-09,87992,emp42@company.com,Los Angeles,1
+43,David,Martinez,IT,Analyst,2024-03-23,117948,emp43@company.com,Los Angeles,1
+44,John,Johnson,Sales,Analyst,2022-01-27,41910,emp44@company.com,Houston,1
+45,Emma,Jones,Marketing,Coordinator,2021-12-25,35206,emp45@company.com,New York,1
+46,Robert,Martinez,Marketing,Director,2024-04-28,58419,emp46@company.com,Los Angeles,1
+47,Jane,Wilson,Marketing,Director,2024-06-16,85636,emp47@company.com,Philadelphia,1
+48,James,Brown,Finance,Analyst,2024-02-18,85015,emp48@company.com,Chicago,1
+49,Jane,Williams,HR,Analyst,2024-03-13,89268,emp49@company.com,Houston,1
+50,Robert,Garcia,Marketing,Director,2019-10-09,53141,emp50@company.com,Philadelphia,0
+51,David,Williams,HR,Manager,2018-05-07,115356,emp51@company.com,Philadelphia,1
+52,Olivia,Martinez,Marketing,Director,2019-10-22,106910,emp52@company.com,Los Angeles,0
+53,Emily,Martinez,IT,Specialist,2019-07-20,91044,emp53@company.com,Chicago,0
+54,Olivia,Smith,HR,Manager,2018-08-22,102214,emp54@company.com,Los Angeles,1
+55,Sarah,Wilson,Marketing,Specialist,2021-10-30,68827,emp55@company.com,Philadelphia,0
+56,Jane,Garcia,Sales,Analyst,2018-02-09,90820,emp56@company.com,New York,0
+57,John,Davis,HR,Manager,2019-06-02,97623,emp57@company.com,Houston,0
+58,Sarah,Smith,Finance,Specialist,2020-03-04,116734,emp58@company.com,New York,1
+59,David,Johnson,Sales,Specialist,2022-10-15,110450,emp59@company.com,Houston,1
+60,Jane,Garcia,Sales,Manager,2023-11-28,57299,emp60@company.com,Los Angeles,1
+61,Sarah,Jones,Operations,Coordinator,2018-05-12,78585,emp61@company.com,Los Angeles,1
+62,Jane,Brown,Finance,Director,2024-06-19,99044,emp62@company.com,Houston,0
+63,James,Smith,Sales,Associate,2020-10-25,77557,emp63@company.com,Chicago,1
+64,David,Brown,Sales,Specialist,2022-09-06,84080,emp64@company.com,Chicago,1
+65,Emma,Wilson,Marketing,Director,2024-08-01,37693,emp65@company.com,Los Angeles,0
+66,Emily,Johnson,Marketing,Associate,2022-09-03,104163,emp66@company.com,Los Angeles,1
+67,Michael,Johnson,HR,Director,2020-03-09,60939,emp67@company.com,New York,1
+68,Emily,Davis,HR,Analyst,2019-03-13,83925,emp68@company.com,Philadelphia,1
+69,Emily,Johnson,HR,Associate,2023-02-09,77941,emp69@company.com,Los Angeles,0
+70,Sarah,Martinez,Marketing,Director,2018-09-24,56834,emp70@company.com,Houston,1
+71,David,Williams,HR,Specialist,2024-10-29,53047,emp71@company.com,Chicago,0
+72,Jane,Williams,Sales,Associate,2020-09-24,61105,emp72@company.com,Chicago,1
+73,Olivia,Davis,Marketing,Analyst,2020-10-13,110766,emp73@company.com,New York,0
+74,Michael,Martinez,HR,Manager,2024-05-10,50707,emp74@company.com,Chicago,0
+75,Robert,Williams,Sales,Specialist,2018-09-16,56976,emp75@company.com,Chicago,0
+76,Sarah,Jones,HR,Analyst,2022-04-06,79262,emp76@company.com,Philadelphia,1
+77,Michael,Martinez,IT,Analyst,2022-05-14,58776,emp77@company.com,Phoenix,0
+78,Emma,Wilson,HR,Associate,2022-01-20,65080,emp78@company.com,Houston,0
+79,James,Miller,IT,Director,2021-06-03,101842,emp79@company.com,Philadelphia,1
+80,David,Brown,HR,Manager,2019-09-02,96373,emp80@company.com,Phoenix,1
+81,Robert,Martinez,Operations,Specialist,2018-04-10,41776,emp81@company.com,Chicago,1
+82,Sarah,Brown,Operations,Specialist,2020-09-28,90016,emp82@company.com,New York,0
+83,Emily,Jones,Finance,Director,2020-09-12,44474,emp83@company.com,New York,1
+84,John,Miller,Operations,Manager,2022-10-26,93053,emp84@company.com,Chicago,1
+85,Sarah,Garcia,Operations,Associate,2023-06-01,56959,emp85@company.com,Los Angeles,0
+86,John,Davis,HR,Specialist,2024-05-19,40530,emp86@company.com,Phoenix,1
+87,Emily,Martinez,Marketing,Manager,2019-11-29,38748,emp87@company.com,Chicago,1
+88,James,Davis,Marketing,Associate,2021-07-16,48545,emp88@company.com,New York,1
+89,David,Johnson,IT,Associate,2019-01-30,101199,emp89@company.com,New York,1
+90,Jane,Brown,Marketing,Specialist,2019-02-26,69766,emp90@company.com,Phoenix,1
+91,Sarah,Brown,Sales,Director,2020-11-01,108530,emp91@company.com,Houston,1
+92,Olivia,Johnson,Finance,Coordinator,2024-02-27,96087,emp92@company.com,Chicago,1
+93,Emily,Garcia,Operations,Specialist,2021-03-22,103840,emp93@company.com,Philadelphia,1
+94,Sarah,Smith,Finance,Analyst,2019-09-30,89384,emp94@company.com,Chicago,1
+95,Emma,Wilson,Sales,Analyst,2022-05-12,86005,emp95@company.com,Houston,1
+96,James,Martinez,Operations,Associate,2019-11-11,81576,emp96@company.com,Phoenix,0
+97,Emma,Brown,IT,Coordinator,2020-11-27,74353,emp97@company.com,Phoenix,1
+98,Michael,Wilson,Sales,Specialist,2023-05-28,97003,emp98@company.com,New York,1
+99,David,Brown,Sales,Analyst,2020-03-18,118211,emp99@company.com,Houston,1
+100,Michael,Smith,Finance,Analyst,2021-04-20,87733,emp100@company.com,Phoenix,0

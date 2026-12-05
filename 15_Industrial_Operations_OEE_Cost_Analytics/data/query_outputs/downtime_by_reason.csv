@@ -1,0 +1,7 @@
+downtime_reason,occurrences,total_downtime_mins,downtime_share_pct
+Operator Break,402,21156,20.12
+Changeover,398,20488,19.48
+Planned Maintenance,427,19084,18.15
+Mechanical Failure,349,18462,17.56
+Material Shortage,386,17324,16.48
+Unspecified,234,8637,8.21

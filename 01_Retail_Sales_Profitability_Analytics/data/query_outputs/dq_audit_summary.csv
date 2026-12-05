@@ -1,0 +1,8 @@
+check_name,affected_rows,resolution
+duplicate_order_ids,40,Deduplicated using ROW_NUMBER() OVER (PARTITION BY order_id)
+messy_region_formatting,60,Standardized via TRIM() and Title Case normalization
+null_discounts_in_order_items,35,Imputed to 0.0 (documented conservative assumption)
+orders_dated_before_customer_signup,1711,Retained for revenue accuracy; flagged and reconciled via effective_signup_date
+customers_with_zero_orders,2,Retained in dim_customer with is_active_buyer = 0
+orphan_order_items_without_order,0,Verified referential integrity
+orphan_orders_without_customer,0,Verified referential integrity

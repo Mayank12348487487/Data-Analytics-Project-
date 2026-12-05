@@ -1,0 +1,2 @@
+total_orders,ordering_customers,registered_customers,total_revenue_inr,avg_order_value_inr,on_time_delivery_pct,avg_delivery_minutes,avg_csat_rating,total_marketing_spend_inr,marketing_attributed_rev_inr,blended_roas
+5000,2172,2500,11009308.5,2201.86,69.4,4.44,3.34,16319838.24,32193407.37,1.97

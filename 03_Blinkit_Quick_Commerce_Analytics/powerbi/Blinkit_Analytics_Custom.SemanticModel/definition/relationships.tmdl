@@ -1,0 +1,19 @@
+relationship 0c968b5a-228a-4114-8b1c-0e4c0ed5058d
+	fromColumn: orders.customer_id
+	toColumn: customers.customer_id
+
+relationship 092740df-1f41-4c10-8ce4-8bddd83d64eb
+	fromColumn: order_items.order_id
+	toColumn: orders.order_id
+
+relationship a2abe88c-311a-46b7-b8a7-ac1b66140dfa
+	fromColumn: order_items.product_id
+	toColumn: products.product_id
+
+relationship 3d76697d-9e6f-4b7a-8b42-c638195f0e96
+	fromColumn: delivery.order_id
+	toColumn: orders.order_id
+
+relationship 556cdb2d-bf79-4eb7-9342-046a28f6a488
+	fromColumn: feedback.order_id
+	toColumn: orders.order_id

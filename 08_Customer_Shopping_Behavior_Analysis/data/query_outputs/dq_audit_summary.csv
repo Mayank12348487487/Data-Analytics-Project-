@@ -1,0 +1,4 @@
+check_name,row_count,notes
+total_rows,3900,"3,900 customer shopping rows"
+null_review_rating_raw,37,Imputed with category median in Python ETL
+duplicate_customer_id,0,Primary key uniqueness

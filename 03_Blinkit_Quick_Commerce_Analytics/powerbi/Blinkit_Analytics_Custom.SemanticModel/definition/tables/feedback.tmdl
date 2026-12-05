@@ -1,0 +1,85 @@
+table feedback
+	lineageTag: 0a78f18a-6ed8-4ef3-ba06-789736232262
+
+	column feedback_id
+		dataType: int64
+		formatString: 0
+		lineageTag: efcfbb29-20ac-4a6f-8dc3-12e361b50c53
+		summarizeBy: none
+		sourceColumn: feedback_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 23275625-5fc4-489b-a370-1b514e401e15
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column customer_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 463b25df-c6dd-4900-868c-89ed15eb75fd
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column rating
+		dataType: int64
+		formatString: 0
+		lineageTag: 8f95861f-adc2-4e58-8212-27862365a37a
+		summarizeBy: sum
+		sourceColumn: rating
+
+		annotation SummarizationSetBy = Automatic
+
+	column feedback_text
+		dataType: string
+		lineageTag: da52ef5b-ef0a-47ed-b95c-19e5a0d6c8c5
+		summarizeBy: none
+		sourceColumn: feedback_text
+
+		annotation SummarizationSetBy = Automatic
+
+	column feedback_category
+		dataType: string
+		lineageTag: c6b4871e-d39b-4795-927b-6f6f4664e1fd
+		summarizeBy: none
+		sourceColumn: feedback_category
+
+		annotation SummarizationSetBy = Automatic
+
+	column sentiment
+		dataType: string
+		lineageTag: f6cbcbff-3f33-4df4-8a93-bbdc842d7ba5
+		summarizeBy: none
+		sourceColumn: sentiment
+
+		annotation SummarizationSetBy = Automatic
+
+	column feedback_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 0a053455-d3ee-49dc-bc73-2cbca9a781c7
+		summarizeBy: none
+		sourceColumn: feedback_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition feedback = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "feedback_clean.csv"),[Delimiter=",", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"feedback_id", Int64.Type}, {"order_id", Int64.Type}, {"customer_id", Int64.Type}, {"rating", Int64.Type}, {"feedback_text", type text}, {"feedback_category", type text}, {"sentiment", type text}, {"feedback_date", type date}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,4 @@
+basket_type,orders,avg_order_revenue,avg_order_profit,margin_pct
+Non-Laptop Orders,7675,18883.0,2090.0,11.07
+Laptop Only (No Accessory),1173,115704.0,6781.0,5.86
+Laptop + Accessory Bundle,152,113516.0,4340.0,3.82

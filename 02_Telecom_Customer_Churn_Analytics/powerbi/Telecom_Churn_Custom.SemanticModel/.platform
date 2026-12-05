@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Telecom_Churn_Custom"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "45da1bd7-a001-4065-9ef2-5444e0d8e6c8"
+  }
+}

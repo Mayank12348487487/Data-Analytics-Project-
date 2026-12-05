@@ -1,0 +1,37 @@
+table _Measures
+	lineageTag: 5cef8162-5697-483a-9b0e-1fc1dc7b8462
+
+	measure 'Total TPV INR' = SUM(transactions[Amount])
+		formatString: #,0
+		lineageTag: 66e8d472-03a1-4459-b254-f1c9d02a84b3
+
+	measure 'Transactions' = COUNTROWS(transactions)
+		formatString: #,0
+		lineageTag: bef4bfbd-4638-49e8-a301-877226d57b90
+
+	measure 'Transacting Users' = DISTINCTCOUNT(transactions[User_ID])
+		formatString: #,0
+		lineageTag: 7a4a2de5-19dc-499d-895b-5088f856c9e7
+
+	measure 'Success Rate %' = DIVIDE(CALCULATE(COUNTROWS(transactions), transactions[Payment_Status] = "Successful"), COUNTROWS(transactions), 0)
+		formatString: 0.00%
+		lineageTag: 54673cf1-cf8d-40e7-813c-88c72d220927
+
+	measure 'Avg Ticket INR' = AVERAGE(transactions[Amount])
+		formatString: #,0
+		lineageTag: f524a767-d160-4a1f-859c-e5a47e94d626
+
+	column Column
+		formatString: 0
+		lineageTag: 188be7ce-904d-48b8-8acd-0a20e439749f
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = e8baf0c85bbf4a70a64d24fef611cedb

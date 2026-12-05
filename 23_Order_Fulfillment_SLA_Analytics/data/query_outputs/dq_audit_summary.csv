@@ -1,0 +1,4 @@
+check_name,row_count,notes
+orders_rows,2000,Total orders
+order_details_rows,5000,Total line items
+ship_before_order_anomalies,985,Synthetic anomaly: ship_date < order_date

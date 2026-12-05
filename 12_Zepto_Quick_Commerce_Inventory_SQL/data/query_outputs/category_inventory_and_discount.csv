@@ -1,0 +1,15 @@
+Category,sku_count,total_units_available,est_inventory_value_inr,avg_discount_pct,stockout_pct,total_weight_kg
+Munchies,514,2186,337369.0,7.16,12.45,1404.7
+Cooking Essentials,514,2186,337369.0,7.16,12.45,1404.7
+Personal Care,344,1458,270849.0,6.25,6.1,348.2
+Paan Corner,344,1458,270849.0,6.25,6.1,348.2
+Packaged Food,388,1521,224385.0,8.32,11.6,490.8
+Ice Cream & Desserts,388,1521,224385.0,8.32,11.6,490.8
+Chocolates & Candies,388,1521,224385.0,8.32,11.6,490.8
+Home & Cleaning,193,838,122661.0,5.7,9.84,373.2
+Health & Hygiene,97,425,64180.0,8.05,13.4,142.9
+"Dairy, Bread & Batter",129,485,55051.0,7.16,21.71,143.7
+Beverages,129,485,55051.0,7.16,21.71,143.7
+Biscuits,147,448,25007.6,8.24,28.57,84.4
+"Meats, Fish & Eggs",63,152,20693.0,11.03,19.05,48.0
+Fruits & Vegetables,93,275,10846.0,15.46,6.45,91.8

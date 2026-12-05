@@ -1,0 +1,4 @@
+check_name,row_count,notes
+total_plant_days,165,165 daily UCI sensor rows
+missing_influent_bod,16,Sensor gaps preserved as NULL (no fabrication)
+missing_effluent_bod,13,Sensor gaps preserved as NULL (no fabrication)

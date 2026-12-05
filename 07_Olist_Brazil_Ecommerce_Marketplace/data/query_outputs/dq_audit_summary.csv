@@ -1,0 +1,6 @@
+check_name,row_count,notes
+orders_rows,98666,Cleaned orders
+order_items_rows,112650,Cleaned order items
+customers_rows,99441,Cleaned customer records
+reviews_rows,98465,Cleaned review records
+missing_category_english,0,Products missing English category

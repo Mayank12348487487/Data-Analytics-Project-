@@ -1,0 +1,6 @@
+check_name,row_count,notes
+titles_count,8807,Unique show_id titles
+unknown_director,2634,Missing director metadata
+unknown_country,831,Missing country metadata
+genre_bridge_rows,19323,Exploded title-genre bridge rows
+country_bridge_rows,10845,Exploded title-country bridge rows

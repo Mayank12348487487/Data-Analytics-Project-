@@ -1,0 +1,49 @@
+table order_items
+	lineageTag: 29f0742d-1016-41ed-914b-3b95c62c9290
+
+	column order_id
+		dataType: int64
+		formatString: 0
+		lineageTag: e4006ff8-0fe2-419c-8dd0-4a7ec993a316
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column product_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 06e17d45-9c59-4c11-a18e-ce059dd0aaf4
+		summarizeBy: none
+		sourceColumn: product_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: da5343e0-c086-4786-a404-abbf7f04179e
+		summarizeBy: sum
+		sourceColumn: quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column unit_price
+		dataType: double
+		lineageTag: 6d19db22-23e3-4e5b-ba76-5ad8ab5e861f
+		summarizeBy: sum
+		sourceColumn: unit_price
+
+		annotation SummarizationSetBy = Automatic
+
+	partition order_items = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "order_items_clean.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"order_id", Int64.Type}, {"product_id", Int64.Type}, {"quantity", Int64.Type}, {"unit_price", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

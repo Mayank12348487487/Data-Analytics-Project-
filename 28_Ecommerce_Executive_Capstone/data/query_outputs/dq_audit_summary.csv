@@ -1,0 +1,6 @@
+check_name,row_count,notes
+customers_rows,5000,Registered customers
+products_rows,1000,Catalog SKUs
+orders_rows,20000,Total orders
+order_items_rows,50000,Order line items
+ship_before_order_anomalies,9938,Synthetic anomaly: ship_date < order_date

@@ -1,0 +1,49 @@
+table users
+	lineageTag: 501a9e63-9fe4-4e40-b826-918bc1f61ef0
+
+	column User_ID
+		dataType: string
+		lineageTag: 15301e58-d309-4562-ab8a-46a630ed7c3e
+		summarizeBy: none
+		sourceColumn: User_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Name
+		dataType: string
+		lineageTag: 590cbfd5-ccf2-413a-b2d6-9b8e7e979dfa
+		summarizeBy: none
+		sourceColumn: Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Age
+		dataType: double
+		lineageTag: 06772bcd-9ac8-44ab-a9ab-438cdb073529
+		summarizeBy: sum
+		sourceColumn: Age
+
+		annotation SummarizationSetBy = Automatic
+
+	column Join_Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: cc5d7eb2-5c30-4348-9262-72249377c9fc
+		summarizeBy: none
+		sourceColumn: Join_Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition users = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "phonepe_users_clean.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"User_ID", type text}, {"Name", type text}, {"Age", type number}, {"Join_Date", type date}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

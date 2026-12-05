@@ -1,0 +1,9 @@
+internet_service,addon_count,customers,churn_rate_pct,avg_tenure_months
+DSL,0,534,16.48,30.1
+DSL,1,924,18.83,29.6
+DSL,2,486,14.2,28.7
+DSL,3,81,14.81,26.6
+Fiber optic,0,733,43.38,28.9
+Fiber optic,1,1165,39.74,29.1
+Fiber optic,2,599,32.39,30.1
+Fiber optic,3,98,21.43,28.5

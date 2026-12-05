@@ -1,0 +1,193 @@
+table amazon_sales
+	lineageTag: 1ad72c77-1438-4e52-b016-914cbd2ef17e
+
+	column 'Order ID'
+		dataType: string
+		lineageTag: 2327a937-e1f0-404e-9d0a-bb7704345875
+		summarizeBy: none
+		sourceColumn: Order ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: string
+		lineageTag: 26e9635a-3fb0-4e27-90ea-3d91ab262267
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column Status
+		dataType: string
+		lineageTag: eed785db-2d4b-44c3-8e05-128182bf0802
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column Fulfilment
+		dataType: string
+		lineageTag: 67b69914-56d6-4f84-ba13-e6e382adf484
+		summarizeBy: none
+		sourceColumn: Fulfilment
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sales Channel'
+		dataType: string
+		lineageTag: df7e9a87-74e0-45af-b318-684c7892326b
+		summarizeBy: none
+		sourceColumn: Sales Channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column ship-service-level
+		dataType: string
+		lineageTag: 0f1085ce-b64d-4f02-ad67-e65cc6766755
+		summarizeBy: none
+		sourceColumn: ship-service-level
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: ffb1d701-ba3d-4b5c-9128-3f25172cda87
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Size
+		dataType: string
+		lineageTag: a3e9487b-4a1d-44a9-a90e-6cd985f89193
+		summarizeBy: none
+		sourceColumn: Size
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Courier Status'
+		dataType: string
+		lineageTag: d3833d34-0b69-4339-8389-00e2a8155dc6
+		summarizeBy: none
+		sourceColumn: Courier Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column Qty
+		dataType: int64
+		formatString: 0
+		lineageTag: a496a65f-1312-4bb8-8c2c-e8ee3966ee48
+		summarizeBy: sum
+		sourceColumn: Qty
+
+		annotation SummarizationSetBy = Automatic
+
+	column currency
+		dataType: string
+		lineageTag: 30dbc72b-6048-4ea1-874c-62476339846d
+		summarizeBy: none
+		sourceColumn: currency
+
+		annotation SummarizationSetBy = Automatic
+
+	column Amount
+		dataType: double
+		lineageTag: 55d3bfcc-db91-47cb-b391-8e1dbc0a36d5
+		summarizeBy: sum
+		sourceColumn: Amount
+
+		annotation SummarizationSetBy = Automatic
+
+	column ship-city
+		dataType: string
+		lineageTag: aa327cdc-24dd-4d4e-b584-3c07bbeccf68
+		summarizeBy: none
+		sourceColumn: ship-city
+
+		annotation SummarizationSetBy = Automatic
+
+	column ship-state
+		dataType: string
+		lineageTag: bbc63b75-36ab-44ce-9122-677a23713249
+		summarizeBy: none
+		sourceColumn: ship-state
+
+		annotation SummarizationSetBy = Automatic
+
+	column ship-postal-code
+		dataType: double
+		lineageTag: c118ad9b-312e-4922-bb59-1d7208f6fc8a
+		summarizeBy: sum
+		sourceColumn: ship-postal-code
+
+		annotation SummarizationSetBy = Automatic
+
+	column ship-country
+		dataType: string
+		lineageTag: f2bdee76-7a64-49d4-8aab-6ddecf246cc8
+		summarizeBy: none
+		sourceColumn: ship-country
+
+		annotation SummarizationSetBy = Automatic
+
+	column B2B
+		dataType: int64
+		formatString: 0
+		lineageTag: 9437eee5-8b36-455d-99ca-51f41646fe88
+		summarizeBy: none
+		sourceColumn: B2B
+
+		annotation SummarizationSetBy = Automatic
+
+	column fulfilled-by
+		dataType: string
+		lineageTag: ea5b6c5a-5afd-4ccc-8315-ae0fbff87978
+		summarizeBy: none
+		sourceColumn: fulfilled-by
+
+		annotation SummarizationSetBy = Automatic
+
+	column ship_state
+		dataType: string
+		lineageTag: 48846c62-37bd-451b-be11-c315f545e227
+		summarizeBy: none
+		sourceColumn: ship_state
+
+		annotation SummarizationSetBy = Automatic
+
+	column ship_city
+		dataType: string
+		lineageTag: 4c4be3ad-9b6a-43cf-b22e-3c4ce497621e
+		summarizeBy: none
+		sourceColumn: ship_city
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_dt
+		dataType: string
+		lineageTag: e568712b-ff57-45ae-9e96-f6e2aa8ec9ec
+		summarizeBy: none
+		sourceColumn: order_dt
+
+		annotation SummarizationSetBy = Automatic
+
+	column year_month
+		dataType: string
+		lineageTag: 0621aac3-0c33-4d3e-89d1-17105a54d37c
+		summarizeBy: none
+		sourceColumn: year_month
+
+		annotation SummarizationSetBy = Automatic
+
+	partition amazon_sales = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "amazon_india_clean.csv"),[Delimiter=",", Columns=22, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Order ID", type text}, {"Date", type text}, {"Status", type text}, {"Fulfilment", type text}, {"Sales Channel", type text}, {"ship-service-level", type text}, {"Category", type text}, {"Size", type text}, {"Courier Status", type text}, {"Qty", Int64.Type}, {"currency", type text}, {"Amount", type number}, {"ship-city", type text}, {"ship-state", type text}, {"ship-postal-code", type number}, {"ship-country", type text}, {"B2B", Int64.Type}, {"fulfilled-by", type text}, {"ship_state", type text}, {"ship_city", type text}, {"order_dt", type text}, {"year_month", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

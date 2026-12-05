@@ -1,0 +1,34 @@
+table _Measures
+	lineageTag: 3d34c392-c957-4fd9-8d30-369864dc9494
+
+	measure 'Fulfilled Revenue INR' = CALCULATE(SUM(amazon_sales[Amount]), NOT(CONTAINSSTRING(amazon_sales[Status], "Cancel")))
+		formatString: #,0
+		lineageTag: d03a99b2-381a-4b70-9502-ce848ddb2cb1
+
+	measure 'Unique Orders' = DISTINCTCOUNT(amazon_sales[Order ID])
+		formatString: #,0
+		lineageTag: 689f13b2-1d63-4ec9-aa97-c01badc32581
+
+	measure 'Total Units' = SUM(amazon_sales[Qty])
+		formatString: #,0
+		lineageTag: 106cca5b-ed8c-4c63-881d-6a6d32f327dc
+
+	measure 'Cancellation Rate %' = DIVIDE(CALCULATE(COUNTROWS(amazon_sales), CONTAINSSTRING(amazon_sales[Status], "Cancel")), COUNTROWS(amazon_sales), 0)
+		formatString: 0.0%
+		lineageTag: fd220390-c2e8-4558-b1bb-d26900e0f485
+
+	column Column
+		formatString: 0
+		lineageTag: 619d529b-5b3e-42cf-9065-b564c05b5b77
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = 8f545431268a4975bfe5097cb9a26c6c
+

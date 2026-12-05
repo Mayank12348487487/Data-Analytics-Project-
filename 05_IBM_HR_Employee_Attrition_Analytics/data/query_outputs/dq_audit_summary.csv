@@ -1,0 +1,4 @@
+check_name,row_count,notes
+total_employee_rows,1470,"Verified 1,470 records"
+null_monthly_income,0,Numeric completeness check
+attrition_yes_count,237,Target class count

@@ -1,0 +1,4 @@
+check_name,row_count,notes
+raw_rows,128976,Cleaned Amazon India rows
+cancelled_orders,18334,Cancellation volume check
+zero_or_null_amount,10143,Non-revenue / free replacement rows

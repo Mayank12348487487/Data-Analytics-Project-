@@ -1,0 +1,106 @@
+table dim_customer
+	lineageTag: af330ff0-c259-483b-a1fc-5df9622826f4
+
+	column customer_id
+		dataType: string
+		lineageTag: 177d4424-63cf-4718-a31b-90342daaa62e
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column customer_name
+		dataType: string
+		lineageTag: 5ef0df65-cf1d-435f-8d7a-7feb102fa364
+		summarizeBy: none
+		sourceColumn: customer_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column segment
+		dataType: string
+		lineageTag: 738eb63e-adc0-4817-82cd-fd74986916f6
+		summarizeBy: none
+		sourceColumn: segment
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: 280e9638-26c8-4aa3-8118-cd71c873e64b
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column city
+		dataType: string
+		lineageTag: 4a4e6ab2-b386-412e-9d3d-78cfe4aedb1c
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	column raw_signup_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: f638d4c0-941d-4ae4-8ff0-47cc6f142e5b
+		summarizeBy: none
+		sourceColumn: raw_signup_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column first_order_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 79aebc8e-fe23-43d7-8c72-e267491f4997
+		summarizeBy: none
+		sourceColumn: first_order_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column effective_signup_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: f9092844-92f8-4e37-9bbb-2d0124435fa3
+		summarizeBy: none
+		sourceColumn: effective_signup_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column pre_signup_order_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: c35697f1-b9e9-4ff4-b927-fc2ac0377f59
+		summarizeBy: sum
+		sourceColumn: pre_signup_order_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_active_buyer
+		dataType: int64
+		formatString: 0
+		lineageTag: 90eaf02a-6694-4e57-92fa-2d2f775bfe8d
+		summarizeBy: sum
+		sourceColumn: is_active_buyer
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_customer = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_customer.csv"),[Delimiter=",", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"customer_id", type text}, {"customer_name", type text}, {"segment", type text}, {"region", type text}, {"city", type text}, {"raw_signup_date", type date}, {"first_order_date", type date}, {"effective_signup_date", type date}, {"pre_signup_order_flag", Int64.Type}, {"is_active_buyer", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,4 @@
+expression DataFolder = "c:/Users/HP/Desktop/Data Analytics Project/MY_DATA_ANALYTICS_PORTFOLIO/03_Blinkit_Quick_Commerce_Analytics/data/clean/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: d6893d6f-b5cd-42cf-958f-7e5a80300ec4
+
+	annotation PBI_ResultType = Text

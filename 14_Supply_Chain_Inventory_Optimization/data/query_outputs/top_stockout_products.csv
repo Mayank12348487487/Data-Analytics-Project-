@@ -1,0 +1,13 @@
+product_id,product_name,category,weeks_tracked,stockout_weeks,stockout_rate_pct
+27,Product 027,Home Goods,52,17,32.69
+22,Product 022,Tools,52,13,25.0
+38,Product 038,Apparel,52,13,25.0
+65,Product 065,Food,52,13,25.0
+76,Product 076,Food,52,13,25.0
+3,Product 003,Home Goods,52,12,23.08
+5,Product 005,Electronics,52,12,23.08
+7,Product 007,Electronics,52,12,23.08
+31,Product 031,Food,52,12,23.08
+34,Product 034,Home Goods,52,12,23.08
+40,Product 040,Electronics,52,12,23.08
+58,Product 058,Electronics,52,12,23.08

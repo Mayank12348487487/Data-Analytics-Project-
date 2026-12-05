@@ -1,0 +1,109 @@
+table marketing
+	lineageTag: be564c26-c746-4547-98e6-b4c4e1966454
+
+	column campaign_id
+		dataType: int64
+		formatString: 0
+		lineageTag: aad61533-3069-43f2-842d-7a21d69a3725
+		summarizeBy: none
+		sourceColumn: campaign_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column campaign_name
+		dataType: string
+		lineageTag: 7a9795b4-f2ef-42f3-8430-ac6075f6b7ef
+		summarizeBy: none
+		sourceColumn: campaign_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 432e0ee1-d6d4-49fa-adc2-0b3df690e89f
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column target_audience
+		dataType: string
+		lineageTag: 822237c0-e9f8-4e1d-a396-e630041ecbca
+		summarizeBy: none
+		sourceColumn: target_audience
+
+		annotation SummarizationSetBy = Automatic
+
+	column channel
+		dataType: string
+		lineageTag: f9309dfb-24d6-4b03-b7d0-a1a47bb9c638
+		summarizeBy: none
+		sourceColumn: channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column impressions
+		dataType: int64
+		formatString: 0
+		lineageTag: f35b69dd-a9d4-4535-b10d-e84fe1c9c69b
+		summarizeBy: sum
+		sourceColumn: impressions
+
+		annotation SummarizationSetBy = Automatic
+
+	column clicks
+		dataType: int64
+		formatString: 0
+		lineageTag: 97eb66fe-4446-4313-a3f7-1092fada6a27
+		summarizeBy: sum
+		sourceColumn: clicks
+
+		annotation SummarizationSetBy = Automatic
+
+	column conversions
+		dataType: int64
+		formatString: 0
+		lineageTag: 684c0bad-eff1-43fd-af40-6bd7bf3f7a63
+		summarizeBy: sum
+		sourceColumn: conversions
+
+		annotation SummarizationSetBy = Automatic
+
+	column spend
+		dataType: double
+		lineageTag: 06ecd34b-88a3-4c97-a864-8f94567ba213
+		summarizeBy: sum
+		sourceColumn: spend
+
+		annotation SummarizationSetBy = Automatic
+
+	column revenue_generated
+		dataType: double
+		lineageTag: 63292ece-a9fe-4b4d-9d1a-60a0d16d9770
+		summarizeBy: sum
+		sourceColumn: revenue_generated
+
+		annotation SummarizationSetBy = Automatic
+
+	column roas
+		dataType: double
+		lineageTag: dd93a2d9-c0ff-4e2f-882d-a4aef1691dfb
+		summarizeBy: sum
+		sourceColumn: roas
+
+		annotation SummarizationSetBy = Automatic
+
+	partition marketing = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "marketing_clean.csv"),[Delimiter=",", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"campaign_id", Int64.Type}, {"campaign_name", type text}, {"date", type date}, {"target_audience", type text}, {"channel", type text}, {"impressions", Int64.Type}, {"clicks", Int64.Type}, {"conversions", Int64.Type}, {"spend", type number}, {"revenue_generated", type number}, {"roas", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

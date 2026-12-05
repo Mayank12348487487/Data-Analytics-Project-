@@ -1,0 +1,62 @@
+table _Measures
+	lineageTag: 3421efa5-9cd4-4e12-81ab-912112d7856a
+
+	measure 'Gross Revenue' = SUM(fact_sales[gross_revenue])
+		formatString: #,0
+		lineageTag: f7e8764e-069d-48d8-a9b6-656762a41da0
+
+	measure 'Discount Leakage' = SUM(fact_sales[discount_amount])
+		formatString: #,0
+		lineageTag: 9c5c94ca-68f1-4c6b-aac9-d611b0a6ac3a
+
+	measure 'Net Revenue' = SUM(fact_sales[net_revenue])
+		formatString: #,0
+		lineageTag: f26ec364-3aff-4fe8-8d49-ecded2ed227e
+
+	measure 'Net Profit' = SUM(fact_sales[net_profit])
+		formatString: #,0
+		lineageTag: d698c61d-5a7e-49c3-9edd-0af4d22dcd6d
+
+	measure 'Net Margin %' = DIVIDE([Net Profit], [Net Revenue], 0)
+		formatString: 0.0%
+		lineageTag: 560e70fa-30cb-46c5-99da-463fc0e110e7
+
+	measure 'Total Orders' = DISTINCTCOUNT(fact_sales[order_id])
+		formatString: #,0
+		lineageTag: 6c8f06b6-825a-4452-8cc1-a1b835c3598f
+
+	measure 'Avg Order Value' = DIVIDE([Net Revenue], [Total Orders], 0)
+		formatString: #,0
+		lineageTag: 22fd9b9a-d35a-4179-bdcf-9ffbd9364f88
+
+	measure 'Loss-Making Lines' = CALCULATE(COUNTROWS(fact_sales), fact_sales[is_loss_making] = 1)
+		formatString: #,0
+		lineageTag: e00f0459-bbbd-41e4-b060-4bceadc62b2f
+
+	measure '% Lines at Loss' = DIVIDE([Loss-Making Lines], COUNTROWS(fact_sales), 0)
+		formatString: 0.0%
+		lineageTag: 651f9831-ac5f-499d-9bbb-84f95dbb1967
+
+	measure 'RFM Customers' = COUNTROWS(customer_rfm_clv)
+		formatString: #,0
+		lineageTag: 5df2767d-7d3b-40d7-bb1c-2b196c52eb5d
+
+	measure 'RFM Historical Revenue' = SUM(customer_rfm_clv[monetary_revenue])
+		formatString: #,0
+		lineageTag: c1983d19-5960-49b6-9178-0cf6a0f4e311
+
+	column Column
+		formatString: 0
+		lineageTag: d9b606d6-5aee-4ab1-9358-6793d97d5ce7
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = 5911593fb0414799852486f6030c0818
+

@@ -1,0 +1,7 @@
+line_id,line_name,area,target_units_per_hour,total_units,total_defects,good_units,availability_pct,performance_pct,quality_pct,oee_pct
+3,Line 3,Packaging,111,245550,7147,238403,79.82,94.65,97.09,73.35
+4,Line 4,Assembly,97,242603,18161,224442,89.93,94.98,92.51,79.02
+6,Line 6,Machining,174,426078,15332,410746,87.99,95.05,96.4,80.62
+1,Line 1,Machining,94,239606,14153,225453,91.4,95.25,94.09,81.91
+5,Line 5,Machining,93,244421,11388,233033,94.81,94.68,95.34,85.58
+2,Line 2,Assembly,174,467851,30475,437376,96.2,95.46,93.49,85.85

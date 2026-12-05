@@ -1,0 +1,2 @@
+total_orders,ordering_customers,total_order_total_usd,avg_order_total_usd,delivered_pct,total_line_items_usd
+20000,4903,10223124.65,511.16,43.21,28876557.19

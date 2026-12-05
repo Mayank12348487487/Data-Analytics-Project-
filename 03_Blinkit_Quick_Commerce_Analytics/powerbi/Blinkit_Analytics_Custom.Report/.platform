@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Blinkit_Analytics_Custom"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c6e15614-810a-4618-9ae6-653e4e4f4413"
+  }
+}
